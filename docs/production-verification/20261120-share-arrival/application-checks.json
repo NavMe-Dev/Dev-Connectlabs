@@ -1,0 +1,60 @@
+{
+  "date": "2026-11-20T10:59:53.610Z",
+  "sourceCommit": "515c84813c48b9e37d51b1af1bbf4af841a085b5",
+  "distinctBrowserChecksPassed": 44,
+  "suites": [
+    {
+      "file": "tests/share-location-arrival.spec.ts",
+      "passed": 8,
+      "checks": [
+        "No room/equipment/association list shares in 2D",
+        "No Share before observed capture and heading",
+        "Share remains while looking around at the same point",
+        "New capture/mode invalidates Share",
+        "Failed or unmapped targets never expose Share",
+        "Equipment Share visible with description collapsed"
+      ]
+    },
+    {
+      "file": "tests/poi-sharing.spec.ts",
+      "passed": 11
+    },
+    {
+      "file": "tests/l3-share.spec.ts",
+      "passed": 9,
+      "notes": "Updated stale pre-cinematic expectations to approved native transitions and steady introduction; delayed fixture now supplies actual current and target captures before asserting readiness."
+    },
+    {
+      "file": "tests/cinematic-camera.spec.ts",
+      "passed": 11
+    },
+    {
+      "file": "tests/equipment-management.spec.ts",
+      "passed": 5,
+      "notes": "Three compact card layouts and two admin native-pin regressions."
+    }
+  ],
+  "layouts": [
+    [
+      1440,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      844,
+      330
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "qualification": "Browser layouts, not physical-device certification. Backend/SDK fixtures isolate app behavior; real production verification is separate."
+}

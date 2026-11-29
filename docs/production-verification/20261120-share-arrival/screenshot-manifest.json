@@ -1,0 +1,24 @@
+{
+  "sourceCommit": "515c84813c48b9e37d51b1af1bbf4af841a085b5",
+  "qualification": "Local production browser captures; metadata only is versioned.",
+  "images": [
+    {
+      "file": "mobile-2d-equipment-directory.png",
+      "localPath": "/tmp/connectlabs-share-production/mobile-2d-equipment-directory.png",
+      "sha256": "94c1d5397275120e7955c43795f17291d8da274b1451e1bf2feeacdf093674e5",
+      "bytes": 233019
+    },
+    {
+      "file": "mobile-equipment-arrived-share.png",
+      "localPath": "/tmp/connectlabs-share-production/mobile-equipment-arrived-share.png",
+      "sha256": "6ba6b068e03bb83a79ef1b4651b31b1e0ba4e394e873a1a6880bac300c6998ee",
+      "bytes": 1632677
+    },
+    {
+      "file": "mobile-room-arrived-share.png",
+      "localPath": "/tmp/connectlabs-share-production/mobile-room-arrived-share.png",
+      "sha256": "e269c83bd338488f634516bc14edd8c8a1da33cdd2c2e7fad84cc5aab432714c",
+      "bytes": 579597
+    }
+  ]
+}

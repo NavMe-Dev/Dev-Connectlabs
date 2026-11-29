@@ -1,0 +1,199 @@
+{
+  "captured_at": "2026-11-27T09:50:58.349Z",
+  "project_id": "mrlljcfrybwwhdcbouqr",
+  "project_name": "connectlabs",
+  "region": "us-east-1",
+  "migration_hashes": {
+    "20261126085817_narrated_guided_tour.sql": "8f4a74d30bc728634461c15fdc6325069fbd3ff68a6645b264946975892c3bf7",
+    "20261127081901_guided_tour_shared_publication.sql": "a765d1dd730d0c36efce94baa0df7d1bf998858eb1ccbbca9d38340432428462"
+  },
+  "pre_migration_history": [
+    {
+      "version": "20261106115146",
+      "name": "spatial_studio"
+    },
+    {
+      "version": "20261106120630",
+      "name": "spatial_scan_url_validation"
+    },
+    {
+      "version": "20261106121235",
+      "name": "spatial_api_grants"
+    },
+    {
+      "version": "20261106130508",
+      "name": "allow_owner_building_insert_returning"
+    },
+    {
+      "version": "20261106132652",
+      "name": "single_superadmin_workspace"
+    },
+    {
+      "version": "20261106134412",
+      "name": "harden_spatial_api_permissions"
+    },
+    {
+      "version": "20261106143927",
+      "name": "optional_space_floors"
+    },
+    {
+      "version": "20261106154327",
+      "name": "room_lifecycle"
+    },
+    {
+      "version": "20261106163130",
+      "name": "blueprint_rooms"
+    },
+    {
+      "version": "20261106163839",
+      "name": "blueprint_space_unlink"
+    },
+    {
+      "version": "20261107070126",
+      "name": "room_navigation_viewpoints"
+    },
+    {
+      "version": "20261107133050",
+      "name": "space_archive_delete"
+    },
+    {
+      "version": "20261108071957",
+      "name": "public_experience"
+    },
+    {
+      "version": "20261109070201",
+      "name": "building_experience"
+    },
+    {
+      "version": "20261109081502",
+      "name": "google_photorealistic_maps"
+    },
+    {
+      "version": "20261109124152",
+      "name": "allow_safe_single_floor_assignment"
+    },
+    {
+      "version": "20261110120000",
+      "name": "company_profiles_and_assignment_details"
+    },
+    {
+      "version": "20261111053527",
+      "name": "space_categories"
+    },
+    {
+      "version": "20261111120000",
+      "name": "occupancy_status_and_equipment"
+    },
+    {
+      "version": "20261111120001",
+      "name": "equipment_floor_publication"
+    },
+    {
+      "version": "20261111164448",
+      "name": "ask_craig_enquiries"
+    },
+    {
+      "version": "20261111175922",
+      "name": "ask_craig_email_notifications"
+    },
+    {
+      "version": "20261111190620",
+      "name": "inventory_space_type_check"
+    },
+    {
+      "version": "20261112123100",
+      "name": "admin_master_data"
+    },
+    {
+      "version": "20261112124742",
+      "name": "experience_space_sync"
+    },
+    {
+      "version": "20261112133710",
+      "name": "reviewed_inventory_status"
+    },
+    {
+      "version": "20261112150427",
+      "name": "workbook_spaces_desks"
+    },
+    {
+      "version": "20261112153716",
+      "name": "fast_admin_schema_registry"
+    },
+    {
+      "version": "20261112234929",
+      "name": "reconcile_shared_desk_availability"
+    },
+    {
+      "version": "20261113000245",
+      "name": "correct_l2_reserved_inventory"
+    },
+    {
+      "version": "20261121191401",
+      "name": "space_visit_analytics"
+    },
+    {
+      "version": "20261122113319",
+      "name": "space_visit_language"
+    },
+    {
+      "version": "20261122140834",
+      "name": "guided_amenity_space_ids"
+    },
+    {
+      "version": "20261122144355",
+      "name": "guided_equipment_ids"
+    },
+    {
+      "version": "20261123135035",
+      "name": "analytics_only_client_accounts"
+    },
+    {
+      "version": "20261123135049",
+      "name": "section_user_management"
+    },
+    {
+      "version": "20261123135541",
+      "name": "optional_managed_space_names"
+    },
+    {
+      "version": "20261123142730",
+      "name": "management_insights"
+    },
+    {
+      "version": "20261125074524",
+      "name": "visitor_analytics_snapshot_bounds"
+    },
+    {
+      "version": "20261125140158",
+      "name": "equipment_viewpoints"
+    },
+    {
+      "version": "20261125141322",
+      "name": "grouped_equipment_tours"
+    }
+  ],
+  "affected_configuration": {
+    "counts": {
+      "scans": 1,
+      "floors": 1,
+      "spaces": 75,
+      "buildings": 1,
+      "companies": 21,
+      "equipment": 22,
+      "occupancies": 11,
+      "room_viewpoints": 57
+    },
+    "guided_tables": [],
+    "storage_buckets": [
+      {
+        "id": "tours",
+        "public": true,
+        "file_size_limit": 52428800,
+        "allowed_mime_types": null
+      }
+    ],
+    "guided_functions": [],
+    "storage_policies": []
+  }
+}

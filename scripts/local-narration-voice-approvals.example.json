@@ -1,0 +1,21 @@
+{
+  "note": "Copy to .cache/preview-speech/voice-approvals.json only after the owner verifies commercial synthetic narration rights for each exact reference. This example grants no approval. VCTK CC-BY-4.0 copyright licensing alone does not settle every personality/publicity right.",
+  "profiles": {
+    "female": {
+      "approved": false,
+      "scope": "commercial-synthetic-narration",
+      "referenceSha256": "877a8327608bd37b82d125adca98bdf7c92c904dff8c58fb711d7d9be364dc99",
+      "reviewedBy": "",
+      "reviewedAt": "",
+      "evidence": ""
+    },
+    "male": {
+      "approved": false,
+      "scope": "commercial-synthetic-narration",
+      "referenceSha256": "856c6a2bb57a54183bf383a2cc162d969b18a8714d40e9792de8f4670a7d299f",
+      "reviewedBy": "",
+      "reviewedAt": "",
+      "evidence": ""
+    }
+  }
+}

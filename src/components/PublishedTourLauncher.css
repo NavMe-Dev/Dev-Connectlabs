@@ -1,0 +1,30 @@
+.viewer-guided-tour-launcher {
+  position: absolute;
+  z-index: 12;
+  top: calc(var(--experience-header-bottom, 82px) + 66px);
+  left: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  max-width: calc(100% - 36px);
+  min-height: 54px;
+  padding: 10px 16px;
+  box-shadow: 0 5px 20px #0003;
+  text-align: start;
+}
+.viewer-guided-tour-launcher span {
+  display: grid;
+  gap: 3px;
+}
+.viewer-guided-tour-launcher small {
+  font-size: 12px;
+  font-weight: 400;
+}
+@media (max-width: 640px) {
+  .viewer-guided-tour-launcher {
+    top: calc(var(--experience-header-bottom, 82px) + 66px);
+    left: 10px;
+    right: auto;
+    max-width: calc(100% - 20px);
+  }
+}

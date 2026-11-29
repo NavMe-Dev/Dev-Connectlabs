@@ -1,0 +1,320 @@
+{
+  "date": "2026-11-20T07:39:40.649Z",
+  "origin": "https://connectlabs.navme.space",
+  "physicalDevice": false,
+  "sdkConnectedByVerifier": false,
+  "publicationSubstituted": false,
+  "expectedCommit": "bbc09d5ca6239564aa3115542cc1c319b9668b1c",
+  "publication": {
+    "status": 200,
+    "rooms": 74,
+    "models": ["msie3zFeryv"]
+  },
+  "provider": {
+    "humanVerification": false,
+    "modelUnavailable": false,
+    "verification": "unverified: this smoke test checks the app layout, not SDK readiness or native navigation"
+  },
+  "backendMutations": [],
+  "runtimeErrors": [],
+  "checks": [
+    {
+      "name": "portrait-3d-header",
+      "passed": true,
+      "observations": {
+        "bounds": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 108,
+          "top": 0,
+          "right": 390,
+          "bottom": 108,
+          "left": 0
+        },
+        "header": {
+          "x": 6,
+          "y": 6,
+          "width": 378,
+          "height": 101.859375,
+          "top": 6,
+          "right": 384,
+          "bottom": 107.859375,
+          "left": 6
+        },
+        "opacity": 1,
+        "alpha": 1,
+        "background": "rgb(255, 255, 255)",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        }
+      }
+    },
+    {
+      "name": "actual-app-fullscreen",
+      "passed": true,
+      "observations": {
+        "supported": true,
+        "enteredAndExited": true,
+        "header": {
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 108,
+            "top": 0,
+            "right": 390,
+            "bottom": 108,
+            "left": 0
+          },
+          "header": {
+            "x": 6,
+            "y": 6,
+            "width": 378,
+            "height": 101.859375,
+            "top": 6,
+            "right": 384,
+            "bottom": 107.859375,
+            "left": 6
+          },
+          "opacity": 1,
+          "alpha": 1,
+          "background": "rgb(255, 255, 255)",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          }
+        }
+      }
+    },
+    {
+      "name": "portrait-2d",
+      "passed": true,
+      "observations": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "canvas": {
+          "x": 8,
+          "y": 171,
+          "width": 374,
+          "height": 567.5,
+          "top": 171,
+          "right": 382,
+          "bottom": 738.5,
+          "left": 8
+        },
+        "usable": {
+          "x": 24,
+          "y": 187,
+          "width": 342,
+          "height": 535.5
+        },
+        "fittedPlan": {
+          "left": 24.00000018802217,
+          "top": 396.53724828086376,
+          "right": 366.00000351304584,
+          "bottom": 512.9627813276803,
+          "width": 342.00000332502367,
+          "height": 116.42553304681655
+        },
+        "filters": {
+          "x": 9,
+          "y": 783,
+          "width": 279.84375,
+          "height": 52,
+          "top": 783,
+          "right": 288.84375,
+          "bottom": 835,
+          "left": 9
+        },
+        "allCornersFit": true,
+        "filtersOverlapCanvas": false,
+        "href": "/blueprints/pearl-l7.webp"
+      }
+    },
+    {
+      "name": "landscape-2d",
+      "passed": true,
+      "observations": {
+        "viewport": {
+          "width": 844,
+          "height": 330
+        },
+        "canvas": {
+          "x": 225,
+          "y": 82,
+          "width": 611,
+          "height": 240,
+          "top": 82,
+          "right": 836,
+          "bottom": 322,
+          "left": 225
+        },
+        "usable": {
+          "x": 241,
+          "y": 98,
+          "width": 579,
+          "height": 208
+        },
+        "fittedPlan": {
+          "left": 261.6977607799624,
+          "top": 110.01535471295395,
+          "right": 802.1075518413579,
+          "bottom": 293.9846452870461,
+          "width": 540.4097910613955,
+          "height": 183.96929057409213
+        },
+        "filters": {
+          "x": 9,
+          "y": 260,
+          "width": 198,
+          "height": 148,
+          "top": 260,
+          "right": 207,
+          "bottom": 408,
+          "left": 9
+        },
+        "allCornersFit": true,
+        "filtersOverlapCanvas": false,
+        "href": "/blueprints/pearl-l7.webp"
+      }
+    },
+    {
+      "name": "landscape-search-reachable",
+      "passed": true,
+      "observations": {
+        "search": {
+          "x": 140.546875,
+          "y": 139,
+          "width": 44,
+          "height": 44
+        },
+        "panel": {
+          "x": 214,
+          "y": 8,
+          "width": 620,
+          "height": 314
+        },
+        "input": {
+          "x": 264.4375,
+          "y": 61,
+          "width": 137.5625,
+          "height": 36
+        },
+        "close": {
+          "x": 775,
+          "y": 23,
+          "width": 44,
+          "height": 44
+        },
+        "keyboardCloseReachable": true,
+        "restoredPlan": {
+          "viewport": {
+            "width": 844,
+            "height": 330
+          },
+          "canvas": {
+            "x": 225,
+            "y": 82,
+            "width": 611,
+            "height": 240,
+            "top": 82,
+            "right": 836,
+            "bottom": 322,
+            "left": 225
+          },
+          "usable": {
+            "x": 241,
+            "y": 98,
+            "width": 579,
+            "height": 208
+          },
+          "fittedPlan": {
+            "left": 240.99999939495132,
+            "top": 103.44681670356027,
+            "right": 819.9999880733626,
+            "bottom": 300.5531958281258,
+            "width": 578.9999886784112,
+            "height": 197.10637912456554
+          },
+          "filters": {
+            "x": 9,
+            "y": 173,
+            "width": 198,
+            "height": 148,
+            "top": 173,
+            "right": 207,
+            "bottom": 321,
+            "left": 9
+          },
+          "allCornersFit": true,
+          "filtersOverlapCanvas": false,
+          "href": "/blueprints/pearl-l7.webp"
+        }
+      }
+    },
+    {
+      "name": "portrait-2d-return",
+      "passed": true,
+      "observations": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "canvas": {
+          "x": 8,
+          "y": 171,
+          "width": 374,
+          "height": 567.5,
+          "top": 171,
+          "right": 382,
+          "bottom": 738.5,
+          "left": 8
+        },
+        "usable": {
+          "x": 24,
+          "y": 187,
+          "width": 342,
+          "height": 535.5
+        },
+        "fittedPlan": {
+          "left": 23.98248537037631,
+          "top": 396.5985913321212,
+          "right": 366.01752758468893,
+          "bottom": 513.0360525114617,
+          "width": 342.0350422143126,
+          "height": 116.43746117934046
+        },
+        "filters": {
+          "x": 9,
+          "y": 783,
+          "width": 279.84375,
+          "height": 52,
+          "top": 783,
+          "right": 288.84375,
+          "bottom": 835,
+          "left": 9
+        },
+        "allCornersFit": true,
+        "filtersOverlapCanvas": false,
+        "href": "/blueprints/pearl-l7.webp"
+      }
+    },
+    {
+      "name": "read-only-session",
+      "passed": true,
+      "observations": {
+        "backendMutations": 0,
+        "viewerRetained": true,
+        "noSdkCreatedByVerifier": true
+      }
+    }
+  ],
+  "verdict": "passed",
+  "browser": "124.0.6367.119",
+  "modelId": "msie3zFeryv",
+  "finishedAt": "2026-11-20T07:39:53.447Z"
+}

@@ -1,0 +1,66 @@
+{
+  "female": {
+    "id": "flite-cmu-us-slt-stock-v1",
+    "displayName": "Flite CMU-US-SLT synthetic stock female",
+    "kind": "synthetic-stock",
+    "referenceFile": "stock-flite-cmu-us-slt-reference.wav",
+    "referenceSha256": "1940ad28b7ea7143f9338ff80aaf99d052479d5654853fa38d8ee9278b841907",
+    "provenance": {
+      "synthetic": true,
+      "realPersonReference": false,
+      "sourceModel": {
+        "id": "festvox/flite-v2.2",
+        "revision": "e9e2e37c329dbe98bfeb27a1828ef9a71fa84f88",
+        "license": "LicenseRef-CMU-Flite",
+        "licenseUrl": "https://github.com/festvox/flite/blob/e9e2e37c329dbe98bfeb27a1828ef9a71fa84f88/COPYING",
+        "licenseTextSha256": "d31bceaf2823d56a8c9400f7bde3b17140e739e991eb4f203bdcf9827754ab59",
+        "sourceUrl": "https://github.com/festvox/flite/tree/e9e2e37c329dbe98bfeb27a1828ef9a71fa84f88",
+        "commercialUseAllowed": true
+      },
+      "sourceVoice": {
+        "id": "cmu_us_slt",
+        "revision": "e64de9cfb7d349fc31c5b798e6791c347d0a4fc2ad496b82a731b1863578154c",
+        "license": "LicenseRef-CMU-Flite",
+        "licenseUrl": "https://github.com/festvox/flite/blob/e9e2e37c329dbe98bfeb27a1828ef9a71fa84f88/COPYING",
+        "licenseTextSha256": "d31bceaf2823d56a8c9400f7bde3b17140e739e991eb4f203bdcf9827754ab59",
+        "sourceUrl": "https://github.com/festvox/flite/blob/e9e2e37c329dbe98bfeb27a1828ef9a71fa84f88/lang/cmu_us_slt/cmu_us_slt.c",
+        "commercialUseAllowed": true
+      },
+      "verification": {
+        "method": "primary-source-license-review",
+        "verifiedAt": "2026-11-27T16:47:08.510847+00:00",
+        "evidence": "Official Flite v2.2 COPYING explicitly permits commercial products and unrestricted use, modification, publication, distribution and sale of the distribution. Its scope covers all included files except listed compatible-licence exceptions; CMU US SLT voice files are included and its voice source repeats the grant. The CMU authors describe ARCTIC recordings and pre-built voices as free for commercial speech synthesis. The selected Chatterbox reference will be newly rendered from original text with the built-in synthetic SLT voice, not a supplied human recording. This is technical source-licence verification, not administrator listening or publication approval.",
+        "sourceUrls": [
+          "https://github.com/festvox/flite/blob/e9e2e37c329dbe98bfeb27a1828ef9a71fa84f88/COPYING",
+          "https://github.com/festvox/flite/blob/e9e2e37c329dbe98bfeb27a1828ef9a71fa84f88/lang/cmu_us_slt/cmu_us_slt.c",
+          "https://github.com/festvox/flite/blob/e9e2e37c329dbe98bfeb27a1828ef9a71fa84f88/README.md",
+          "https://www.cs.cmu.edu/~awb/papers/ssw5/arctic.pdf"
+        ]
+      },
+      "attribution": "Flite CMU-US-SLT stock synthetic voice, Carnegie Mellon University, Alan W Black and Kevin A Lenzo. Copyright and licence notices retained. Synthetic reference and Chatterbox-derived narration are modifications; Carnegie Mellon University and contributors do not endorse ConnectLabs.",
+      "conditions": [
+        "Retain copyright notices, licence conditions and disclaimers.",
+        "Clearly identify modifications, including synthetic reference rendering, resampling and Chatterbox-conditioned narration.",
+        "Do not remove original authors names.",
+        "Do not use author or institution names to imply endorsement without permission."
+      ],
+      "underlyingTrainingData": "CMU ARCTIC SLT speech-synthesis voice data; this is not a claim that the historical training data contained no human speaker.",
+      "humanSpeakerAudioUsedAsReference": false,
+      "referenceStrategy": "New local Flite stock-SLT synthesis of original neutral text; final reference hash must be filled after rendering.",
+      "referenceConditioningUseAllowed": true,
+      "referenceRendering": {
+        "method": "Fresh offline Flite CMU-US-SLT synthesis of original neutral text, then mono24kHz PCM16 resampling with scipy.signal.resample_poly",
+        "binarySha256": "8c5cf4eee3fb1b585a27486934e9152d30085eb528a739157516b72a82117840",
+        "text": "Welcome. This is a synthetic voice reference prepared for clear and natural narration. Please listen as each sentence is spoken at a comfortable pace.",
+        "nativeSha256": "1f2d4a5d55afe05cd55d5aecfcd797c3b11b29030908c97dec5a79aa3c7b7e9e",
+        "nativeSampleRate": 16000,
+        "nativeSamples": 133680,
+        "referenceSha256": "1940ad28b7ea7143f9338ff80aaf99d052479d5654853fa38d8ee9278b841907",
+        "referenceSampleRate": 24000,
+        "referenceSamples": 200520,
+        "referenceDurationMs": 8355,
+        "referencePeak": 0.6029653549194336
+      }
+    }
+  }
+}

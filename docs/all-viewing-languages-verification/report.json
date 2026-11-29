@@ -1,0 +1,91 @@
+{
+  "base": "https://connectlabs.navme.space",
+  "date": "2026-11-24",
+  "status": "live",
+  "renderDeploy": "dep-dc29evrrjlhs738h2880",
+  "renderStatus": "live",
+  "productionFixtureBrowserChecks": {
+    "passed": 4,
+    "scope": "Actual production assets with isolated API fixtures; all seven native labels, counts, zero states and filters passed."
+  },
+  "scope": "Management insights Viewing languages only.",
+  "languages": [
+    "English",
+    "Español",
+    "Français",
+    "العربية",
+    "简体中文",
+    "日本語",
+    "Português"
+  ],
+  "behavior": "Display all seven selector languages in selector order with their recorded counts. Missing selections show zero; no language is hidden under Other. Unknown remains excluded from rows and percentage totals.",
+  "nativeLanguageIsolation": "Native labels use bdi and the corresponding lang attribute, including Arabic.",
+  "productionDataChanged": false,
+  "trackingChanged": false,
+  "permissionsChanged": false,
+  "countryChartChanged": false,
+  "demoChanged": false,
+  "checks": {
+    "browser": 25,
+    "build": "passed",
+    "formatting": "passed",
+    "cases": [
+      "All seven languages display separately with accurate counts and native labels.",
+      "Zero-count language rows remain visible without an invented default count.",
+      "Unknown remains excluded and percentage totals use only supported language selections.",
+      "Property and period changes update all seven counts.",
+      "Country Unknown and other Management insights behavior remain unchanged."
+    ]
+  },
+  "verificationScope": "Browser checks use isolated API fixtures. Production assets and behavior are verified after deployment.",
+  "routes": [
+    {
+      "route": "/admin",
+      "status": 200
+    },
+    {
+      "route": "/analytics",
+      "status": 200
+    },
+    {
+      "route": "/user-management",
+      "status": 200
+    },
+    {
+      "route": "/sections?section=enquiries",
+      "status": 200
+    },
+    {
+      "route": "/experience",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-DK8EoPsX.js",
+      "sha256": "b737b3dfb8819827185ee826253cb16bcc7181e78fc15a79a73d2c115c049046",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "AdminApp-B70ao8zk.js",
+      "sha256": "db9b5637f9f740e866d194160619f3fca16cc97abf56d01f78cc01b7b8adc4be",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-hSymAIEp.js",
+      "sha256": "d33e5283f373b8190746a04cd40aca9d435209e61669696a89376910432b1cd0",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-Be9e4CFc.css",
+      "sha256": "07d2d99656e751b4a66e9d9637fa3fec7f3a0369fb6d24129568f1fbe21eaec9",
+      "matchesTestedBuild": true
+    }
+  ],
+  "anonymousBrowser": {
+    "signInRequired": true,
+    "pageErrors": []
+  },
+  "releaseCommit": "1a556f5c93531002b8c7e2e7312c0d47ede88118",
+  "verifiedAt": "2026-11-23T19:45:05.939Z"
+}

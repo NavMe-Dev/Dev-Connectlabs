@@ -1,0 +1,136 @@
+.reception-home {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: calc(var(--experience-header-bottom, 90px) + 24px)
+    max(48px, env(safe-area-inset-right))
+    max(144px, calc(env(safe-area-inset-bottom) + 134px))
+    max(48px, env(safe-area-inset-left));
+  overflow: auto;
+  isolation: isolate;
+  background: #252422;
+  color: #fff9f2;
+}
+.reception-home::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: linear-gradient(0deg, #0b1420e8, #0b142080 14%, transparent 36%);
+}
+.reception-home-panel {
+  position: relative;
+  z-index: 2;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding-block: 10px;
+}
+.reception-home-copy {
+  min-width: 0;
+  max-width: 760px;
+}
+.reception-home-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffab79;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+.reception-home h1 {
+  color: #fff9f2;
+  margin: 8px 0;
+  font-size: clamp(26px, 2.6vw, 40px);
+  line-height: 1.1;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.reception-home-copy > p {
+  margin: 10px 0 0;
+  color: #e0e3e8;
+  font-size: 15px;
+}
+.reception-home-copy > .reception-home-status {
+  margin-top: 10px;
+  font-size: 11px;
+}
+.reception-home-actions {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.reception-home-actions .button {
+  min-height: 48px;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.reception-home-actions .button.primary {
+  border-color: #ff701f;
+  background: #ff701f;
+  color: #171c21;
+}
+.reception-home-actions .button.secondary {
+  border-color: #ddd9d4;
+  background: #fff9f2;
+  color: #252a30;
+}
+.experience[data-reception-home="true"] > .experience-header {
+  z-index: 41;
+}
+.experience[data-reception-home="true"] .experience-explorer {
+  /* Reception owns interaction until the visitor opens the native plan. */
+  pointer-events: none;
+}
+.experience[data-reception-home="true"]
+  .experience-explorer
+  :is(
+    .experience-view-controls,
+    .viewer-toolbar,
+    .viewer-control-dock,
+    .viewer-contact-dock,
+    .mobile-viewer-tools,
+    .connect-bottom
+  ) {
+  visibility: hidden;
+}
+:root[data-a11y-contrast="true"] .reception-home-panel {
+  padding: 16px;
+  border: 1px solid #fff;
+  border-radius: 12px;
+  background: #000;
+}
+@media (max-width: 800px) {
+  .reception-home {
+    padding-inline: max(20px, env(safe-area-inset-left))
+      max(20px, env(safe-area-inset-right));
+    padding-bottom: max(88px, calc(env(safe-area-inset-bottom) + 78px));
+  }
+  .reception-home-panel {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .reception-home h1 {
+    font-size: 26px;
+  }
+  .reception-home-copy > p {
+    font-size: 12px;
+  }
+  .reception-home-actions {
+    flex-shrink: 1;
+  }
+  .reception-home-actions .button {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}

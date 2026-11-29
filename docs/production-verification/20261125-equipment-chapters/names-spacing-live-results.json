@@ -1,0 +1,130 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "sourceCommit": "6e58feb848356987f3672a35b59e8efdddf1e592",
+    "verifiedAt": "2026-11-25T15:22:01.117Z",
+    "errors": [],
+    "chapters": [
+      {
+        "heading": "L-1 · Core Lab",
+        "items": [
+          "Artec 3D Scanner",
+          "Bambu 3D Printer",
+          "Epilog Edge Laser Cutter",
+          "Kobalt Air Compressor",
+          "Mayku Replicator",
+          "Tormach CNC Milling Machine"
+        ],
+        "expectedSweep": "q8ag6mhmikk7hk0qqiparxf4a",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "q8ag6mhmikk7hk0qqiparxf4a",
+            "position": {
+              "x": -10.492822647094727,
+              "y": 1.4783031940460205,
+              "z": 3.5984950065612793
+            }
+          },
+          "current": {
+            "id": "q8ag6mhmikk7hk0qqiparxf4a",
+            "sid": "q8ag6mhmikk7hk0qqiparxf4a",
+            "uuid": "ea52851d5c3043cd8d166e0310d6d927"
+          }
+        }
+      }
+    ],
+    "visibleNames": [
+      "Bambu 3D Printer",
+      "Epilog Edge Laser Cutter",
+      "Mayku Replicator"
+    ],
+    "labelBounds": [
+      {
+        "name": "EquipmentBambu 3D Printer",
+        "x": 666.65625,
+        "y": 439.328125,
+        "w": 220,
+        "h": 47.546875
+      },
+      {
+        "name": "EquipmentEpilog Edge Laser Cutter",
+        "x": 628.4375,
+        "y": 552.796875,
+        "w": 220,
+        "h": 47.546875
+      },
+      {
+        "name": "EquipmentMayku Replicator",
+        "x": 376.96875,
+        "y": 394.8125,
+        "w": 220,
+        "h": 47.546875
+      }
+    ],
+    "pass": true
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "sourceCommit": "6e58feb848356987f3672a35b59e8efdddf1e592",
+    "verifiedAt": "2026-11-25T15:22:20.190Z",
+    "errors": [],
+    "chapters": [
+      {
+        "heading": "L-1 · Core Lab",
+        "items": [
+          "Artec 3D Scanner",
+          "Bambu 3D Printer",
+          "Epilog Edge Laser Cutter",
+          "Kobalt Air Compressor",
+          "Mayku Replicator",
+          "Tormach CNC Milling Machine"
+        ],
+        "expectedSweep": "q8ag6mhmikk7hk0qqiparxf4a",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "q8ag6mhmikk7hk0qqiparxf4a",
+            "position": {
+              "x": -10.492822647094727,
+              "y": 1.4783031940460205,
+              "z": 3.5984950065612793
+            }
+          },
+          "current": {
+            "id": "q8ag6mhmikk7hk0qqiparxf4a",
+            "sid": "q8ag6mhmikk7hk0qqiparxf4a",
+            "uuid": "ea52851d5c3043cd8d166e0310d6d927"
+          }
+        }
+      }
+    ],
+    "visibleNames": [
+      "Bambu 3D Printer",
+      "Epilog Edge Laser Cutter"
+    ],
+    "labelBounds": [
+      {
+        "name": "EquipmentBambu 3D Printer",
+        "x": 158.140625,
+        "y": 407.171875,
+        "w": 180,
+        "h": 47.546875
+      },
+      {
+        "name": "EquipmentEpilog Edge Laser Cutter",
+        "x": 122.28125,
+        "y": 520.265625,
+        "w": 180,
+        "h": 65.09375
+      }
+    ],
+    "pass": true
+  }
+]

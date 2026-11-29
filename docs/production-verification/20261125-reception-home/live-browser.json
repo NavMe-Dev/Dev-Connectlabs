@@ -1,0 +1,44 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "timestamp": "2026-11-25T08:28:43.205Z",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": [
+        "Reference reception home with both actions and opaque provider-loading mask",
+        "Reception remains the homepage after the real SDK connects",
+        "All seven homepage languages and Arabic RTL preserve the same iframe",
+        "Ask Craig opens and closes over the homepage",
+        "Explore enters the connected 3D viewer and preserves complete 2D/3D navigation"
+      ],
+      "runtimeErrors": [],
+      "backendWrites": [],
+      "model": "msie3zFeryv",
+      "statusOnHome": "Connecting SDK…",
+      "homeVisibleMs": 1763,
+      "sdkConnectedMs": 9273,
+      "pass": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        "Reference reception home with both actions and opaque provider-loading mask",
+        "Available spaces opens with Available filter before waiting for the 3D provider"
+      ],
+      "runtimeErrors": [],
+      "backendWrites": [],
+      "model": "msie3zFeryv",
+      "statusOnHome": "Connecting SDK…",
+      "homeVisibleMs": 1854,
+      "sdkConnectedMs": 9314,
+      "pass": true
+    }
+  ],
+  "sourceCommit": "b950c3e2d89f3dcc2d4ec3586a3984cf14710a5b"
+}

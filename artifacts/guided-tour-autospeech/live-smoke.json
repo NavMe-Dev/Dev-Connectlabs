@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-11-27T18:49:49.801Z",
+  "entry": "/assets/index-ItpFJfUY.js",
+  "checks": [
+    {
+      "name": "Anonymous generation status denied",
+      "status": 401,
+      "passed": true
+    },
+    {
+      "name": "Worker call without secret denied",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "name": "Worker call from browser origin denied",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "name": "Worker call through admin endpoint denied",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "name": "Final deployed narration module has simplified controls and no server credentials",
+      "passed": true,
+      "path": "/assets/UnifiedWorkspace-MM-mc0Yf.js",
+      "sha256": "4d1a1fc16c6d917662a3fbed254a534760369a485c1a125e2c801b077d08feb3"
+    },
+    {
+      "name": "Frontend admin route",
+      "origin": "https://connectlabs.navme.space",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "name": "Frontend admin route",
+      "origin": "https://connectlabs.onrender.com",
+      "status": 200,
+      "passed": true
+    },
+    {
+      "name": "Final authenticated worker gate enabled",
+      "passed": true,
+      "enabled": true,
+      "provider": "local-chatterbox"
+    }
+  ]
+}

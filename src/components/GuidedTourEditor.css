@@ -1,0 +1,115 @@
+.dialog.drawer.guided-tour-editor {
+  width: min(520px, 100%);
+  max-width: 100%;
+  padding: 0;
+  background: var(--surface-page);
+  color: var(--text-primary);
+  overscroll-behavior: contain;
+  scroll-padding-block: 76px 100px;
+}
+
+.guided-tour-editor .dialog-head,
+.guided-tour-editor-footer {
+  position: sticky;
+  z-index: 1;
+  padding: 12px 20px;
+  background: var(--surface-card);
+}
+
+.guided-tour-editor .dialog-head {
+  inset-block-start: 0;
+  margin: 0;
+  border-block-end: 1px solid var(--border-subtle);
+}
+
+.guided-tour-editor-content {
+  display: grid;
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+.guided-tour-editor-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.guided-tour-editor-summary > span,
+.guided-tour-editor-content section > p,
+.guided-tour-editor-stop-name small {
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.guided-tour-editor-content section {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background: var(--surface-card);
+}
+
+.guided-tour-editor-content :is(h3, h4, p) {
+  margin: 0;
+}
+
+.guided-tour-editor-content section > p {
+  margin-block-start: 8px;
+}
+
+.guided-tour-editor-content :is(ol, ul) {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.guided-tour-editor-content li {
+  display: flex;
+  min-height: 52px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-block: 4px;
+  border-block-start: 1px solid var(--border-subtle);
+  overflow-wrap: anywhere;
+}
+
+.guided-tour-editor-stop-name {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.guided-tour-editor-stop-actions {
+  display: flex;
+  gap: 2px;
+  margin-inline-start: auto;
+}
+
+.guided-tour-editor :is(.button, .icon-button) {
+  min-height: 44px;
+}
+
+.guided-tour-editor-stop-actions .icon-button {
+  width: 44px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-card);
+}
+
+.guided-tour-editor :is(.button, .icon-button):focus-visible {
+  outline: 2px solid var(--brand-orange-ink);
+  outline-offset: -2px;
+}
+
+.guided-tour-editor-footer {
+  inset-block-end: 0;
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-block-end: max(12px, env(safe-area-inset-bottom));
+  border-block-start: 1px solid var(--border-subtle);
+}

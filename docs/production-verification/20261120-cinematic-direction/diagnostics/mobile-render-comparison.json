@@ -1,0 +1,511 @@
+{
+  "date": "2026-11-20T09:38:55.525Z",
+  "origin": "https://connectlabs.navme.space",
+  "physicalDevice": false,
+  "checks": [
+    {
+      "name": "portal-dpr3",
+      "requestedDpr": 3,
+      "isMobile": true,
+      "hasTouch": true,
+      "logs": [
+        {
+          "type": "info",
+          "text": "[showcase] 0.07s Showcase app version: 26.11.3_webgl-1953-g86e605194b"
+        },
+        {
+          "type": "info",
+          "text": "[gpu-memory-budget] 0.121s GPU memory budget {name: gpu-memory-budget-data, cohort: desktop:apple m2, enabled: false, source: disabled, totalMb: undefined}"
+        },
+        {
+          "type": "info",
+          "text": "[showcase] 0.842s {maxMeshTextureQuality: 4, textureLODThreshold: 20, gpuInfo: Object}"
+        },
+        {
+          "type": "info",
+          "text": "[show-interface] 0.001s SDK show version 26.11.3_webgl-1953-g86e605194b"
+        },
+        {
+          "type": "info",
+          "text": "[SDK client] 0s Showcase SDK client version: 26.11.3_webgl-1953-g86e605194b"
+        }
+      ],
+      "mutations": [],
+      "returningVisitorIntroState": true,
+      "baseline": {
+        "file": "/tmp/connectlabs-mobile-rendering-diagnostic/portal-dpr3-initial.png",
+        "outer": {
+          "width": 390,
+          "height": 844,
+          "dpr": 3,
+          "visibility": "visible",
+          "hidden": false,
+          "focus": "BODY",
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "filter": "none",
+            "transform": "none",
+            "clipPath": "inset(0px 0px 56px)",
+            "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+            "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+          },
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+            "position": {
+              "x": -10.639009475708008,
+              "y": 1.0703413486480713,
+              "z": -12.115377426147461
+            },
+            "rotation": {
+              "x": 0.7135985530339155,
+              "y": -148.9171381979403
+            }
+          }
+        },
+        "provider": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "hidden": false,
+          "visibility": "visible",
+          "focused": false,
+          "canvases": [
+            {
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visibility": "visible",
+              "display": "block",
+              "opacity": "1",
+              "contextLost": false,
+              "contextType": "WebGL2RenderingContext"
+            }
+          ]
+        },
+        "pixels": {
+          "mean": 111.44597553146212,
+          "standardDeviation": 53.10865058069457,
+          "darkFraction": 0.07214503668116601,
+          "blankSuspected": false
+        }
+      },
+      "raf": {
+        "outer": {
+          "count": 77,
+          "elapsedMs": 1004.7000000007465
+        },
+        "provider": {
+          "count": 76,
+          "elapsedMs": 1010.4999999992542
+        }
+      },
+      "renderer": {
+        "available": true,
+        "file": "/tmp/connectlabs-mobile-rendering-diagnostic/portal-dpr3-initial-renderer.png",
+        "pixels": {
+          "mean": 112.36696470741519,
+          "standardDeviation": 53.982280359396995,
+          "darkFraction": 0.08545463428934383,
+          "blankSuspected": false
+        }
+      },
+      "afterRenderer": {
+        "file": "/tmp/connectlabs-mobile-rendering-diagnostic/portal-dpr3-after-renderer.png",
+        "outer": {
+          "width": 390,
+          "height": 844,
+          "dpr": 3,
+          "visibility": "visible",
+          "hidden": false,
+          "focus": "BODY",
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "filter": "none",
+            "transform": "none",
+            "clipPath": "inset(0px 0px 56px)",
+            "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+            "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+          },
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+            "position": {
+              "x": -10.639009475708008,
+              "y": 1.0703413486480713,
+              "z": -12.115377426147461
+            },
+            "rotation": {
+              "x": 0.7135985530339155,
+              "y": -148.9171381979403
+            }
+          }
+        },
+        "provider": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "hidden": false,
+          "visibility": "visible",
+          "focused": false,
+          "canvases": [
+            {
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visibility": "visible",
+              "display": "block",
+              "opacity": "1",
+              "contextLost": false,
+              "contextType": "WebGL2RenderingContext"
+            }
+          ]
+        },
+        "pixels": {
+          "mean": 111.44597553146212,
+          "standardDeviation": 53.10865058069457,
+          "darkFraction": 0.07214503668116601,
+          "blankSuspected": false
+        }
+      },
+      "noMask": {
+        "file": "/tmp/connectlabs-mobile-rendering-diagnostic/portal-dpr3-no-mask.png",
+        "outer": {
+          "width": 390,
+          "height": 844,
+          "dpr": 3,
+          "visibility": "visible",
+          "hidden": false,
+          "focus": "BODY",
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "filter": "none",
+            "transform": "none",
+            "clipPath": "none",
+            "maskImage": "none",
+            "webkitMaskImage": "none"
+          },
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+            "position": {
+              "x": -10.639009475708008,
+              "y": 1.0703413486480713,
+              "z": -12.115377426147461
+            },
+            "rotation": {
+              "x": 0.7135985530339155,
+              "y": -148.9171381979403
+            }
+          }
+        },
+        "provider": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "hidden": false,
+          "visibility": "visible",
+          "focused": false,
+          "canvases": [
+            {
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visibility": "visible",
+              "display": "block",
+              "opacity": "1",
+              "contextLost": false,
+              "contextType": "WebGL2RenderingContext"
+            }
+          ]
+        },
+        "pixels": {
+          "mean": 111.44597553146212,
+          "standardDeviation": 53.10865058069457,
+          "darkFraction": 0.07214503668116601,
+          "blankSuspected": false
+        }
+      },
+      "sameIframe": true,
+      "samePose": true,
+      "noMaskRenderer": {
+        "available": true,
+        "file": "/tmp/connectlabs-mobile-rendering-diagnostic/portal-dpr3-no-mask-renderer.png",
+        "pixels": {
+          "mean": 112.36696470741519,
+          "standardDeviation": 53.982280359396995,
+          "darkFraction": 0.08545463428934383,
+          "blankSuspected": false
+        }
+      },
+      "restoredMask": {
+        "file": "/tmp/connectlabs-mobile-rendering-diagnostic/portal-dpr3-restored-mask.png",
+        "outer": {
+          "width": 390,
+          "height": 844,
+          "dpr": 3,
+          "visibility": "visible",
+          "hidden": false,
+          "focus": "BODY",
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "filter": "none",
+            "transform": "none",
+            "clipPath": "inset(0px 0px 56px)",
+            "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+            "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+          },
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+            "position": {
+              "x": -10.639009475708008,
+              "y": 1.0703413486480713,
+              "z": -12.115377426147461
+            },
+            "rotation": {
+              "x": 0.7135985530339155,
+              "y": -148.9171381979403
+            }
+          }
+        },
+        "provider": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "hidden": false,
+          "visibility": "visible",
+          "focused": false,
+          "canvases": [
+            {
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visibility": "visible",
+              "display": "block",
+              "opacity": "1",
+              "contextLost": false,
+              "contextType": "WebGL2RenderingContext"
+            }
+          ]
+        },
+        "pixels": {
+          "mean": 111.44597553146212,
+          "standardDeviation": 53.10865058069457,
+          "darkFraction": 0.07214503668116601,
+          "blankSuspected": false
+        }
+      }
+    },
+    {
+      "name": "portal-dpr1",
+      "requestedDpr": 1,
+      "isMobile": true,
+      "hasTouch": true,
+      "logs": [
+        {
+          "type": "info",
+          "text": "[showcase] 0.063s Showcase app version: 26.11.3_webgl-1953-g86e605194b"
+        },
+        {
+          "type": "info",
+          "text": "[gpu-memory-budget] 0.112s GPU memory budget {name: gpu-memory-budget-data, cohort: desktop:apple m2, enabled: false, source: disabled, totalMb: undefined}"
+        },
+        {
+          "type": "info",
+          "text": "[showcase] 0.396s {maxMeshTextureQuality: 4, textureLODThreshold: 20, gpuInfo: Object}"
+        },
+        {
+          "type": "info",
+          "text": "[show-interface] 0.004s SDK show version 26.11.3_webgl-1953-g86e605194b"
+        },
+        {
+          "type": "info",
+          "text": "[SDK client] 0.001s Showcase SDK client version: 26.11.3_webgl-1953-g86e605194b"
+        }
+      ],
+      "mutations": [],
+      "returningVisitorIntroState": true,
+      "baseline": {
+        "file": "/tmp/connectlabs-mobile-rendering-diagnostic/portal-dpr1-initial.png",
+        "outer": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "visibility": "visible",
+          "hidden": false,
+          "focus": "BODY",
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "filter": "none",
+            "transform": "none",
+            "clipPath": "inset(0px 0px 56px)",
+            "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+            "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+          },
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+            "position": {
+              "x": -10.639009475708008,
+              "y": 1.0703413486480713,
+              "z": -12.115377426147461
+            },
+            "rotation": {
+              "x": 0.7135985530339155,
+              "y": -148.9171381979403
+            }
+          }
+        },
+        "provider": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "hidden": false,
+          "visibility": "visible",
+          "focused": false,
+          "canvases": [
+            {
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visibility": "visible",
+              "display": "block",
+              "opacity": "1",
+              "contextLost": false,
+              "contextType": "WebGL2RenderingContext"
+            }
+          ]
+        },
+        "pixels": {
+          "mean": 16.116691910555204,
+          "standardDeviation": 2.8089617679510943,
+          "darkFraction": 1,
+          "blankSuspected": true
+        }
+      },
+      "raf": {
+        "outer": {
+          "count": 77,
+          "elapsedMs": 1003.4999999992542
+        },
+        "provider": {
+          "count": 76,
+          "elapsedMs": 1010.3000000029806
+        }
+      },
+      "renderer": {
+        "available": true,
+        "file": "/tmp/connectlabs-mobile-rendering-diagnostic/portal-dpr1-initial-renderer.png",
+        "pixels": {
+          "mean": 15.285695672708913,
+          "standardDeviation": 3.5747642479458155,
+          "darkFraction": 1,
+          "blankSuspected": true
+        }
+      },
+      "afterRenderer": {
+        "file": "/tmp/connectlabs-mobile-rendering-diagnostic/portal-dpr1-after-renderer.png",
+        "outer": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "visibility": "visible",
+          "hidden": false,
+          "focus": "BODY",
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "filter": "none",
+            "transform": "none",
+            "clipPath": "inset(0px 0px 56px)",
+            "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+            "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+          },
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+            "position": {
+              "x": -10.639009475708008,
+              "y": 1.0703413486480713,
+              "z": -12.115377426147461
+            },
+            "rotation": {
+              "x": 0.7135985530339155,
+              "y": -148.9171381979403
+            }
+          }
+        },
+        "provider": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "hidden": false,
+          "visibility": "visible",
+          "focused": false,
+          "canvases": [
+            {
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visibility": "visible",
+              "display": "block",
+              "opacity": "1",
+              "contextLost": false,
+              "contextType": "WebGL2RenderingContext"
+            }
+          ]
+        },
+        "pixels": {
+          "mean": 16.116691910555204,
+          "standardDeviation": 2.8089617679510943,
+          "darkFraction": 1,
+          "blankSuspected": true
+        }
+      }
+    }
+  ],
+  "complete": true,
+  "browser": "124.0.6367.119"
+}

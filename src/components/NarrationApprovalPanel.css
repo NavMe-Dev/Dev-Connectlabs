@@ -1,0 +1,132 @@
+.narration-approval {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  max-width: 100%;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid var(--border, #e4ded8);
+  border-radius: 12px;
+  background: var(--surface, #fff);
+}
+.narration-approval .actions {
+  flex-wrap: wrap;
+}
+.narration-approval h4,
+.narration-approval p {
+  margin: 0;
+}
+.narration-approval label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+}
+.narration-approval-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.narration-approval input,
+.narration-approval select,
+.narration-approval textarea {
+  max-width: 100%;
+  min-width: 0;
+  padding: 9px;
+  border: 1px solid #d8d1c9;
+  border-radius: 8px;
+  background: var(--surface, #fff);
+  color: inherit;
+}
+.narration-approval .narration-approval-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+.narration-approval audio {
+  width: 100%;
+}
+.narration-approval-matrix {
+  overflow: auto;
+}
+.narration-approval-matrix table {
+  font-size: 12px;
+  border-collapse: collapse;
+}
+.narration-approval-matrix th,
+.narration-approval-matrix td {
+  padding: 8px;
+  text-align: start;
+  border-bottom: 1px solid #e4ded8;
+  white-space: nowrap;
+}
+.narration-approval-matrix button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  text-align: start;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.narration-approval-note {
+  font-size: 12px;
+  color: var(--muted, #64707b);
+}
+.narration-approval-error,
+.narration-approval-success {
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.narration-advanced-upload[open] {
+  display: grid;
+  gap: 12px;
+}
+.narration-advanced-upload summary,
+.narration-stored-provenance summary {
+  cursor: pointer;
+}
+.narration-stored-provenance p {
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+.narration-caption-review h5 {
+  margin: 0 0 8px;
+  font-size: 13px;
+}
+.narration-caption-review ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 220px;
+  overflow: auto;
+}
+.narration-caption-review li {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 6px;
+  padding: 8px;
+  border-radius: 6px;
+  background: var(--surface-secondary, #f5f6f6);
+  overflow-wrap: anywhere;
+}
+.narration-caption-review li[aria-current="true"] {
+  background: #e5f2e8;
+  outline: 1px solid #a4c6ad;
+}
+.narration-caption-review time {
+  color: var(--muted, #64707b);
+  font-size: 11px;
+}
+.narration-approval-error {
+  border: 1px solid #d98b78;
+  background: #fff2ed;
+  color: #81331f;
+}
+.narration-approval-success {
+  border: 1px solid #a4c6ad;
+  background: #edf8ef;
+  color: #265c36;
+}

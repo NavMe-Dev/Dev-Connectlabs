@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-20",
+  "url": "https://my.matterport.com/show/?m=msie3zFeryv&play=1",
+  "method": "GET",
+  "status": 403,
+  "server": "cloudflare",
+  "cfMitigated": "challenge",
+  "challengeDetected": true,
+  "modelUnavailableMessage": false,
+  "challengeSolvedOrBypassed": false,
+  "note": "A direct request after the SDK smoke-test failures received a provider challenge. This is a separate observation, not proof that every earlier timeout had the same cause. Automated retries stopped."
+}

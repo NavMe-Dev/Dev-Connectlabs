@@ -1,0 +1,14 @@
+{
+  "commit": {
+    "createdAt": "2026-11-20T06:31:49Z",
+    "id": "2188a02301ec4641476297dd330ef378c18e7a1c",
+    "message": "Preserve visual detail and add covered panorama tours with slow look around"
+  },
+  "createdAt": "2026-11-20T06:32:30.452559Z",
+  "finishedAt": "2026-11-20T06:32:49.735887Z",
+  "id": "dep-dbvuivl9el5s73ej6igg",
+  "startedAt": "2026-11-20T06:32:30.451063Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-20T06:32:49.73611Z"
+}

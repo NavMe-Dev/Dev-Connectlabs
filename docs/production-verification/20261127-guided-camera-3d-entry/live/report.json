@@ -1,0 +1,95 @@
+{
+  "checkedAt": "2026-11-27T07:09:24.232Z",
+  "target": "https://connectlabs.navme.space/experience",
+  "localCommit": "ae122d14257381d7ff624112dc09ce9347faa816",
+  "expectedDeploymentCommit": "ae122d14257381d7ff624112dc09ce9347faa816",
+  "anonymousContexts": true,
+  "trackingDisabled": true,
+  "applicationOrProviderResponsesMocked": false,
+  "physicalDevice": false,
+  "providerChallenge": {
+    "firstObservedIn": "desktop-explore",
+    "limitation": "Matterport requested human verification. No provider interaction, retry, or bypass was attempted."
+  },
+  "profiles": [
+    {
+      "name": "desktop",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "flows": [
+        {
+          "flow": "explore",
+          "status": "passed",
+          "checks": [
+            "Reception makes no provider iframe request",
+            "Explore enters 3D and requests one provider iframe",
+            "2D remains selectable with the original provider iframe retained"
+          ],
+          "providerDocumentRequests": 1,
+          "blockedBackendWrites": [],
+          "errors": [],
+          "passed": true,
+          "moduleAssets": ["/assets/index-BltZLKMT.js"],
+          "screenshotPrefix": "desktop-explore",
+          "provider": {
+            "status": "human-verification",
+            "limitation": "Matterport requested human verification. No provider interaction, retry, or bypass was attempted."
+          }
+        },
+        {
+          "flow": "available",
+          "status": "passed",
+          "checks": [
+            "Reception makes no provider iframe request",
+            "Available Spaces keeps the filtered directory in 2D without a provider request"
+          ],
+          "providerDocumentRequests": 0,
+          "blockedBackendWrites": [],
+          "errors": [],
+          "passed": true,
+          "moduleAssets": ["/assets/index-BltZLKMT.js"],
+          "screenshotPrefix": "desktop-available"
+        }
+      ]
+    },
+    {
+      "name": "phone",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "flows": [
+        {
+          "flow": "explore",
+          "status": "skipped",
+          "passed": false,
+          "reason": "An earlier provider flow requested human verification. Further provider connection attempts were stopped; this profile's live Explore flow was not verified.",
+          "providerDocumentRequests": 0,
+          "checks": []
+        },
+        {
+          "flow": "available",
+          "status": "passed",
+          "checks": [
+            "Reception makes no provider iframe request",
+            "Available Spaces keeps the filtered directory in 2D without a provider request"
+          ],
+          "providerDocumentRequests": 0,
+          "blockedBackendWrites": [],
+          "errors": [],
+          "passed": true,
+          "moduleAssets": ["/assets/index-BltZLKMT.js"],
+          "screenshotPrefix": "phone-available"
+        }
+      ]
+    }
+  ],
+  "verdict": "partial-pass-provider-limitation",
+  "summary": {
+    "passed": 3,
+    "failed": 0,
+    "skipped": 1
+  }
+}

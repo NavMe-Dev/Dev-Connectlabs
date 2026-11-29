@@ -1,0 +1,29 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "results": [
+    {
+      "width": 1440,
+      "errors": [],
+      "writes": [],
+      "checks": [
+        "Native Floor Plan stays in model with footer, pan and zoom",
+        "2D drawing retains footer, pan and zoom",
+        "Accessibility works in 2D; Walkthrough returns to same viewer",
+        "Global search matches L3 to L-3, with empty state; retained viewer; no writes or runtime errors"
+      ],
+      "pass": true
+    },
+    {
+      "width": 390,
+      "errors": [],
+      "writes": [],
+      "checks": [
+        "Native Floor Plan stays in model with footer, pan and zoom",
+        "2D drawing retains footer, pan and zoom",
+        "Accessibility works in 2D; Walkthrough returns to same viewer",
+        "Global search matches L3 to L-3, with empty state; retained viewer; no writes or runtime errors"
+      ],
+      "pass": true
+    }
+  ]
+}

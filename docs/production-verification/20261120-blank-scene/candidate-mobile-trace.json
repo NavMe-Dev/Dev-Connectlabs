@@ -1,0 +1,1223 @@
+{
+  "date": "2026-11-20T11:37:24.737Z",
+  "origin": "http://127.0.0.1:5173",
+  "expectedCommit": "240819c3ac8e82e3d805a991a905c9fa1f8d54af",
+  "sourceCommit": "240819c3ac8e82e3d805a991a905c9fa1f8d54af",
+  "requestedRoomLabel": "L-2",
+  "qualification": "One fresh normal Chrome process per selected profile; anonymous desktop/mobile contexts; existing app SDK subscriptions and supported Renderer.takeScreenShot only. Settled raw provider images must pass a broad blank/placeholder pixel gate. This does not certify image quality, full-resolution textures, local scan defects, or physical devices. App and iframe-region screenshots retain composited application overlays; raw scene captures exclude them.",
+  "profiles": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "physicalDevice": false,
+      "scenes": [
+        {
+          "kind": "room",
+          "id": "6e8a2340-b2c8-4893-b0e6-bc7df6435198",
+          "label": "L-2",
+          "targetSweep": "6nprfa8es6nyapdqntd334tqb",
+          "expectedHeading": {
+            "x": 4.45994372470337,
+            "y": -178.968217519695
+          },
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "6nprfa8es6nyapdqntd334tqb",
+            "position": {
+              "x": -12.728407859802246,
+              "y": 1.0805978775024414,
+              "z": -0.4136912524700165
+            },
+            "rotation": {
+              "x": 4.45994372470337,
+              "y": -178.968217519695
+            },
+            "projection": [
+              2.8203134536743164,
+              0,
+              0,
+              0,
+              0,
+              1.3032253980636597,
+              0,
+              0,
+              0,
+              0,
+              -1.0000666379928589,
+              -0.2000066637992859,
+              0,
+              0,
+              -1,
+              0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "6nprfa8es6nyapdqntd334tqb",
+            "position": {
+              "x": -12.728407859802246,
+              "y": 1.0805978775024414,
+              "z": -0.4136912524700165
+            },
+            "rotation": {
+              "x": 4.45994372470337,
+              "y": -178.968217519695
+            },
+            "projection": [
+              2.8203134536743164,
+              0,
+              0,
+              0,
+              0,
+              1.3032253980636597,
+              0,
+              0,
+              0,
+              0,
+              -1.0000666379928589,
+              -0.2000066637992859,
+              0,
+              0,
+              -1,
+              0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "renderedScene": {
+            "status": "rendered",
+            "reason": "decoded-scene-has-broad-visible-variation",
+            "metrics": {
+              "samples": 9216,
+              "opaqueFraction": 1,
+              "meanLuma": 191.02993237848466,
+              "lumaDeviation": 23.711912636581747,
+              "lumaP02": 80.7862,
+              "lumaP98": 203.4842,
+              "lumaRange": 122.698,
+              "colorRange": 126,
+              "chromaP95": 16,
+              "darkFraction": 0.009982638888888888
+            },
+            "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+            "file": "mobile-room-after10s-raw-scene.jpg",
+            "source": "public-Renderer.takeScreenShot",
+            "requested": {
+              "width": 1170,
+              "height": 2532
+            },
+            "decoded": {
+              "width": 1170,
+              "height": 2532
+            },
+            "sampledAfterProviderArrival": true
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true
+        },
+        {
+          "kind": "equipment",
+          "id": "d5ec7407-dc5d-4fcd-b497-a8aea11ba56b",
+          "label": "Bambu 3D Printer",
+          "targetSweep": "m5arrkr6ut51isyw8k0pxz6cd",
+          "expectedHeading": {
+            "x": 9.798318605397721,
+            "y": -54.97044768094808
+          },
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.829408645629883,
+              "y": 1.083944320678711,
+              "z": 4.304071426391602
+            },
+            "rotation": {
+              "x": 9.798318605397721,
+              "y": -54.97044768094808
+            },
+            "projection": [
+              2.8203134536743164,
+              0,
+              0,
+              0,
+              0,
+              1.3032253980636597,
+              0,
+              0,
+              0,
+              0,
+              -1.0000666379928589,
+              -0.2000066637992859,
+              0,
+              0,
+              -1,
+              0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.829408645629883,
+              "y": 1.083944320678711,
+              "z": 4.304071426391602
+            },
+            "rotation": {
+              "x": 9.798318605397721,
+              "y": -54.97044768094808
+            },
+            "projection": [
+              2.8203134536743164,
+              0,
+              0,
+              0,
+              0,
+              1.3032253980636597,
+              0,
+              0,
+              0,
+              0,
+              -1.0000666379928589,
+              -0.2000066637992859,
+              0,
+              0,
+              -1,
+              0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "renderedScene": {
+            "status": "rendered",
+            "reason": "decoded-scene-has-broad-visible-variation",
+            "metrics": {
+              "samples": 9216,
+              "opaqueFraction": 1,
+              "meanLuma": 148.1519446397599,
+              "lumaDeviation": 62.38223826130867,
+              "lumaP02": 11.103,
+              "lumaP98": 237.77419999999998,
+              "lumaRange": 226.67119999999997,
+              "colorRange": 236,
+              "chromaP95": 47,
+              "darkFraction": 0.0802951388888889
+            },
+            "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+            "file": "mobile-equipment-after10s-raw-scene.jpg",
+            "source": "public-Renderer.takeScreenShot",
+            "requested": {
+              "width": 1170,
+              "height": 2532
+            },
+            "decoded": {
+              "width": 1170,
+              "height": 2532
+            },
+            "sampledAfterProviderArrival": true
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true
+        },
+        {
+          "kind": "tour",
+          "id": "d050cc98-1b17-4738-9f53-08d8142aad63",
+          "label": "C-1",
+          "targetSweep": "z72m7umi199i9ucc5xxkyb2td",
+          "expectedHeading": {
+            "x": 0.202912252211284,
+            "y": -43.8441617051903
+          },
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            },
+            "projection": [
+              2.8203134536743164,
+              0,
+              0,
+              0,
+              0,
+              1.3032253980636597,
+              0,
+              0,
+              0,
+              0,
+              -1.0000666379928589,
+              -0.2000066637992859,
+              0,
+              0,
+              -1,
+              0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            },
+            "projection": [
+              2.8203134536743164,
+              0,
+              0,
+              0,
+              0,
+              1.3032253980636597,
+              0,
+              0,
+              0,
+              0,
+              -1.0000666379928589,
+              -0.2000066637992859,
+              0,
+              0,
+              -1,
+              0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "renderedScene": {
+            "status": "rendered",
+            "reason": "decoded-scene-has-broad-visible-variation",
+            "metrics": {
+              "samples": 9216,
+              "opaqueFraction": 1,
+              "meanLuma": 143.6676105685778,
+              "lumaDeviation": 56.06638919105673,
+              "lumaP02": 29.3152,
+              "lumaP98": 233.93179999999998,
+              "lumaRange": 204.61659999999998,
+              "colorRange": 219,
+              "chromaP95": 64,
+              "darkFraction": 0.03797743055555555
+            },
+            "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+            "file": "mobile-tour-after10s-raw-scene.jpg",
+            "source": "public-Renderer.takeScreenShot",
+            "requested": {
+              "width": 1170,
+              "height": 2532
+            },
+            "decoded": {
+              "width": 1170,
+              "height": 2532
+            },
+            "sampledAfterProviderArrival": true
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true
+        }
+      ],
+      "mutations": [],
+      "providerFailures": [],
+      "telemetryDiagnostics": [],
+      "consoleErrors": [],
+      "runtimeErrors": [],
+      "renderChecks": [
+        {
+          "endpoint": "mobile-initial-after10s",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 124.13353263888786,
+            "lumaDeviation": 61.55910212545324,
+            "lumaP02": 16.5316,
+            "lumaP98": 215.84640000000002,
+            "lumaRange": 199.31480000000002,
+            "colorRange": 212,
+            "chromaP95": 136,
+            "darkFraction": 0.10731336805555555
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-initial-after10s-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        {
+          "endpoint": "mobile-room-after10s",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 191.02993237848466,
+            "lumaDeviation": 23.711912636581747,
+            "lumaP02": 80.7862,
+            "lumaP98": 203.4842,
+            "lumaRange": 122.698,
+            "colorRange": 126,
+            "chromaP95": 16,
+            "darkFraction": 0.009982638888888888
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-room-after10s-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        {
+          "endpoint": "mobile-equipment-after10s",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 148.1519446397599,
+            "lumaDeviation": 62.38223826130867,
+            "lumaP02": 11.103,
+            "lumaP98": 237.77419999999998,
+            "lumaRange": 226.67119999999997,
+            "colorRange": 236,
+            "chromaP95": 47,
+            "darkFraction": 0.0802951388888889
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-equipment-after10s-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        {
+          "endpoint": "mobile-tour-after10s",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 143.6676105685778,
+            "lumaDeviation": 56.06638919105673,
+            "lumaP02": 29.3152,
+            "lumaP98": 233.93179999999998,
+            "lumaRange": 204.61659999999998,
+            "colorRange": 219,
+            "chromaP95": 64,
+            "darkFraction": 0.03797743055555555
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-tour-after10s-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        {
+          "endpoint": "mobile-tour-next-after10s",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 124.11450525173797,
+            "lumaDeviation": 71.85788972844438,
+            "lumaP02": 1.4371999999999998,
+            "lumaP98": 236.4092,
+            "lumaRange": 234.972,
+            "colorRange": 246,
+            "chromaP95": 61,
+            "darkFraction": 0.1684027777777778
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-tour-next-after10s-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        {
+          "endpoint": "mobile-l2-after10s",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 191.0294983507069,
+            "lumaDeviation": 23.71228207330299,
+            "lumaP02": 80.7862,
+            "lumaP98": 203.4842,
+            "lumaRange": 122.698,
+            "colorRange": 126,
+            "chromaP95": 16,
+            "darkFraction": 0.009982638888888888
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-l2-after10s-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        {
+          "endpoint": "mobile-l2-after-2d-return",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 191.0294983507069,
+            "lumaDeviation": 23.71228207330299,
+            "lumaP02": 80.7862,
+            "lumaP98": 203.4842,
+            "lumaRange": 122.698,
+            "colorRange": 126,
+            "chromaP95": 16,
+            "darkFraction": 0.009982638888888888
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-l2-after-2d-return-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        {
+          "endpoint": "mobile-manual-reload-initial",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 124.13353263888786,
+            "lumaDeviation": 61.55910212545324,
+            "lumaP02": 16.5316,
+            "lumaP98": 215.84640000000002,
+            "lumaRange": 199.31480000000002,
+            "colorRange": 212,
+            "chromaP95": 136,
+            "darkFraction": 0.10731336805555555
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-manual-reload-initial-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        {
+          "endpoint": "mobile-l2-after-manual-reload",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 191.02993237848466,
+            "lumaDeviation": 23.711912636581747,
+            "lumaP02": 80.7862,
+            "lumaP98": 203.4842,
+            "lumaRange": 122.698,
+            "colorRange": 126,
+            "chromaP95": 16,
+            "darkFraction": 0.009982638888888888
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-l2-after-manual-reload-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        }
+      ],
+      "requiredRenderChecks": 9,
+      "complete": true,
+      "sourceCounts": {
+        "rooms": 74,
+        "viewpoints": 52,
+        "equipment": 22
+      },
+      "modelId": "msie3zFeryv",
+      "enabledSweeps": 219,
+      "initialRenderedScene": {
+        "status": "rendered",
+        "reason": "decoded-scene-has-broad-visible-variation",
+        "metrics": {
+          "samples": 9216,
+          "opaqueFraction": 1,
+          "meanLuma": 124.13353263888786,
+          "lumaDeviation": 61.55910212545324,
+          "lumaP02": 16.5316,
+          "lumaP98": 215.84640000000002,
+          "lumaRange": 199.31480000000002,
+          "colorRange": 212,
+          "chromaP95": 136,
+          "darkFraction": 0.10731336805555555
+        },
+        "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+        "file": "mobile-initial-after10s-raw-scene.jpg",
+        "source": "public-Renderer.takeScreenShot",
+        "requested": {
+          "width": 1170,
+          "height": 2532
+        },
+        "decoded": {
+          "width": 1170,
+          "height": 2532
+        },
+        "sampledAfterProviderArrival": true
+      },
+      "nextStopTransition": {
+        "from": "C-1",
+        "to": "C-2",
+        "frames": [
+          {
+            "elapsedMs": 540,
+            "file": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-next-00.png",
+            "phase": "traveling",
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "k5m528r3tdxi6asss4880pp8b",
+              "position": {
+                "x": -8.060256958007812,
+                "y": 1.087498426437378,
+                "z": -5.2842607498168945
+              },
+              "rotation": {
+                "x": -3.1171915439268103,
+                "y": -125.780243039002
+              },
+              "projection": [
+                2.8203134536743164,
+                0,
+                0,
+                0,
+                0,
+                1.3032253980636597,
+                0,
+                0,
+                0,
+                0,
+                -1.0000666379928589,
+                -0.2000066637992859,
+                0,
+                0,
+                -1,
+                0
+              ]
+            }
+          },
+          {
+            "elapsedMs": 932,
+            "file": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-next-01.png",
+            "phase": "traveling",
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "k5m528r3tdxi6asss4880pp8b",
+              "position": {
+                "x": -8.060256958007812,
+                "y": 1.087498426437378,
+                "z": -5.2842607498168945
+              },
+              "rotation": {
+                "x": -3.1171915439268103,
+                "y": -125.780243039002
+              },
+              "projection": [
+                2.8203134536743164,
+                0,
+                0,
+                0,
+                0,
+                1.3032253980636597,
+                0,
+                0,
+                0,
+                0,
+                -1.0000666379928589,
+                -0.2000066637992859,
+                0,
+                0,
+                -1,
+                0
+              ]
+            }
+          },
+          {
+            "elapsedMs": 1422,
+            "file": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-next-02.png",
+            "phase": "exploring",
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "k5m528r3tdxi6asss4880pp8b",
+              "position": {
+                "x": -8.060256958007812,
+                "y": 1.087498426437378,
+                "z": -5.2842607498168945
+              },
+              "rotation": {
+                "x": -3.1171915439268103,
+                "y": -125.780243039002
+              },
+              "projection": [
+                2.8203134536743164,
+                0,
+                0,
+                0,
+                0,
+                1.3032253980636597,
+                0,
+                0,
+                0,
+                0,
+                -1.0000666379928589,
+                -0.2000066637992859,
+                0,
+                0,
+                -1,
+                0
+              ]
+            }
+          }
+        ],
+        "arrived": true,
+        "trace": [
+          {
+            "elapsedMs": 511,
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "z72m7umi199i9ucc5xxkyb2td",
+              "position": {
+                "x": -8.060256958007812,
+                "y": 1.087498426437378,
+                "z": -5.2842607498168945
+              },
+              "rotation": {
+                "x": -3.1171915439268103,
+                "y": -125.780243039002
+              },
+              "projection": [
+                2.8203134536743164,
+                0,
+                0,
+                0,
+                0,
+                1.3032253980636597,
+                0,
+                0,
+                0,
+                0,
+                -1.0000666379928589,
+                -0.2000066637992859,
+                0,
+                0,
+                -1,
+                0
+              ]
+            }
+          },
+          {
+            "elapsedMs": 511.1000000014901,
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "k5m528r3tdxi6asss4880pp8b",
+              "position": {
+                "x": -8.060256958007812,
+                "y": 1.087498426437378,
+                "z": -5.2842607498168945
+              },
+              "rotation": {
+                "x": -3.1171915439268103,
+                "y": -125.780243039002
+              },
+              "projection": [
+                2.8203134536743164,
+                0,
+                0,
+                0,
+                0,
+                1.3032253980636597,
+                0,
+                0,
+                0,
+                0,
+                -1.0000666379928589,
+                -0.2000066637992859,
+                0,
+                0,
+                -1,
+                0
+              ]
+            }
+          }
+        ],
+        "renderedScene": {
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 124.11450525173797,
+            "lumaDeviation": 71.85788972844438,
+            "lumaP02": 1.4371999999999998,
+            "lumaP98": 236.4092,
+            "lumaRange": 234.972,
+            "colorRange": 246,
+            "chromaP95": 61,
+            "darkFraction": 0.1684027777777778
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-tour-next-after10s-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        }
+      },
+      "recovery": {
+        "roomId": "6e8a2340-b2c8-4893-b0e6-bc7df6435198",
+        "floorId": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+        "label": "L-2",
+        "targetSweep": "6nprfa8es6nyapdqntd334tqb",
+        "expectedHeading": {
+          "x": 4.45994372470337,
+          "y": -178.968217519695
+        },
+        "qualification": "Phone tools retain their established behavior: close details to expose Reload 3D. Verify the page, floor, filter and view survive, then explicitly revisit L-2 after reconnection. Selected-details preservation under blank-alert Retry is tested separately with controlled fixtures.",
+        "complete": true,
+        "l2": {
+          "kind": "l2",
+          "expectedHeading": {
+            "x": 4.45994372470337,
+            "y": -178.968217519695
+          },
+          "targetSweep": "6nprfa8es6nyapdqntd334tqb",
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "6nprfa8es6nyapdqntd334tqb",
+            "position": {
+              "x": -12.728407859802246,
+              "y": 1.0805978775024414,
+              "z": -0.4136912524700165
+            },
+            "rotation": {
+              "x": 4.45994372470337,
+              "y": -178.968217519695
+            },
+            "projection": [
+              2.8203134536743164,
+              0,
+              0,
+              0,
+              0,
+              1.3032253980636597,
+              0,
+              0,
+              0,
+              0,
+              -1.0000666379928589,
+              -0.2000066637992859,
+              0,
+              0,
+              -1,
+              0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "6nprfa8es6nyapdqntd334tqb",
+            "position": {
+              "x": -12.728407859802246,
+              "y": 1.0805978775024414,
+              "z": -0.4136912524700165
+            },
+            "rotation": {
+              "x": 4.45994372470337,
+              "y": -178.968217519695
+            },
+            "projection": [
+              2.8203134536743164,
+              0,
+              0,
+              0,
+              0,
+              1.3032253980636597,
+              0,
+              0,
+              0,
+              0,
+              -1.0000666379928589,
+              -0.2000066637992859,
+              0,
+              0,
+              -1,
+              0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "renderedScene": {
+            "status": "rendered",
+            "reason": "decoded-scene-has-broad-visible-variation",
+            "metrics": {
+              "samples": 9216,
+              "opaqueFraction": 1,
+              "meanLuma": 191.0294983507069,
+              "lumaDeviation": 23.71228207330299,
+              "lumaP02": 80.7862,
+              "lumaP98": 203.4842,
+              "lumaRange": 122.698,
+              "colorRange": 126,
+              "chromaP95": 16,
+              "darkFraction": 0.009982638888888888
+            },
+            "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+            "file": "mobile-l2-after10s-raw-scene.jpg",
+            "source": "public-Renderer.takeScreenShot",
+            "requested": {
+              "width": 1170,
+              "height": 2532
+            },
+            "decoded": {
+              "width": 1170,
+              "height": 2532
+            },
+            "sampledAfterProviderArrival": true
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true
+        },
+        "statusFilter": "Reserved",
+        "after2DReturn": {
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 191.0294983507069,
+            "lumaDeviation": 23.71228207330299,
+            "lumaP02": 80.7862,
+            "lumaP98": 203.4842,
+            "lumaRange": 122.698,
+            "colorRange": 126,
+            "chromaP95": 16,
+            "darkFraction": 0.009982638888888888
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-l2-after-2d-return-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        "sameIframeAfter2D": true,
+        "observedFreshSdk": true,
+        "providerIframeReplaced": true,
+        "samePage": true,
+        "reloadedInitial": {
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 124.13353263888786,
+            "lumaDeviation": 61.55910212545324,
+            "lumaP02": 16.5316,
+            "lumaP98": 215.84640000000002,
+            "lumaRange": 199.31480000000002,
+            "colorRange": 212,
+            "chromaP95": 136,
+            "darkFraction": 0.10731336805555555
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-manual-reload-initial-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        "explicitlyRevisitedL2": true,
+        "afterManualReload": {
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 191.02993237848466,
+            "lumaDeviation": 23.711912636581747,
+            "lumaP02": 80.7862,
+            "lumaP98": 203.4842,
+            "lumaRange": 122.698,
+            "colorRange": 126,
+            "chromaP95": 16,
+            "darkFraction": 0.009982638888888888
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-l2-after-manual-reload-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        },
+        "filterPreservedAfterReload": true,
+        "viewPreservedAfterReload": true,
+        "sameIframeAfterReloadReturn": true
+      }
+    }
+  ],
+  "complete": true,
+  "visualReview": {
+    "reviewed": true,
+    "captures": [
+      "mobile-l2-after-manual-reload-app.png",
+      "mobile-l2-after-manual-reload-raw-scene.jpg",
+      "mobile-tour-next-after10s-raw-scene.jpg"
+    ],
+    "observations": [
+      "L-2 remains a rendered wall/sign photograph after manual provider reload and explicit mobile revisit; the app card exposes one Share action.",
+      "The independent settled C-2 raw photograph shows intact detailed chair, carpet, table and ceiling, without the previously observed reconstructed-mesh tearing."
+    ],
+    "qualification": "These saved photographs and app views were reviewed. This is not every-frame, source-texture, or physical-device certification; the original intermittent black-scene cause remains unproven."
+  },
+  "renderGate": {
+    "passed": true,
+    "qualification": "All settled raw provider scene captures must be rendered; blank and unknown evidence fail."
+  },
+  "browser": "158.0.8127.18"
+}

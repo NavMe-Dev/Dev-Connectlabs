@@ -1,0 +1,27 @@
+{
+  "localDiagnostic": {
+    "sourceWasDirty": true,
+    "recordedCommitIsBaseOnly": true,
+    "transitionCoverPresent": false,
+    "purpose": "Observe real provider tile streaming and same-point rotation before implementing the loading cover."
+  },
+  "production": {
+    "runtimeRelease": "2188a02301ec4641476297dd330ef378c18e7a1c",
+    "customDomainAssetsMatched": 78,
+    "renderAssetsMatched": 78,
+    "firstDiagnostic": "Desktop passed; mobile document navigation timed out.",
+    "focusedMobileDiagnostic": "Failed: native imagery remained soft and tour arrival exceeded30seconds.",
+    "diagnosticScriptChange": "Focused mobile check waits for DOMContentLoaded up to60seconds; SDK and image checks stay explicit. Runtime release unchanged.",
+    "physicalPhoneTested": false,
+    "mobileEmulation": {
+      "outerRequestedDpr": 3,
+      "providerIframeObservedDpr": 1,
+      "physicalPhoneRenderingConclusion": "Not established; no provider retina-limit claim."
+    }
+  },
+  "scope": {
+    "ownerExportAccess": false,
+    "userChoice": "Keep hosted Matterport only",
+    "sourceMeshEdited": false
+  }
+}

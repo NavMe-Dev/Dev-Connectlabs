@@ -1,0 +1,15 @@
+{
+  "sourceCommit": "240819c3ac8e82e3d805a991a905c9fa1f8d54af",
+  "applicationBuildCommit": "164f1d2e499f9423db96ac24f232440f93b6ce45",
+  "applicationAndBuildInputsUnchangedAfterBuild": true,
+  "isolatedCheckout": true,
+  "trackedSourceCleanBeforeProductionVerification": true,
+  "dependencies": "Existing dependencies linked into the isolated checkout.",
+  "unit": {
+    "passed": 434,
+    "files": 52
+  },
+  "typescript": "passed",
+  "productionBuild": "passed",
+  "servedFilesMatchingBuild": 83
+}

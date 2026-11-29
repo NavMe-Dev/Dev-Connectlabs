@@ -1,0 +1,78 @@
+{
+  "status": "source-snapshot-for-review",
+  "reviewRequired": true,
+  "stops": [
+    {
+      "tour": "connectlabs experience",
+      "publishedVersionId": "f3049fea-62da-4048-9bef-b593b20b6323",
+      "stableStopId": "custom:09f13078-a02d-4ce1-aade-fbba4bf439e1",
+      "englishScriptSha256": "d14f65043b31253d01299295452e2a04a50da173a25ee9aace6e664fa9d9442b",
+      "source": {
+        "title": "C-3",
+        "description": "Let's start with the cafe, a welcoming space designed to bring people together.\n\nUnlike traditional office break rooms, this area encourages members to step away from their workstations, enjoy a coffee, meet other members and exchange ideas.\n\nWhether it's an informal conversation, a quick meeting or simply a moment to relax, the cafe helps create a sense of community.\n\nSometimes, the best ideas begin with a simple conversation.",
+        "narration": "Let's start with the cafe, a welcoming space designed to bring people together.\n\nUnlike traditional office break rooms, this area encourages members to step away from their workstations, enjoy a coffee, meet other members and exchange ideas.\n\nWhether it's an informal conversation, a quick meeting or simply a moment to relax, the cafe helps create a sense of community.\n\nSometimes, the best ideas begin with a simple conversation.",
+        "audioDescription": ""
+      }
+    },
+    {
+      "tour": "connectlabs experience",
+      "publishedVersionId": "f3049fea-62da-4048-9bef-b593b20b6323",
+      "stableStopId": "custom:6efb9a2b-2223-403c-95a1-860e2826e4c2",
+      "englishScriptSha256": "a286c4439abd40e734cf41388883ab61888953fa2450aafc769b8632ef4e4bfa",
+      "source": {
+        "title": "R705",
+        "description": "Art plays an important role in shaping the atmosphere of this workspace.\n\nThroughout the building, you'll find artwork created by local artists, bringing colour, personality and inspiration into the environment.\n\nQuarterly public art shows, organized in collaboration with local arts organizations, provide opportunities for artists, scientists, entrepreneurs and community members to meet and exchange ideas.\n\nThe artwork also changes over time, so every visit can offer something new to discover.",
+        "narration": "Art plays an important role in shaping the atmosphere of this workspace.\n\nThroughout the building, you'll find artwork created by local artists, bringing colour, personality and inspiration into the environment.\n\nQuarterly public art shows, organized in collaboration with local arts organizations, provide opportunities for artists, scientists, entrepreneurs and community members to meet and exchange ideas.\n\nThe artwork also changes over time, so every visit can offer something new to discover.",
+        "audioDescription": ""
+      }
+    },
+    {
+      "tour": "Equipment Tour",
+      "publishedVersionId": "1ddf43c9-6d97-4eaf-b8fa-53dbee7e6481",
+      "stableStopId": "custom:legacy-equipment-950ecf1c-0fdf-45b7-84ba-b0d3b7a5d67d",
+      "englishScriptSha256": "497cfe3bf211414d368cc330fef67a058fa824a44907be802c5224310870ada0",
+      "source": {
+        "title": "L-1 · Core Lab",
+        "description": "Explore the equipment in this lab.",
+        "narration": "Explore the equipment in this lab.",
+        "audioDescription": ""
+      }
+    },
+    {
+      "tour": "Equipment Tour",
+      "publishedVersionId": "1ddf43c9-6d97-4eaf-b8fa-53dbee7e6481",
+      "stableStopId": "custom:legacy-equipment-a1b5b297-987a-4f56-a6f2-9bd801e43fc6",
+      "englishScriptSha256": "497cfe3bf211414d368cc330fef67a058fa824a44907be802c5224310870ada0",
+      "source": {
+        "title": "L-15",
+        "description": "Explore the equipment in this lab.",
+        "narration": "Explore the equipment in this lab.",
+        "audioDescription": ""
+      }
+    },
+    {
+      "tour": "Equipment Tour",
+      "publishedVersionId": "1ddf43c9-6d97-4eaf-b8fa-53dbee7e6481",
+      "stableStopId": "custom:legacy-equipment-7f68b622-39fc-4efe-a37d-001a2ed1234f",
+      "englishScriptSha256": "497cfe3bf211414d368cc330fef67a058fa824a44907be802c5224310870ada0",
+      "source": {
+        "title": "L-35",
+        "description": "Explore the equipment in this lab.",
+        "narration": "Explore the equipment in this lab.",
+        "audioDescription": ""
+      }
+    },
+    {
+      "tour": "Equipment Tour",
+      "publishedVersionId": "1ddf43c9-6d97-4eaf-b8fa-53dbee7e6481",
+      "stableStopId": "custom:legacy-equipment-db2979de-30c9-41cc-81b3-fc2d3e2b88b9",
+      "englishScriptSha256": "497cfe3bf211414d368cc330fef67a058fa824a44907be802c5224310870ada0",
+      "source": {
+        "title": "L-36",
+        "description": "Explore the equipment in this lab.",
+        "narration": "Explore the equipment in this lab.",
+        "audioDescription": ""
+      }
+    }
+  ]
+}

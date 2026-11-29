@@ -1,0 +1,19 @@
+.master-amenities {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 14px;
+}
+.master-amenities label {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  gap: 10px;
+}
+.master-amenities input[type="checkbox"] {
+  width: 20px;
+  min-height: 20px;
+  height: 20px;
+}

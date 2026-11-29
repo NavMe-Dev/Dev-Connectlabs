@@ -1,0 +1,444 @@
+{
+  "date": "2026-11-20T06:37:36.626Z",
+  "baseUrl": "https://connectlabs.navme.space/",
+  "sourceCommit": "2188a02301ec4641476297dd330ef378c18e7a1c",
+  "sourceWorktreeDirty": true,
+  "expectedModel": "msie3zFeryv",
+  "interpretation": "Settled camera, pixel dimensions and elapsed time do not certify full-resolution panorama textures.",
+  "requestedQualityOverrides": [],
+  "expectedViewports": [
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 3
+    }
+  ],
+  "checks": [
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 3,
+        "physicalDevice": false
+      },
+      "publication": {
+        "status": 200,
+        "models": ["msie3zFeryv"],
+        "rooms": 74
+      },
+      "providerFailures": [
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c4e77255958c43b880eab5b4a5eb2660/512_face4_0_0.jpg",
+          "error": "net::ERR_ABORTED",
+          "cancelled": true
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c4e77255958c43b880eab5b4a5eb2660/512_face5_0_0.jpg",
+          "error": "net::ERR_ABORTED",
+          "cancelled": true
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a9378d68c6244d00a06529f3980ced86/512_face0_0_0.jpg",
+          "error": "net::ERR_ABORTED",
+          "cancelled": true
+        }
+      ],
+      "providerImages": [
+        {
+          "path": "https://cdn-2.matterport.com/apifs/models/msie3zFeryv/images/iAEUB2HRQBV/11.10.2026_19.25.44.jpg",
+          "status": 200,
+          "contentType": "image/webp",
+          "declaredBytes": 32024
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/atlas.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 2440
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 53765
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 49699
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 67710
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 52570
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 26016
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 53432
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/surface_grid_planar_256.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 878
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/vert_arrows.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 1401
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/scope.svg",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "declaredBytes": null
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/pinAnchor.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 4691
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/tagColor.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 3593
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c4e77255958c43b880eab5b4a5eb2660/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 40341
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/logo-white.svg",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "declaredBytes": null
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/nav_help_mouse_drag_left.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 3016
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c4e77255958c43b880eab5b4a5eb2660/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 45901
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c4e77255958c43b880eab5b4a5eb2660/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 34516
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c4e77255958c43b880eab5b4a5eb2660/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 56329
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43085
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 23097
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 84961
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a9378d68c6244d00a06529f3980ced86/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 49547
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c4e77255958c43b880eab5b4a5eb2660/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 67337
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 45575
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 23686
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 46620
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c4e77255958c43b880eab5b4a5eb2660/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 37756
+        }
+      ],
+      "runtimeErrors": [],
+      "backendMutations": [],
+      "samples": [
+        {
+          "name": "arrival",
+          "observedAt": "2026-11-20T06:37:49.814Z",
+          "elapsedMs": 28,
+          "audit": {
+            "phase": "appphase.playing",
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              },
+              "rotation": {
+                "x": 0.7135985530339155,
+                "y": -148.9171381979403
+              }
+            },
+            "sweep": {
+              "id": "5c7umhx893rutgm9f6x8u5x3d",
+              "sid": "5c7umhx893rutgm9f6x8u5x3d",
+              "uuid": "8bb3ff4cea8f445bbccf71f4f85fa8d0",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              }
+            }
+          },
+          "iframeBounds": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          },
+          "provider": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvases": [
+              {
+                "backing": {
+                  "width": 390,
+                  "height": 844
+                },
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 390,
+                  "height": 844,
+                  "top": 0,
+                  "right": 390,
+                  "bottom": 844,
+                  "left": 0
+                },
+                "filter": "none",
+                "transform": "none"
+              }
+            ]
+          },
+          "providerImageResponses": 18,
+          "sdkScreenshot": "390-3x-arrival-sdk.jpg",
+          "sdkResolution": {
+            "width": 1170,
+            "height": 2532
+          }
+        },
+        {
+          "name": "after-5-seconds",
+          "observedAt": "2026-11-20T06:37:54.796Z",
+          "elapsedMs": 5010,
+          "audit": {
+            "phase": "appphase.playing",
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              },
+              "rotation": {
+                "x": 0.7135985530339155,
+                "y": -148.9171381979403
+              }
+            },
+            "sweep": {
+              "id": "5c7umhx893rutgm9f6x8u5x3d",
+              "sid": "5c7umhx893rutgm9f6x8u5x3d",
+              "uuid": "8bb3ff4cea8f445bbccf71f4f85fa8d0",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              }
+            }
+          },
+          "iframeBounds": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          },
+          "provider": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvases": [
+              {
+                "backing": {
+                  "width": 390,
+                  "height": 844
+                },
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 390,
+                  "height": 844,
+                  "top": 0,
+                  "right": 390,
+                  "bottom": 844,
+                  "left": 0
+                },
+                "filter": "none",
+                "transform": "none"
+              }
+            ]
+          },
+          "providerImageResponses": 19,
+          "sdkScreenshot": "390-3x-after-5-seconds-sdk.jpg",
+          "sdkResolution": {
+            "width": 1170,
+            "height": 2532
+          }
+        },
+        {
+          "name": "after-10-seconds",
+          "observedAt": "2026-11-20T06:37:59.799Z",
+          "elapsedMs": 10013,
+          "audit": {
+            "phase": "appphase.playing",
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              },
+              "rotation": {
+                "x": 0.7135985530339155,
+                "y": -148.9171381979403
+              }
+            },
+            "sweep": {
+              "id": "5c7umhx893rutgm9f6x8u5x3d",
+              "sid": "5c7umhx893rutgm9f6x8u5x3d",
+              "uuid": "8bb3ff4cea8f445bbccf71f4f85fa8d0",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              }
+            }
+          },
+          "iframeBounds": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          },
+          "provider": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvases": [
+              {
+                "backing": {
+                  "width": 390,
+                  "height": 844
+                },
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 390,
+                  "height": 844,
+                  "top": 0,
+                  "right": 390,
+                  "bottom": 844,
+                  "left": 0
+                },
+                "filter": "none",
+                "transform": "none"
+              }
+            ]
+          },
+          "providerImageResponses": 19,
+          "sdkScreenshot": "390-3x-after-10-seconds-sdk.jpg",
+          "sdkResolution": {
+            "width": 1170,
+            "height": 2532
+          }
+        }
+      ],
+      "complete": false,
+      "modelId": "msie3zFeryv",
+      "providerHumanVerification": false,
+      "providerModelUnavailable": false,
+      "samePose": true,
+      "viewerRetained": true,
+      "tour": {
+        "verified": false
+      },
+      "failure": "expect(locator).toHaveAttribute(expected) failed\n\nLocator:  getByRole('dialog', { name: 'Guided tours', exact: true })\nExpected: \"exploring\"\nReceived: \"traveling\"\nTimeout:  30000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" getByRole('dialog', { name: 'Guided tours', exact: true }) with timeout 30000ms\n  - waiting for getByRole('dialog', { name: 'Guided tours', exact: true })\n    63 × locator resolved to <section role=\"dialog\" aria-modal=\"false\" data-layout=\"phone\" data-started=\"true\" data-focused="
+    }
+  ],
+  "verdict": "failed",
+  "browser": "124.0.6367.119"
+}

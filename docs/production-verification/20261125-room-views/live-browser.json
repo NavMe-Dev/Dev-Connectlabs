@@ -1,0 +1,15 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "checks": [
+    "Reception retained",
+    "L-3 selection automatically enters and looks around",
+    "Location label visible",
+    "Left and right views work",
+    "One retained viewer",
+    "No backend writes or runtime errors"
+  ],
+  "errors": [],
+  "writes": [],
+  "labelLocation": "registered-anchor",
+  "pass": true
+}

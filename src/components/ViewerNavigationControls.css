@@ -1,0 +1,224 @@
+/* A map-style direction pad and zoom rail, separate from the mode footer. */
+.viewer-navigation-controls {
+  position: absolute;
+  inset-inline-end: max(16px, env(safe-area-inset-right));
+  bottom: calc(148px + env(safe-area-inset-bottom));
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 23;
+  pointer-events: auto;
+  direction: ltr;
+}
+.viewer-direction-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 44px);
+  grid-template-rows: repeat(3, 44px);
+  border: 1px solid var(--border-subtle);
+  border-radius: 50%;
+  background: var(--surface-card, #fff);
+  box-shadow: 0 3px 14px #0002;
+}
+.viewer-navigation-controls .button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text-primary);
+  touch-action: manipulation;
+}
+.viewer-navigation-controls .button:not(:disabled):hover {
+  background: var(--brand-orange-tint);
+  color: var(--brand-orange);
+}
+.viewer-navigation-controls .button:focus-visible {
+  outline: 2px solid var(--brand-orange);
+  outline-offset: -3px;
+}
+.viewer-navigation-controls .button:disabled {
+  opacity: 0.4;
+}
+.viewer-direction-forward {
+  grid-column: 2;
+  grid-row: 1;
+}
+.viewer-direction-left {
+  grid-column: 1;
+  grid-row: 2;
+}
+.viewer-direction-right {
+  grid-column: 3;
+  grid-row: 2;
+}
+.viewer-direction-back {
+  grid-column: 2;
+  grid-row: 3;
+}
+.viewer-direction-center {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: center;
+  justify-self: center;
+  color: var(--brand-orange);
+  pointer-events: none;
+}
+.viewer-navigation-controls .viewer-direction-center-button {
+  color: var(--brand-orange);
+  pointer-events: auto;
+}
+.viewer-navigation-controls .viewer-navigation-mobile-fit {
+  display: none;
+}
+.viewer-map-zoom {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background: var(--surface-card, #fff);
+  box-shadow: 0 3px 14px #0002;
+  overflow: hidden;
+}
+.viewer-map-zoom .button {
+  border-radius: 0;
+}
+.viewer-map-zoom .button + .button {
+  border-top: 1px solid var(--border-subtle);
+}
+.experience[data-reception-home="true"] .viewer-navigation-controls,
+.experience[data-enquiry-open="true"] .viewer-navigation-controls,
+.experience[data-spaces-open="true"] .viewer-navigation-controls {
+  visibility: hidden;
+  pointer-events: none;
+}
+.experience[data-floor-view="2d"] .viewer-navigation-controls {
+  bottom: calc(var(--plan-footer-clearance, 176px) + 8px);
+}
+@media (max-width: 360px) and (max-height: 700px) and (orientation: portrait) {
+  .experience[data-floor-view="2d"]
+    .viewer-navigation-controls[data-expanded="true"] {
+    bottom: calc(var(--plan-footer-clearance, 176px) + 18px);
+  }
+}
+@media (max-width: 900px) {
+  .viewer-navigation-controls {
+    inset-inline-start: max(10px, env(safe-area-inset-left));
+    inset-inline-end: auto;
+    gap: 8px;
+    bottom: calc(108px + env(safe-area-inset-bottom));
+  }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .viewer-navigation-controls,
+  .experience[data-floor-view="2d"] .viewer-navigation-controls {
+    inset-inline-start: max(10px, env(safe-area-inset-left));
+    inset-inline-end: auto;
+    bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+  .experience[data-floor-view="2d"] .viewer-navigation-controls {
+    inset-inline-start: calc(var(--public-plan-rail-width, 176px) + 16px);
+  }
+}
+/* A selected room's collapsed details button must remain reachable. */
+.experience[data-mobile-viewer="true"][data-floor-view="2d"]:has(
+    .experience-explorer > .experience-mobile-space-details
+  )
+  .viewer-navigation-controls {
+  bottom: max(
+    calc(var(--plan-footer-clearance, 176px) + 8px),
+    calc(var(--search-panel-bottom, 112px) + 60px)
+  );
+}
+
+@media (min-width: 901px) and (max-width: 1200px) and (min-height: 1400px) and (orientation: portrait) {
+  .experience[data-floor-view="2d"][data-spaces-open="true"]:not(
+      [data-enquiry-open="true"]
+    )
+    .viewer-navigation-controls {
+    visibility: visible;
+    pointer-events: auto;
+    top: calc(var(--public-plan-tools-bottom, 148px) + 16px);
+    bottom: auto;
+  }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  .experience[data-mobile-viewer="true"][data-floor-view="2d"]:has(
+      .experience-explorer > .experience-mobile-space-details
+    )
+    .viewer-navigation-controls {
+    bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+}
+
+.viewer-navigation-toggle {
+  display: none !important;
+}
+@media (max-width: 900px) {
+  .viewer-navigation-controls {
+    gap: 6px;
+    align-items: flex-end;
+  }
+  .viewer-navigation-controls .viewer-navigation-toggle {
+    display: grid !important;
+    flex: none;
+    border: 1px solid var(--border-subtle);
+    background: var(--surface-card, #fff);
+    box-shadow: 0 3px 12px #0002;
+  }
+  .viewer-navigation-controls[data-expanded="false"]
+    :is(.viewer-direction-pad, .viewer-map-zoom) {
+    display: none;
+  }
+  .viewer-navigation-controls[data-expanded="true"] {
+    flex-wrap: wrap;
+    max-width: 194px;
+  }
+  .viewer-direction-pad {
+    grid-template-columns: repeat(2, 44px);
+    grid-template-rows: repeat(2, 44px);
+    border-radius: 16px;
+  }
+  .viewer-direction-center {
+    display: none;
+  }
+  .viewer-direction-forward {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .viewer-direction-back {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .viewer-direction-left {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .viewer-direction-right {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 900px) {
+  .viewer-navigation-controls {
+    display: none;
+  }
+  .experience[data-floor-view="2d"]
+    .experience-footer-host
+    > .viewer-navigation-controls {
+    display: flex;
+    inset-inline-start: auto;
+    inset-inline-end: max(10px, env(safe-area-inset-right));
+  }
+  .viewer-navigation-controls .viewer-navigation-mobile-fit {
+    display: grid;
+  }
+  .viewer-navigation-controls .viewer-direction-center-button {
+    display: none;
+  }
+}

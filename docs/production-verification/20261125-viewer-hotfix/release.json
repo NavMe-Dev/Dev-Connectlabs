@@ -1,0 +1,11 @@
+{
+  "source_commit": "3c50723716e4339a763f1c6de9cb7bc267e60329",
+  "deploy_id": "dep-dc3cpi3m8hqs73bul6eg",
+  "status": "live",
+  "finished_at": "2026-11-25T11:56:14.434053Z",
+  "unit_tests_passed": 511,
+  "targeted_browser_tests_passed": 9,
+  "build": "passed",
+  "production_real_provider": "desktop and phone passed; zero page errors or backend mutations",
+  "assets_matched": 108
+}

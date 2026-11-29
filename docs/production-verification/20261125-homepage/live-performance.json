@@ -1,0 +1,232 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "timestamp": "2026-11-25T07:49:53.684Z",
+  "browser": "124.0.6367.119",
+  "measurement": "Reception image and header painted; does not mean the provider's interactive 3D scene is ready.",
+  "summaries": [
+    {
+      "profile": "desktop",
+      "samples": 3,
+      "p75Ms": 2246.5,
+      "maxMs": 2246.5,
+      "budgetMs": 2000,
+      "allWithinBudget": false
+    },
+    {
+      "profile": "phone",
+      "samples": 3,
+      "p75Ms": 1309,
+      "maxMs": 1309,
+      "budgetMs": 2000,
+      "allWithinBudget": true
+    },
+    {
+      "profile": "phone-4g",
+      "samples": 3,
+      "p75Ms": 2018.5999999996275,
+      "maxMs": 2018.5999999996275,
+      "budgetMs": 2000,
+      "allWithinBudget": false
+    }
+  ],
+  "runs": [
+    {
+      "profile": "desktop",
+      "sample": 1,
+      "networkMbps": 10,
+      "latencyMs": 100,
+      "cpuSlowdown": 4,
+      "receptionPaintMs": 2246.5,
+      "headerPaintMs": 1656.699999999255,
+      "firstContentfulPaintMs": 840.4000000003725,
+      "receptionTransfers": [
+        {
+          "resource": "/images/responsive/reception-crop-1520.webp",
+          "bytes": 1491544,
+          "completedMs": 2225.199999999255
+        }
+      ],
+      "visibleLoadingPercent": false,
+      "threeDStatus": "Not connected yet",
+      "homepageReadyMs": 2246.5,
+      "withinBudget": false,
+      "runtimeErrors": []
+    },
+    {
+      "profile": "desktop",
+      "sample": 2,
+      "networkMbps": 10,
+      "latencyMs": 100,
+      "cpuSlowdown": 4,
+      "receptionPaintMs": 1826.4000000003725,
+      "headerPaintMs": 1014.7000000011176,
+      "firstContentfulPaintMs": 434.30000000074506,
+      "receptionTransfers": [
+        {
+          "resource": "/images/responsive/reception-crop-1520.webp",
+          "bytes": 1491544,
+          "completedMs": 1804.4000000003725
+        }
+      ],
+      "visibleLoadingPercent": false,
+      "threeDStatus": "Not connected yet",
+      "homepageReadyMs": 1826.4000000003725,
+      "withinBudget": true,
+      "runtimeErrors": []
+    },
+    {
+      "profile": "desktop",
+      "sample": 3,
+      "networkMbps": 10,
+      "latencyMs": 100,
+      "cpuSlowdown": 4,
+      "receptionPaintMs": 2122.2000000011176,
+      "headerPaintMs": 1278.6000000014901,
+      "firstContentfulPaintMs": 746.1000000014901,
+      "receptionTransfers": [
+        {
+          "resource": "/images/responsive/reception-crop-1520.webp",
+          "bytes": 1491544,
+          "completedMs": 2103.2000000011176
+        }
+      ],
+      "visibleLoadingPercent": false,
+      "threeDStatus": "Not connected yet",
+      "homepageReadyMs": 2122.2000000011176,
+      "withinBudget": false,
+      "runtimeErrors": []
+    },
+    {
+      "profile": "phone",
+      "sample": 1,
+      "networkMbps": 10,
+      "latencyMs": 100,
+      "cpuSlowdown": 4,
+      "receptionPaintMs": 1013.4000000003725,
+      "headerPaintMs": 1013.4000000003725,
+      "firstContentfulPaintMs": 501.1000000014901,
+      "receptionTransfers": [
+        {
+          "resource": "/images/responsive/reception-crop-472.webp",
+          "bytes": 397322,
+          "completedMs": 934.5
+        }
+      ],
+      "visibleLoadingPercent": false,
+      "threeDStatus": "Not connected yet",
+      "homepageReadyMs": 1013.4000000003725,
+      "withinBudget": true,
+      "runtimeErrors": []
+    },
+    {
+      "profile": "phone",
+      "sample": 2,
+      "networkMbps": 10,
+      "latencyMs": 100,
+      "cpuSlowdown": 4,
+      "receptionPaintMs": 913.9000000003725,
+      "headerPaintMs": 1309,
+      "firstContentfulPaintMs": 740.4000000003725,
+      "receptionTransfers": [
+        {
+          "resource": "/images/responsive/reception-crop-472.webp",
+          "bytes": 397322,
+          "completedMs": 901.2999999988824
+        }
+      ],
+      "visibleLoadingPercent": false,
+      "threeDStatus": "Not connected yet",
+      "homepageReadyMs": 1309,
+      "withinBudget": true,
+      "runtimeErrors": []
+    },
+    {
+      "profile": "phone",
+      "sample": 3,
+      "networkMbps": 10,
+      "latencyMs": 100,
+      "cpuSlowdown": 4,
+      "receptionPaintMs": 1020,
+      "headerPaintMs": 1193.5,
+      "firstContentfulPaintMs": 593.3000000007451,
+      "receptionTransfers": [
+        {
+          "resource": "/images/responsive/reception-crop-472.webp",
+          "bytes": 397322,
+          "completedMs": 1002.2000000011176
+        }
+      ],
+      "visibleLoadingPercent": false,
+      "threeDStatus": "Not connected yet",
+      "homepageReadyMs": 1193.5,
+      "withinBudget": true,
+      "runtimeErrors": []
+    },
+    {
+      "profile": "phone-4g",
+      "sample": 1,
+      "networkMbps": 4,
+      "latencyMs": 150,
+      "cpuSlowdown": 4,
+      "receptionPaintMs": 1984.0999999996275,
+      "headerPaintMs": 2018.5999999996275,
+      "firstContentfulPaintMs": 1211.0999999996275,
+      "receptionTransfers": [
+        {
+          "resource": "/images/responsive/reception-crop-472.webp",
+          "bytes": 397322,
+          "completedMs": 1956.4000000003725
+        }
+      ],
+      "visibleLoadingPercent": false,
+      "threeDStatus": "Not connected yet",
+      "homepageReadyMs": 2018.5999999996275,
+      "withinBudget": false,
+      "runtimeErrors": []
+    },
+    {
+      "profile": "phone-4g",
+      "sample": 2,
+      "networkMbps": 4,
+      "latencyMs": 150,
+      "cpuSlowdown": 4,
+      "receptionPaintMs": 1921.7999999988824,
+      "headerPaintMs": 1705.7999999988824,
+      "firstContentfulPaintMs": 682.2999999988824,
+      "receptionTransfers": [
+        {
+          "resource": "/images/responsive/reception-crop-472.webp",
+          "bytes": 397322,
+          "completedMs": 1911.3999999985099
+        }
+      ],
+      "visibleLoadingPercent": false,
+      "threeDStatus": "Not connected yet",
+      "homepageReadyMs": 1921.7999999988824,
+      "withinBudget": true,
+      "runtimeErrors": []
+    },
+    {
+      "profile": "phone-4g",
+      "sample": 3,
+      "networkMbps": 4,
+      "latencyMs": 150,
+      "cpuSlowdown": 4,
+      "receptionPaintMs": 1925.0999999996275,
+      "headerPaintMs": 1707.5,
+      "firstContentfulPaintMs": 685.5999999996275,
+      "receptionTransfers": [
+        {
+          "resource": "/images/responsive/reception-crop-472.webp",
+          "bytes": 397322,
+          "completedMs": 1917.0999999996275
+        }
+      ],
+      "visibleLoadingPercent": false,
+      "threeDStatus": "Not connected yet",
+      "homepageReadyMs": 1925.0999999996275,
+      "withinBudget": true,
+      "runtimeErrors": []
+    }
+  ]
+}

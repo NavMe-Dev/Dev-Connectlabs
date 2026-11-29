@@ -1,0 +1,4534 @@
+{
+  "date": "2026-11-20T09:42:15.328Z",
+  "origin": "https://connectlabs.navme.space",
+  "physicalDevice": false,
+  "checks": [
+    {
+      "name": "fresh-mobile-dpr3-single-context",
+      "logs": [
+        {
+          "type": "info",
+          "text": "[showcase] 0.066s Showcase app version: 26.11.3_webgl-1953-g86e605194b"
+        },
+        {
+          "type": "info",
+          "text": "[gpu-memory-budget] 0.119s GPU memory budget {name: gpu-memory-budget-data, cohort: desktop:apple m2, enabled: false, source: disabled, totalMb: undefined}"
+        },
+        {
+          "type": "info",
+          "text": "[showcase] 0.484s {maxMeshTextureQuality: 4, textureLODThreshold: 20, gpuInfo: Object}"
+        },
+        {
+          "type": "info",
+          "text": "[show-interface] 0.002s SDK show version 26.11.3_webgl-1953-g86e605194b"
+        },
+        {
+          "type": "info",
+          "text": "[SDK client] 0s Showcase SDK client version: 26.11.3_webgl-1953-g86e605194b"
+        },
+        {
+          "type": "pageerror",
+          "text": "Object"
+        }
+      ],
+      "mutations": [],
+      "comparisons": [
+        {
+          "name": "fade-default",
+          "command": {
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.9236128419637
+            },
+            "transition": "transition.fade"
+          },
+          "elapsedMs": 2640,
+          "snapshot": {
+            "file": "/tmp/connectlabs-cinematic-mobile-trigger/fade-default.png",
+            "outer": {
+              "width": 390,
+              "height": 844,
+              "dpr": 3,
+              "visibility": "visible",
+              "hidden": false,
+              "focus": "BODY",
+              "iframe": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "display": "block",
+                "visibility": "visible",
+                "opacity": "1",
+                "filter": "none",
+                "transform": "none",
+                "clipPath": "inset(0px 0px 56px)",
+                "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+                "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+              },
+              "pose": {
+                "mode": "mode.inside",
+                "sweep": "wpngty2753rzs4mcpgw78t6cd",
+                "position": {
+                  "x": 0.12159162014722824,
+                  "y": 1.053441047668457,
+                  "z": -7.736940860748291
+                },
+                "rotation": {
+                  "x": 2.27014931324905,
+                  "y": -89.92361284196369
+                }
+              }
+            },
+            "provider": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1,
+              "hidden": false,
+              "visibility": "visible",
+              "focused": false,
+              "canvases": [
+                {
+                  "width": 390,
+                  "height": 844,
+                  "cssWidth": 390,
+                  "cssHeight": 844,
+                  "visibility": "visible",
+                  "display": "block",
+                  "opacity": "1",
+                  "contextLost": false,
+                  "contextType": "WebGL2RenderingContext"
+                }
+              ]
+            },
+            "pixels": {
+              "mean": 174.24918666637814,
+              "standardDeviation": 110.98255951734683,
+              "darkFraction": 0.32521262091800296,
+              "blankSuspected": false
+            }
+          },
+          "renderer": {
+            "available": true,
+            "error": "Screenshot readback timed out"
+          }
+        },
+        {
+          "name": "fade-650",
+          "command": {
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.9236128419637
+            },
+            "transition": "transition.fade",
+            "transitionTime": 650
+          },
+          "elapsedMs": 2689,
+          "snapshot": {
+            "file": "/tmp/connectlabs-cinematic-mobile-trigger/fade-650.png",
+            "outer": {
+              "width": 390,
+              "height": 844,
+              "dpr": 3,
+              "visibility": "visible",
+              "hidden": false,
+              "focus": "BODY",
+              "iframe": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "display": "block",
+                "visibility": "visible",
+                "opacity": "1",
+                "filter": "none",
+                "transform": "none",
+                "clipPath": "inset(0px 0px 56px)",
+                "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+                "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+              },
+              "pose": {
+                "mode": "mode.inside",
+                "sweep": "wpngty2753rzs4mcpgw78t6cd",
+                "position": {
+                  "x": 0.12159162014722824,
+                  "y": 1.053441047668457,
+                  "z": -7.736940860748291
+                },
+                "rotation": {
+                  "x": 2.27014931324905,
+                  "y": -89.92361284196369
+                }
+              }
+            },
+            "provider": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1,
+              "hidden": false,
+              "visibility": "visible",
+              "focused": false,
+              "canvases": [
+                {
+                  "width": 390,
+                  "height": 844,
+                  "cssWidth": 390,
+                  "cssHeight": 844,
+                  "visibility": "visible",
+                  "display": "block",
+                  "opacity": "1",
+                  "contextLost": false,
+                  "contextType": "WebGL2RenderingContext"
+                }
+              ]
+            },
+            "pixels": {
+              "mean": 174.24918666637814,
+              "standardDeviation": 110.98255951734683,
+              "darkFraction": 0.32521262091800296,
+              "blankSuspected": false
+            }
+          },
+          "renderer": {
+            "available": true,
+            "file": "/tmp/connectlabs-cinematic-mobile-trigger/fade-650-renderer.png",
+            "pixels": {
+              "mean": 15.199117278220225,
+              "standardDeviation": 3.5396828934113898,
+              "darkFraction": 1,
+              "blankSuspected": true
+            }
+          }
+        },
+        {
+          "name": "fly-1682",
+          "command": {
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.9236128419637
+            },
+            "transition": "transition.fly",
+            "transitionTime": 1682
+          },
+          "elapsedMs": 3714,
+          "snapshot": {
+            "file": "/tmp/connectlabs-cinematic-mobile-trigger/fly-1682.png",
+            "outer": {
+              "width": 390,
+              "height": 844,
+              "dpr": 3,
+              "visibility": "visible",
+              "hidden": false,
+              "focus": "BODY",
+              "iframe": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "display": "block",
+                "visibility": "visible",
+                "opacity": "1",
+                "filter": "none",
+                "transform": "none",
+                "clipPath": "inset(0px 0px 56px)",
+                "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+                "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+              },
+              "pose": {
+                "mode": "mode.inside",
+                "sweep": "wpngty2753rzs4mcpgw78t6cd",
+                "position": {
+                  "x": 0.12159162014722824,
+                  "y": 1.053441047668457,
+                  "z": -7.736940860748291
+                },
+                "rotation": {
+                  "x": 2.27014931324905,
+                  "y": -89.92361284196369
+                }
+              }
+            },
+            "provider": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1,
+              "hidden": false,
+              "visibility": "visible",
+              "focused": false,
+              "canvases": [
+                {
+                  "width": 390,
+                  "height": 844,
+                  "cssWidth": 390,
+                  "cssHeight": 844,
+                  "visibility": "visible",
+                  "display": "block",
+                  "opacity": "1",
+                  "contextLost": false,
+                  "contextType": "WebGL2RenderingContext"
+                }
+              ]
+            },
+            "pixels": {
+              "mean": 174.24918666637814,
+              "standardDeviation": 110.98255951734683,
+              "darkFraction": 0.32521262091800296,
+              "blankSuspected": false
+            }
+          },
+          "renderer": {
+            "available": true,
+            "file": "/tmp/connectlabs-cinematic-mobile-trigger/fly-1682-renderer.png",
+            "pixels": {
+              "mean": 15.199117278220225,
+              "standardDeviation": 3.5396828934113898,
+              "darkFraction": 1,
+              "blankSuspected": true
+            }
+          }
+        },
+        {
+          "name": "instant",
+          "command": {
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.9236128419637
+            },
+            "transition": "transition.instant"
+          },
+          "elapsedMs": 2049,
+          "snapshot": {
+            "file": "/tmp/connectlabs-cinematic-mobile-trigger/instant.png",
+            "outer": {
+              "width": 390,
+              "height": 844,
+              "dpr": 3,
+              "visibility": "visible",
+              "hidden": false,
+              "focus": "BODY",
+              "iframe": {
+                "x": 0,
+                "y": 0,
+                "width": 390,
+                "height": 844,
+                "display": "block",
+                "visibility": "visible",
+                "opacity": "1",
+                "filter": "none",
+                "transform": "none",
+                "clipPath": "inset(0px 0px 56px)",
+                "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+                "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+              },
+              "pose": {
+                "mode": "mode.inside",
+                "sweep": "wpngty2753rzs4mcpgw78t6cd",
+                "position": {
+                  "x": 0.12159162014722824,
+                  "y": 1.053441047668457,
+                  "z": -7.736940860748291
+                },
+                "rotation": {
+                  "x": 2.27014931324905,
+                  "y": -89.92361284196369
+                }
+              }
+            },
+            "provider": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1,
+              "hidden": false,
+              "visibility": "visible",
+              "focused": false,
+              "canvases": [
+                {
+                  "width": 390,
+                  "height": 844,
+                  "cssWidth": 390,
+                  "cssHeight": 844,
+                  "visibility": "visible",
+                  "display": "block",
+                  "opacity": "1",
+                  "contextLost": false,
+                  "contextType": "WebGL2RenderingContext"
+                }
+              ]
+            },
+            "pixels": {
+              "mean": 174.24918666637814,
+              "standardDeviation": 110.98255951734683,
+              "darkFraction": 0.32521262091800296,
+              "blankSuspected": false
+            }
+          },
+          "renderer": {
+            "available": true,
+            "file": "/tmp/connectlabs-cinematic-mobile-trigger/instant-renderer.png",
+            "pixels": {
+              "mean": 15.199117278220225,
+              "standardDeviation": 3.5396828934113898,
+              "darkFraction": 1,
+              "blankSuspected": true
+            }
+          }
+        }
+      ],
+      "initial": {
+        "file": "/tmp/connectlabs-cinematic-mobile-trigger/initial-before-navigation.png",
+        "outer": {
+          "width": 390,
+          "height": 844,
+          "dpr": 3,
+          "visibility": "visible",
+          "hidden": false,
+          "focus": "BODY",
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "filter": "none",
+            "transform": "none",
+            "clipPath": "inset(0px 0px 56px)",
+            "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+            "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+          },
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+            "position": {
+              "x": -10.639009475708008,
+              "y": 1.0703413486480713,
+              "z": -12.115377426147461
+            },
+            "rotation": {
+              "x": 0.7135985530339155,
+              "y": -148.9171381979403
+            }
+          }
+        },
+        "provider": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "hidden": false,
+          "visibility": "visible",
+          "focused": false,
+          "canvases": [
+            {
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visibility": "visible",
+              "display": "block",
+              "opacity": "1",
+              "contextLost": false,
+              "contextType": "WebGL2RenderingContext"
+            }
+          ]
+        },
+        "pixels": {
+          "mean": 16.11230856903778,
+          "standardDeviation": 1.7303378240323257,
+          "darkFraction": 1,
+          "blankSuspected": true
+        }
+      },
+      "expectedJourney": {
+        "legs": [
+          {
+            "point": {
+              "id": "rg23b6i6decxn5dzfgths1axd",
+              "sid": "rg23b6i6decxn5dzfgths1axd",
+              "uuid": "98883e2381ce40ceb982ef3c0c5a8f6b",
+              "enabled": true,
+              "position": {
+                "x": -0.045266442000865936,
+                "y": 1.049135684967041,
+                "z": -11.89388370513916
+              },
+              "neighbors": [
+                "z2wi7hdd1arsaei4mu0hsf7yb",
+                "ddim1ex575e2bg46nk1ayy2dc",
+                "kpwtwi0tm1c3eargt43f9yi8a",
+                "t3b20k4x75iikira4q47cczuc",
+                "crb061saxaf8c9rg3h56z13ic",
+                "eed9nnsh1td1ptspmd4f7b04c",
+                "s5yrgsnrh1zs5nhqrwyca85ad",
+                "7b498dhmsnzbep7p7zi61ecuc",
+                "5c7umhx893rutgm9f6x8u5x3d",
+                "aixegg4425ezgp53apr8kk3ac",
+                "7s6fwmcnkp7pxcx5kfs10644a",
+                "wpngty2753rzs4mcpgw78t6cd"
+              ],
+              "floorInfo": {
+                "id": "tsmq1wak12rhgn0mawksxcwcd",
+                "sequence": 0
+              },
+              "alignmentType": "aligned"
+            },
+            "rotation": {
+              "x": 0.05929370450148319,
+              "y": -177.70140374949435
+            },
+            "transition": "fade",
+            "transitionTimeMs": 650,
+            "reason": "long-gap"
+          },
+          {
+            "point": {
+              "id": "wpngty2753rzs4mcpgw78t6cd",
+              "sid": "wpngty2753rzs4mcpgw78t6cd",
+              "uuid": "abb3bee290324d92b1721eec8cc12b4f",
+              "enabled": true,
+              "position": {
+                "x": 0.12159162014722824,
+                "y": 1.053441047668457,
+                "z": -7.736940860748291
+              },
+              "neighbors": [
+                "z2wi7hdd1arsaei4mu0hsf7yb",
+                "ddim1ex575e2bg46nk1ayy2dc",
+                "0krg4324bfr8witbnmh5hn9xc",
+                "rg23b6i6decxn5dzfgths1axd"
+              ],
+              "floorInfo": {
+                "id": "tsmq1wak12rhgn0mawksxcwcd",
+                "sequence": 0
+              },
+              "alignmentType": "aligned"
+            },
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.9236128419637
+            },
+            "transition": "fly",
+            "transitionTimeMs": 2400,
+            "reason": "connected"
+          }
+        ],
+        "connected": true,
+        "totalDurationMs": 3050,
+        "budgetMs": 10000
+      },
+      "afterUi": {
+        "file": "/tmp/connectlabs-cinematic-mobile-trigger/L30-user-navigation-after10s.png",
+        "outer": {
+          "width": 390,
+          "height": 844,
+          "dpr": 3,
+          "visibility": "visible",
+          "hidden": false,
+          "focus": "BODY",
+          "iframe": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": "1",
+            "filter": "none",
+            "transform": "none",
+            "clipPath": "inset(0px 0px 56px)",
+            "maskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))",
+            "webkitMaskImage": "linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) calc(100% - 72px), rgba(0, 0, 0, 0) calc(100% - 56px))"
+          },
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12159162014722824,
+              "y": 1.053441047668457,
+              "z": -7.736940860748291
+            },
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.92361284196369
+            }
+          }
+        },
+        "provider": {
+          "width": 390,
+          "height": 844,
+          "dpr": 1,
+          "hidden": false,
+          "visibility": "visible",
+          "focused": false,
+          "canvases": [
+            {
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visibility": "visible",
+              "display": "block",
+              "opacity": "1",
+              "contextLost": false,
+              "contextType": "WebGL2RenderingContext"
+            }
+          ]
+        },
+        "pixels": {
+          "mean": 174.24918666637814,
+          "standardDeviation": 110.98255951734683,
+          "darkFraction": 0.32521262091800296,
+          "blankSuspected": false
+        }
+      },
+      "afterUiRenderer": {
+        "available": true,
+        "error": "Screenshot readback timed out"
+      },
+      "tourFrames": [
+        {
+          "elapsedMs": 203,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-00.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 580,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-01.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 957,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-02.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 1346,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-03.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 1734,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-04.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 2120,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-05.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 2509,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-06.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 2877,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-07.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 3250,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-08.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 3645,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-09.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 4028,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-10.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 4417,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-11.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 4799,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-12.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 5174,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-13.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 5565,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-14.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 5940,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-15.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 6303,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-16.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 6678,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-17.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 7070,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-18.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 7454,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-19.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 7840,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-20.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 8231,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-21.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 8616,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-22.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 8979,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-23.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 9364,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-24.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 9750,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-25.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 10140,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-26.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 10525,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-27.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 10912,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-28.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 11298,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-29.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 11668,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-30.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 12059,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-31.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 12429,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-32.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 12819,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-33.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 13208,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-34.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 13593,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-35.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 13980,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-36.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 14367,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-37.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 14735,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-38.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 15128,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-39.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 15513,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-40.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 15882,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-41.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 16274,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-42.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 16642,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-43.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 17009,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-44.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 17376,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-45.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 17768,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-46.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 18153,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-47.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 18524,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-48.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 18898,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-49.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 19271,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-50.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 19660,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-51.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        },
+        {
+          "elapsedMs": 20039,
+          "file": "/tmp/connectlabs-cinematic-mobile-trigger/tour-C1-C2-52.png",
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          },
+          "phase": "traveling"
+        }
+      ],
+      "sameIframeAfter": true,
+      "trace": [
+        {
+          "elapsedMs": 9173,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+            "position": {
+              "x": -10.639009475708008,
+              "y": 1.0703413486480713,
+              "z": -12.115377426147461
+            },
+            "rotation": {
+              "x": 0.7135985530339155,
+              "y": -148.9171381979403
+            }
+          }
+        },
+        {
+          "elapsedMs": 17121.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+            "position": {
+              "x": -0.045266442000865936,
+              "y": 1.049135684967041,
+              "z": -11.89388370513916
+            },
+            "rotation": {
+              "x": 0.059293704501483184,
+              "y": -177.70140374949435
+            }
+          }
+        },
+        {
+          "elapsedMs": 17148,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.045266442000865936,
+              "y": 1.049135684967041,
+              "z": -11.89388370513916
+            },
+            "rotation": {
+              "x": 0.059293704501483184,
+              "y": -177.70140374949435
+            }
+          }
+        },
+        {
+          "elapsedMs": 27992,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.04525161017311944,
+              "y": 1.0491360676659478,
+              "z": -11.893514199108548
+            },
+            "rotation": {
+              "x": 0.059450203655139595,
+              "y": -177.69360248592622
+            }
+          }
+        },
+        {
+          "elapsedMs": 28005.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.04516424143780023,
+              "y": 1.0491383220016957,
+              "z": -11.89133757764697
+            },
+            "rotation": {
+              "x": 0.06037249730254946,
+              "y": -177.64764817561345
+            }
+          }
+        },
+        {
+          "elapsedMs": 28018.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0450911830987833,
+              "y": 1.049140207092795,
+              "z": -11.889517471769617
+            },
+            "rotation": {
+              "x": 0.06114427111949439,
+              "y": -177.6092208747575
+            }
+          }
+        },
+        {
+          "elapsedMs": 28030.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.04499060476687737,
+              "y": 1.0491428022697569,
+              "z": -11.887011758999526
+            },
+            "rotation": {
+              "x": 0.06220757284183894,
+              "y": -177.5563185949392
+            }
+          }
+        },
+        {
+          "elapsedMs": 28045.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0448956463072035,
+              "y": 1.049145252439711,
+              "z": -11.884646054373848
+            },
+            "rotation": {
+              "x": 0.06321232471136484,
+              "y": -177.50637227684905
+            }
+          }
+        },
+        {
+          "elapsedMs": 28058.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.044743562135974774,
+              "y": 1.049149176598423,
+              "z": -11.880857174177137
+            },
+            "rotation": {
+              "x": 0.06482326535524544,
+              "y": -177.4263789694845
+            }
+          }
+        },
+        {
+          "elapsedMs": 28075.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.044578094557677916,
+              "y": 1.049153446083102,
+              "z": -11.876734872523116
+            },
+            "rotation": {
+              "x": 0.06657840427847102,
+              "y": -177.33934629725914
+            }
+          }
+        },
+        {
+          "elapsedMs": 28084.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.044404110265792246,
+              "y": 1.0491579353206688,
+              "z": -11.87240039357808
+            },
+            "rotation": {
+              "x": 0.06842661437825862,
+              "y": -177.24783405401237
+            }
+          }
+        },
+        {
+          "elapsedMs": 28098.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.04422612833283428,
+              "y": 1.0491625277075503,
+              "z": -11.867966321210728
+            },
+            "rotation": {
+              "x": 0.07032018502536705,
+              "y": -177.15421918669517
+            }
+          }
+        },
+        {
+          "elapsedMs": 28111.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.04398018650164724,
+              "y": 1.049168873632782,
+              "z": -11.861839160664049
+            },
+            "rotation": {
+              "x": 0.07294159659092152,
+              "y": -177.0248588898142
+            }
+          }
+        },
+        {
+          "elapsedMs": 28124,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.04374594790954143,
+              "y": 1.0491749175846576,
+              "z": -11.856003563469649
+            },
+            "rotation": {
+              "x": 0.07544344262025005,
+              "y": -176.9016543516786
+            }
+          }
+        },
+        {
+          "elapsedMs": 28138.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.043512346622534094,
+              "y": 1.0491809450924396,
+              "z": -11.850183843487502
+            },
+            "rotation": {
+              "x": 0.07794349868354694,
+              "y": -176.7787851174431
+            }
+          }
+        },
+        {
+          "elapsedMs": 28152,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.043196880598785355,
+              "y": 1.049189084918797,
+              "z": -11.842324623422325
+            },
+            "rotation": {
+              "x": 0.08132762147291085,
+              "y": -176.61285694882912
+            }
+          }
+        },
+        {
+          "elapsedMs": 28164,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0429023877064594,
+              "y": 1.0491966835849815,
+              "z": -11.834987907978562
+            },
+            "rotation": {
+              "x": 0.08449495954942611,
+              "y": -176.45796033956546
+            }
+          }
+        },
+        {
+          "elapsedMs": 28178.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0426131670654027,
+              "y": 1.0492041462136639,
+              "z": -11.827782540381618
+            },
+            "rotation": {
+              "x": 0.08761327895382968,
+              "y": -176.3058369604243
+            }
+          }
+        },
+        {
+          "elapsedMs": 28192.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.042228176849092254,
+              "y": 1.049214079941147,
+              "z": -11.818191260797944
+            },
+            "rotation": {
+              "x": 0.09177594539533424,
+              "y": -176.1033412180559
+            }
+          }
+        },
+        {
+          "elapsedMs": 28208.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.04187342965654615,
+              "y": 1.0492232333216402,
+              "z": -11.809353427104817
+            },
+            "rotation": {
+              "x": 0.09562347937584245,
+              "y": -175.91675281389087
+            }
+          }
+        },
+        {
+          "elapsedMs": 28218.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.041469494097762634,
+              "y": 1.04923365588718,
+              "z": -11.799290161302354
+            },
+            "rotation": {
+              "x": 0.10001830806512602,
+              "y": -175.7042927837665
+            }
+          }
+        },
+        {
+          "elapsedMs": 28231.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.04107407525256793,
+              "y": 1.0492438586998316,
+              "z": -11.789439072790907
+            },
+            "rotation": {
+              "x": 0.10433465751719134,
+              "y": -175.4963125988584
+            }
+          }
+        },
+        {
+          "elapsedMs": 28245.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.040659073759801684,
+              "y": 1.0492545667946338,
+              "z": -11.779100120848417
+            },
+            "rotation": {
+              "x": 0.10887979766374167,
+              "y": -175.2780327245503
+            }
+          }
+        },
+        {
+          "elapsedMs": 28258.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.04022448961946389,
+              "y": 1.0492657801715863,
+              "z": -11.768273305474883
+            },
+            "rotation": {
+              "x": 0.11365583663897753,
+              "y": -175.04945319977446
+            }
+          }
+        },
+        {
+          "elapsedMs": 28269.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0397345758092124,
+              "y": 1.0492784211948514,
+              "z": -11.756068059401214
+            },
+            "rotation": {
+              "x": 0.11906000184571597,
+              "y": -174.7917721368472
+            }
+          }
+        },
+        {
+          "elapsedMs": 28285.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.03933371090226703,
+              "y": 1.049288764529758,
+              "z": -11.746081292894152
+            },
+            "rotation": {
+              "x": 0.12349762255619766,
+              "y": -174.580928617985
+            }
+          }
+        },
+        {
+          "elapsedMs": 28298.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.038725605964660646,
+              "y": 1.0493044551849364,
+              "z": -11.730931545639038
+            },
+            "rotation": {
+              "x": 0.13025631748924205,
+              "y": -174.26108324774503
+            }
+          }
+        },
+        {
+          "elapsedMs": 28312.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.03820967851902565,
+              "y": 1.049317767426206,
+              "z": -11.718078220628865
+            },
+            "rotation": {
+              "x": 0.13601580896841317,
+              "y": -173.98972100437408
+            }
+          }
+        },
+        {
+          "elapsedMs": 28325.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.03767416842581911,
+              "y": 1.0493315849496259,
+              "z": -11.704737032187648
+            },
+            "rotation": {
+              "x": 0.14201831696759917,
+              "y": -173.70805933067555
+            }
+          }
+        },
+        {
+          "elapsedMs": 28341.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.03707556512786282,
+              "y": 1.0493470304383172,
+              "z": -11.689823999733395
+            },
+            "rotation": {
+              "x": 0.14875728654679882,
+              "y": -173.39321312911315
+            }
+          }
+        },
+        {
+          "elapsedMs": 28352,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.036499383382007686,
+              "y": 1.0493618973938956,
+              "z": -11.675469556473859
+            },
+            "rotation": {
+              "x": 0.15527282198058448,
+              "y": -173.09016047807836
+            }
+          }
+        },
+        {
+          "elapsedMs": 28365.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.035903618988581,
+              "y": 1.0493772696316241,
+              "z": -11.660627249783278
+            },
+            "rotation": {
+              "x": 0.16203950041268236,
+              "y": -172.7768085398611
+            }
+          }
+        },
+        {
+          "elapsedMs": 28378.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.03528827194758277,
+              "y": 1.0493931471515032,
+              "z": -11.645297079661654
+            },
+            "rotation": {
+              "x": 0.16906008692322366,
+              "y": -172.45315736212652
+            }
+          }
+        },
+        {
+          "elapsedMs": 28391.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.034603690398158506,
+              "y": 1.04941081109792,
+              "z": -11.628242066936195
+            },
+            "rotation": {
+              "x": 0.17690791064059738,
+              "y": -172.09309191056732
+            }
+          }
+        },
+        {
+          "elapsedMs": 28405.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.03394767170451168,
+              "y": 1.0494277380499575,
+              "z": -11.611898641996252
+            },
+            "rotation": {
+              "x": 0.18446491392200956,
+              "y": -171.7480501581262
+            }
+          }
+        },
+        {
+          "elapsedMs": 28418.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.033219289913773535,
+              "y": 1.0494465321540833,
+              "z": -11.593752431774139
+            },
+            "rotation": {
+              "x": 0.19289714792266,
+              "y": -171.36494881488053
+            }
+          }
+        },
+        {
+          "elapsedMs": 28431.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.03252259956747811,
+              "y": 1.0494645085382792,
+              "z": -11.576395752015875
+            },
+            "rotation": {
+              "x": 0.20100316732282708,
+              "y": -170.99851669522062
+            }
+          }
+        },
+        {
+          "elapsedMs": 28445.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.031806326573611134,
+              "y": 1.0494829902046257,
+              "z": -11.558551208826568
+            },
+            "rotation": {
+              "x": 0.20937813191196655,
+              "y": -170.62178558322654
+            }
+          }
+        },
+        {
+          "elapsedMs": 28459,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.031013055536482072,
+              "y": 1.0495034586164687,
+              "z": -11.538788409720526
+            },
+            "rotation": {
+              "x": 0.2187015858129885,
+              "y": -170.20455740077122
+            }
+          }
+        },
+        {
+          "elapsedMs": 28473.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.030256110889966492,
+              "y": 1.0495229897149736,
+              "z": -11.5199306117129
+            },
+            "rotation": {
+              "x": 0.22764487802755604,
+              "y": -169.80643622303324
+            }
+          }
+        },
+        {
+          "elapsedMs": 28485.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.029479583595879377,
+              "y": 1.0495430260956287,
+              "z": -11.500584950274229
+            },
+            "rotation": {
+              "x": 0.23686655995413852,
+              "y": -169.3980161946051
+            }
+          }
+        },
+        {
+          "elapsedMs": 28498.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.028683473654220706,
+              "y": 1.0495635677584343,
+              "z": -11.480751425404515
+            },
+            "rotation": {
+              "x": 0.2463697478024014,
+              "y": -168.9792973592288
+            }
+          }
+        },
+        {
+          "elapsedMs": 28509.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.027804224365623666,
+              "y": 1.0495862546280026,
+              "z": -11.458846646027267
+            },
+            "rotation": {
+              "x": 0.25692236157241377,
+              "y": -168.5168518303672
+            }
+          }
+        },
+        {
+          "elapsedMs": 28523.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.027097453011406793,
+              "y": 1.049604491127862,
+              "z": -11.441238817638821
+            },
+            "rotation": {
+              "x": 0.265447838792344,
+              "y": -168.14512263235096
+            }
+          }
+        },
+        {
+          "elapsedMs": 28538.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.026177647943815423,
+              "y": 1.0496282244397535,
+              "z": -11.418323670209116
+            },
+            "rotation": {
+              "x": 0.27659969533596135,
+              "y": -167.6613484241124
+            }
+          }
+        },
+        {
+          "elapsedMs": 28552.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.025166939994449623,
+              "y": 1.0496543032773666,
+              "z": -11.393143854958979
+            },
+            "rotation": {
+              "x": 0.28892667015698403,
+              "y": -167.12976473646788
+            }
+          }
+        },
+        {
+          "elapsedMs": 28565.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.024269904099922208,
+              "y": 1.0496774490866396,
+              "z": -11.370795957021581
+            },
+            "rotation": {
+              "x": 0.2999304527202478,
+              "y": -166.65796805910418
+            }
+          }
+        },
+        {
+          "elapsedMs": 28579.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.023281965323620375,
+              "y": 1.0497029404216343,
+              "z": -11.34618339126375
+            },
+            "rotation": {
+              "x": 0.3121171641985987,
+              "y": -166.13836198095953
+            }
+          }
+        },
+        {
+          "elapsedMs": 28590.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.022271315311081705,
+              "y": 1.04972901776433,
+              "z": -11.321005019396544
+            },
+            "rotation": {
+              "x": 0.3246565979837462,
+              "y": -165.60681201748272
+            }
+          }
+        },
+        {
+          "elapsedMs": 28606.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0214613005309107,
+              "y": 1.0497499182073606,
+              "z": -11.300825082623131
+            },
+            "rotation": {
+              "x": 0.3347589533245423,
+              "y": -165.1807866345642
+            }
+          }
+        },
+        {
+          "elapsedMs": 28618.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.020334139559004046,
+              "y": 1.0497790018293593,
+              "z": -11.272744067679511
+            },
+            "rotation": {
+              "x": 0.34889294839755297,
+              "y": -164.58796003043582
+            }
+          }
+        },
+        {
+          "elapsedMs": 28632.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.019336177711607887,
+              "y": 1.0498047517850995,
+              "z": -11.24788179667443
+            },
+            "rotation": {
+              "x": 0.3614798196080728,
+              "y": -164.0630862810335
+            }
+          }
+        },
+        {
+          "elapsedMs": 28645.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.018318633216640186,
+              "y": 1.0498310070229901,
+              "z": -11.222531662238307
+            },
+            "rotation": {
+              "x": 0.3743830952044906,
+              "y": -163.52791404017708
+            }
+          }
+        },
+        {
+          "elapsedMs": 28658.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0172009159475565,
+              "y": 1.0498598469734193,
+              "z": -11.194685918712615
+            },
+            "rotation": {
+              "x": 0.38863609049508413,
+              "y": -162.940057458947
+            }
+          }
+        },
+        {
+          "elapsedMs": 28672,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0161426997999402,
+              "y": 1.0498871516434682,
+              "z": -11.168322529458171
+            },
+            "rotation": {
+              "x": 0.402205670004856,
+              "y": -162.3834960452498
+            }
+          }
+        },
+        {
+          "elapsedMs": 28685.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.01506490100475235,
+              "y": 1.0499149615956678,
+              "z": -11.141471276772684
+            },
+            "rotation": {
+              "x": 0.41610033196538715,
+              "y": -161.81663612892547
+            }
+          }
+        },
+        {
+          "elapsedMs": 28698.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.01388229448927774,
+              "y": 1.049945475853814,
+              "z": -11.112008944363064
+            },
+            "rotation": {
+              "x": 0.43143043023590594,
+              "y": -161.19465432371314
+            }
+          }
+        },
+        {
+          "elapsedMs": 28712.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.012763824041441295,
+              "y": 1.0499743352381719,
+              "z": -11.084144436859257
+            },
+            "rotation": {
+              "x": 0.4460087005491249,
+              "y": -160.60640514700208
+            }
+          }
+        },
+        {
+          "elapsedMs": 28725.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0116257709460333,
+              "y": 1.0500036999046802,
+              "z": -11.055792065924406
+            },
+            "rotation": {
+              "x": 0.4609199884828445,
+              "y": -160.00785739139351
+            }
+          }
+        },
+        {
+          "elapsedMs": 28740.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.010378275184167764,
+              "y": 1.0500358884705439,
+              "z": -11.024713144630857
+            },
+            "rotation": {
+              "x": 0.4773534540441025,
+              "y": -159.35175010758647
+            }
+          }
+        },
+        {
+          "elapsedMs": 28752,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.009199550436111169,
+              "y": 1.0500663025692105,
+              "z": -10.995347518877685
+            },
+            "rotation": {
+              "x": 0.4929638702991638,
+              "y": -158.73181285364794
+            }
+          }
+        },
+        {
+          "elapsedMs": 28765.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.008001243040483032,
+              "y": 1.0500972219500277,
+              "z": -10.96549402969347
+            },
+            "rotation": {
+              "x": 0.5089142600585815,
+              "y": -158.10157686448784
+            }
+          }
+        },
+        {
+          "elapsedMs": 28778.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.006688858032226554,
+              "y": 1.0501310848236085,
+              "z": -10.932798519515991
+            },
+            "rotation": {
+              "x": 0.5264741100991285,
+              "y": -157.41134358202717
+            }
+          }
+        },
+        {
+          "elapsedMs": 28792.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.00544987898394983,
+              "y": 1.050163053636584,
+              "z": -10.901931775513457
+            },
+            "rotation": {
+              "x": 0.543136854905873,
+              "y": -156.75971767363401
+            }
+          }
+        },
+        {
+          "elapsedMs": 28805.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0041913172881015495,
+              "y": 1.05019552773171,
+              "z": -10.87057716807988
+            },
+            "rotation": {
+              "x": 0.5601452963462914,
+              "y": -156.0977927772637
+            }
+          }
+        },
+        {
+          "elapsedMs": 28818.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0028140430334541444,
+              "y": 1.050231064913008,
+              "z": -10.83626506901847
+            },
+            "rotation": {
+              "x": 0.578850461094418,
+              "y": -155.37343265639237
+            }
+          }
+        },
+        {
+          "elapsedMs": 28832.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.0015148096849572773,
+              "y": 1.0502645884402924,
+              "z": -10.803897206766573
+            },
+            "rotation": {
+              "x": 0.5965816472362152,
+              "y": -154.69011720153864
+            }
+          }
+        },
+        {
+          "elapsedMs": 28845.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": -0.00009373518899600392,
+              "y": 1.0503012557792994,
+              "z": -10.76849391020851
+            },
+            "rotation": {
+              "x": 0.6160681279755623,
+              "y": -153.94272080188915
+            }
+          }
+        },
+        {
+          "elapsedMs": 28858.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.001246169812149478,
+              "y": 1.0503358287387423,
+              "z": -10.735112793138292
+            },
+            "rotation": {
+              "x": 0.6345271781869851,
+              "y": -153.23801421463543
+            }
+          }
+        },
+        {
+          "elapsedMs": 28873.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.002605657460866495,
+              "y": 1.0503709069803358,
+              "z": -10.701243812637031
+            },
+            "rotation": {
+              "x": 0.6533380009576647,
+              "y": -152.5230079510392
+            }
+          }
+        },
+        {
+          "elapsedMs": 28885.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.003984727757155061,
+              "y": 1.0504064905040793,
+              "z": -10.666886968704727
+            },
+            "rotation": {
+              "x": 0.6725011722224865,
+              "y": -151.79770183296472
+            }
+          }
+        },
+        {
+          "elapsedMs": 28898.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.0054917805045843135,
+              "y": 1.0504453763008117,
+              "z": -10.629341691875458
+            },
+            "rotation": {
+              "x": 0.6935328826754645,
+              "y": -151.00508394127291
+            }
+          }
+        },
+        {
+          "elapsedMs": 28910.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.0069115224535214945,
+              "y": 1.050482009256714,
+              "z": -10.593971593124833
+            },
+            "rotation": {
+              "x": 0.7134287247059481,
+              "y": -150.25838517793542
+            }
+          }
+        },
+        {
+          "elapsedMs": 28925.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.008239434531450061,
+              "y": 1.0505162727682127,
+              "z": -10.560889256321556
+            },
+            "rotation": {
+              "x": 0.7321071638320333,
+              "y": -149.5599823252422
+            }
+          }
+        },
+        {
+          "elapsedMs": 28938.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.009922789043850376,
+              "y": 1.0505597075992161,
+              "z": -10.518951765229968
+            },
+            "rotation": {
+              "x": 0.7558773454433944,
+              "y": -148.67463613936619
+            }
+          }
+        },
+        {
+          "elapsedMs": 28952.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.011402785293007693,
+              "y": 1.050597895269427,
+              "z": -10.482080548229979
+            },
+            "rotation": {
+              "x": 0.7768568381141979,
+              "y": -147.8962426962948
+            }
+          }
+        },
+        {
+          "elapsedMs": 28964.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.012902364189736545,
+              "y": 1.0506365882217885,
+              "z": -10.44472146779895
+            },
+            "rotation": {
+              "x": 0.7981869611709056,
+              "y": -147.1075479229042
+            }
+          }
+        },
+        {
+          "elapsedMs": 28978.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.014421525734036954,
+              "y": 1.0506757864563,
+              "z": -10.406874523936875
+            },
+            "rotation": {
+              "x": 0.819866473758135,
+              "y": -146.30855151111024
+            }
+          }
+        },
+        {
+          "elapsedMs": 28992.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.016079445979325105,
+              "y": 1.0507185650184752,
+              "z": -10.36557067795247
+            },
+            "rotation": {
+              "x": 0.8436026051271084,
+              "y": -145.4365726918527
+            }
+          }
+        },
+        {
+          "elapsedMs": 29005.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.0176392791762741,
+              "y": 1.0507588126851453,
+              "z": -10.326710479272075
+            },
+            "rotation": {
+              "x": 0.86600249486535,
+              "y": -144.61617949366843
+            }
+          }
+        },
+        {
+          "elapsedMs": 29018.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.019340999662876127,
+              "y": 1.0508027214050293,
+              "z": -10.284315435791015
+            },
+            "rotation": {
+              "x": 0.8905096949491467,
+              "y": -143.7211571382095
+            }
+          }
+        },
+        {
+          "elapsedMs": 29032.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.02094150451247373,
+              "y": 1.050844018503858,
+              "z": -10.244441982292301
+            },
+            "rotation": {
+              "x": 0.913620464665082,
+              "y": -142.87936553798465
+            }
+          }
+        },
+        {
+          "elapsedMs": 29043.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.02256159200964289,
+              "y": 1.050885820884837,
+              "z": -10.204080665362543
+            },
+            "rotation": {
+              "x": 0.9370692298228519,
+              "y": -142.02727036655253
+            }
+          }
+        },
+        {
+          "elapsedMs": 29058.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.0240744384397856,
+              "y": 1.05092485617333,
+              "z": -10.166391050240065
+            },
+            "rotation": {
+              "x": 0.9590114218659195,
+              "y": -141.2315754103816
+            }
+          }
+        },
+        {
+          "elapsedMs": 29072.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.02598896089245359,
+              "y": 1.050974255725576,
+              "z": -10.118694461249477
+            },
+            "rotation": {
+              "x": 0.9868358838382281,
+              "y": -140.2246096208519
+            }
+          }
+        },
+        {
+          "elapsedMs": 29085.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.027669302689842898,
+              "y": 1.0510176128208637,
+              "z": -10.076832026070356
+            },
+            "rotation": {
+              "x": 1.0113025310118071,
+              "y": -139.34080824683272
+            }
+          }
+        },
+        {
+          "elapsedMs": 29098.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.02950080166922675,
+              "y": 1.0510648701561822,
+              "z": -10.031203804821438
+            },
+            "rotation": {
+              "x": 1.0380115427482617,
+              "y": -138.37749699818144
+            }
+          }
+        },
+        {
+          "elapsedMs": 29112.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.031221815119264654,
+              "y": 1.0511092766836285,
+              "z": -9.988328114823997
+            },
+            "rotation": {
+              "x": 1.0631421645249841,
+              "y": -137.47229118167178
+            }
+          }
+        },
+        {
+          "elapsedMs": 29125.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.0329624112168741,
+              "y": 1.0511541884932254,
+              "z": -9.944964561395512
+            },
+            "rotation": {
+              "x": 1.0885845562415801,
+              "y": -136.55677864878368
+            }
+          }
+        },
+        {
+          "elapsedMs": 29144.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.034858799442648886,
+              "y": 1.051203120136261,
+              "z": -9.897719751262665
+            },
+            "rotation": {
+              "x": 1.116326139506581,
+              "y": -135.5593149355661
+            }
+          }
+        },
+        {
+          "elapsedMs": 29152.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "rg23b6i6decxn5dzfgths1axd",
+            "position": {
+              "x": 0.03664006719290694,
+              "y": 1.0512490813780162,
+              "z": -9.85334294301586
+            },
+            "rotation": {
+              "x": 1.1423972401988918,
+              "y": -134.62239418543626
+            }
+          }
+        },
+        {
+          "elapsedMs": 29165.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.038440454096119445,
+              "y": 1.051295535942581,
+              "z": -9.808489818401469
+            },
+            "rotation": {
+              "x": 1.1687542732588854,
+              "y": -133.6754085699181
+            }
+          }
+        },
+        {
+          "elapsedMs": 29178.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.04037253140740925,
+              "y": 1.0513453884548611,
+              "z": -9.76035588438246
+            },
+            "rotation": {
+              "x": 1.1970378528594718,
+              "y": -132.659145179161
+            }
+          }
+        },
+        {
+          "elapsedMs": 29192.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.04214626737013977,
+              "y": 1.0513911553573276,
+              "z": -9.716166715916826
+            },
+            "rotation": {
+              "x": 1.222994804634246,
+              "y": -131.72615911418816
+            }
+          }
+        },
+        {
+          "elapsedMs": 29205.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.04390042068529873,
+              "y": 1.051436416977644,
+              "z": -9.672465410882236
+            },
+            "rotation": {
+              "x": 1.248650067928571,
+              "y": -130.80346424022707
+            }
+          }
+        },
+        {
+          "elapsedMs": 29218.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.045767608750197614,
+              "y": 1.051484595182207,
+              "z": -9.625948065747156
+            },
+            "rotation": {
+              "x": 1.275934504465242,
+              "y": -129.82130186645628
+            }
+          }
+        },
+        {
+          "elapsedMs": 29232.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.04748109041270801,
+              "y": 1.0515288073703646,
+              "z": -9.583260015530884
+            },
+            "rotation": {
+              "x": 1.3009443891834154,
+              "y": -128.91998087853497
+            }
+          }
+        },
+        {
+          "elapsedMs": 29245.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.04917498942764684,
+              "y": 1.051572514276372,
+              "z": -9.541059828745656
+            },
+            "rotation": {
+              "x": 1.3256353890761126,
+              "y": -128.02895100901273
+            }
+          }
+        },
+        {
+          "elapsedMs": 29259.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.0509772882461548,
+              "y": 1.0516190181732177,
+              "z": -9.496159072494507
+            },
+            "rotation": {
+              "x": 1.351863659026326,
+              "y": -127.08088940907426
+            }
+          }
+        },
+        {
+          "elapsedMs": 29283.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.052630515608445005,
+              "y": 1.0516616756470667,
+              "z": -9.4549721405276
+            },
+            "rotation": {
+              "x": 1.3758777117579193,
+              "y": -126.2112334980667
+            }
+          }
+        },
+        {
+          "elapsedMs": 29285.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.054389014185639115,
+              "y": 1.0517070493862033,
+              "z": -9.411162581773102
+            },
+            "rotation": {
+              "x": 1.401367425014762,
+              "y": -125.28619013701012
+            }
+          }
+        },
+        {
+          "elapsedMs": 29299,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.056001569895280726,
+              "y": 1.0517486574278938,
+              "z": -9.370988904624515
+            },
+            "rotation": {
+              "x": 1.4246876697017763,
+              "y": -124.43790847014024
+            }
+          }
+        },
+        {
+          "elapsedMs": 29312.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.057594542957350836,
+              "y": 1.0517897601874338,
+              "z": -9.331303090906971
+            },
+            "rotation": {
+              "x": 1.4476688372475335,
+              "y": -123.59991825965655
+            }
+          }
+        },
+        {
+          "elapsedMs": 29325.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.059288152288153956,
+              "y": 1.0518334596188532,
+              "z": -9.289110121036405
+            },
+            "rotation": {
+              "x": 1.4720354033737404,
+              "y": -122.70897678746813
+            }
+          }
+        },
+        {
+          "elapsedMs": 29338.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.06084045369757546,
+              "y": 1.0518735129462349,
+              "z": -9.25043756213718
+            },
+            "rotation": {
+              "x": 1.4943038499141135,
+              "y": -121.89236155868878
+            }
+          }
+        },
+        {
+          "elapsedMs": 29352.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.062373172459425405,
+              "y": 1.051913060991466,
+              "z": -9.212252866669
+            },
+            "rotation": {
+              "x": 1.5162257532771444,
+              "y": -121.08603822433943
+            }
+          }
+        },
+        {
+          "elapsedMs": 29365.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.06388630857370378,
+              "y": 1.051952103754547,
+              "z": -9.174556034631863
+            },
+            "rotation": {
+              "x": 1.5377993531256646,
+              "y": -120.29000695953282
+            }
+          }
+        },
+        {
+          "elapsedMs": 29378.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.06549393965303897,
+              "y": 1.051993584728241,
+              "z": -9.134505045032501
+            },
+            "rotation": {
+              "x": 1.560641277749698,
+              "y": -119.4442528043778
+            }
+          }
+        },
+        {
+          "elapsedMs": 29392.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.06696640411466878,
+              "y": 1.0520315780591634,
+              "z": -9.097821467813684
+            },
+            "rotation": {
+              "x": 1.5814871744979564,
+              "y": -118.66959799831196
+            }
+          }
+        },
+        {
+          "elapsedMs": 29406.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.06853023495269008,
+              "y": 1.0520719288751483,
+              "z": -9.058861675710975
+            },
+            "rotation": {
+              "x": 1.6035431037912682,
+              "y": -117.84686513439792
+            }
+          }
+        },
+        {
+          "elapsedMs": 29423.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.06996202776167129,
+              "y": 1.0521088727739123,
+              "z": -9.023191353310478
+            },
+            "rotation": {
+              "x": 1.6236576134169967,
+              "y": -117.09358772366436
+            }
+          }
+        },
+        {
+          "elapsedMs": 29432.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.07137423792308094,
+              "y": 1.0521453113905257,
+              "z": -8.988008894341025
+            },
+            "rotation": {
+              "x": 1.6434193723802406,
+              "y": -116.35060349807578
+            }
+          }
+        },
+        {
+          "elapsedMs": 29445.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.07287317951471131,
+              "y": 1.0521839878987935,
+              "z": -8.950665691122246
+            },
+            "rotation": {
+              "x": 1.6643067211407883,
+              "y": -115.56197824215616
+            }
+          }
+        },
+        {
+          "elapsedMs": 29458.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.07424471802347235,
+              "y": 1.0522193770832486,
+              "z": -8.916496486971113
+            },
+            "rotation": {
+              "x": 1.6833359659536176,
+              "y": -114.84037298521852
+            }
+          }
+        },
+        {
+          "elapsedMs": 29472.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.07559667388466187,
+              "y": 1.0522542609855532,
+              "z": -8.882815146251023
+            },
+            "rotation": {
+              "x": 1.7020130647086325,
+              "y": -114.12906171704452
+            }
+          }
+        },
+        {
+          "elapsedMs": 29485.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.07692904709827983,
+              "y": 1.0522886396057076,
+              "z": -8.849621668961975
+            },
+            "rotation": {
+              "x": 1.7203386706730428,
+              "y": -113.42804471589572
+            }
+          }
+        },
+        {
+          "elapsedMs": 29499,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.07834201043844223,
+              "y": 1.05232509765625,
+              "z": -8.814420446014404
+            },
+            "rotation": {
+              "x": 1.7396818393940934,
+              "y": -112.68461618095633
+            }
+          }
+        },
+        {
+          "elapsedMs": 29512.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.07963371199941158,
+              "y": 1.0523584268442459,
+              "z": -8.782240223543678
+            },
+            "rotation": {
+              "x": 1.7572803931432672,
+              "y": -112.0049804995497
+            }
+          }
+        },
+        {
+          "elapsedMs": 29525.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.0810028750982601,
+              "y": 1.0523937547370792,
+              "z": -8.74813019809276
+            },
+            "rotation": {
+              "x": 1.7758432776646718,
+              "y": -111.28457868606812
+            }
+          }
+        },
+        {
+          "elapsedMs": 29539.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.08225390500658086,
+              "y": 1.0524260344929166,
+              "z": -8.716963230440353
+            },
+            "rotation": {
+              "x": 1.7927201830773243,
+              "y": -110.62632560772695
+            }
+          }
+        },
+        {
+          "elapsedMs": 29564.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.08348535226733012,
+              "y": 1.0524578089666035,
+              "z": -8.686284126218988
+            },
+            "rotation": {
+              "x": 1.809252011828208,
+              "y": -109.97836832686262
+            }
+          }
+        },
+        {
+          "elapsedMs": 29565.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.08478962611978771,
+              "y": 1.0524914625517197,
+              "z": -8.653790689651998
+            },
+            "rotation": {
+              "x": 1.8266716319068883,
+              "y": -109.29208276951451
+            }
+          }
+        },
+        {
+          "elapsedMs": 29579.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.08598040172788832,
+              "y": 1.0525221875932482,
+              "z": -8.624124840248955
+            },
+            "rotation": {
+              "x": 1.8424925657117932,
+              "y": -108.66551006343535
+            }
+          }
+        },
+        {
+          "elapsedMs": 29592.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.08715159468841738,
+              "y": 1.0525524073526262,
+              "z": -8.594946854276955
+            },
+            "rotation": {
+              "x": 1.8579743051247384,
+              "y": -108.04923411862929
+            }
+          }
+        },
+        {
+          "elapsedMs": 29605.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.08839097929448406,
+              "y": 1.052584386630025,
+              "z": -8.564070006593896
+            },
+            "rotation": {
+              "x": 1.8742701185719737,
+              "y": -107.39706800882384
+            }
+          }
+        },
+        {
+          "elapsedMs": 29619.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.08952150060236452,
+              "y": 1.0526135569572448,
+              "z": -8.535905275440216
+            },
+            "rotation": {
+              "x": 1.8890544882416451,
+              "y": -106.8021786602452
+            }
+          }
+        },
+        {
+          "elapsedMs": 29632.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.09063243926267348,
+              "y": 1.0526422220023142,
+              "z": -8.508228407717578
+            },
+            "rotation": {
+              "x": 1.9035067481311805,
+              "y": -106.2175870520221
+            }
+          }
+        },
+        {
+          "elapsedMs": 29645.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.0918069346223492,
+              "y": 1.0526725269719959,
+              "z": -8.47896814891845
+            },
+            "rotation": {
+              "x": 1.9187021989441506,
+              "y": -105.5995436320819
+            }
+          }
+        },
+        {
+          "elapsedMs": 29659.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.09287720163000954,
+              "y": 1.0527001425849067,
+              "z": -8.452304536014132
+            },
+            "rotation": {
+              "x": 1.9324728464707144,
+              "y": -105.03634065650294
+            }
+          }
+        },
+        {
+          "elapsedMs": 29672.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.09392788599009833,
+              "y": 1.0527272529156673,
+              "z": -8.42612878654086
+            },
+            "rotation": {
+              "x": 1.9459194197228338,
+              "y": -104.48343639995518
+            }
+          }
+        },
+        {
+          "elapsedMs": 29685.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.09503749210338314,
+              "y": 1.0527558835776316,
+              "z": -8.398485116625661
+            },
+            "rotation": {
+              "x": 1.9600411049388897,
+              "y": -103.89951891111555
+            }
+          }
+        },
+        {
+          "elapsedMs": 29706,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.09604750481082333,
+              "y": 1.0527819444762336,
+              "z": -8.373322621970706
+            },
+            "rotation": {
+              "x": 1.9728235507986551,
+              "y": -103.36800530816643
+            }
+          }
+        },
+        {
+          "elapsedMs": 29712.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.09703793487069198,
+              "y": 1.0528075000926853,
+              "z": -8.348647990746796
+            },
+            "rotation": {
+              "x": 1.9852906743973437,
+              "y": -102.84679138889506
+            }
+          }
+        },
+        {
+          "elapsedMs": 29731.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.09808265173758587,
+              "y": 1.0528344564469325,
+              "z": -8.322620909715527
+            },
+            "rotation": {
+              "x": 1.9983675674493069,
+              "y": -102.29700302615863
+            }
+          }
+        },
+        {
+          "elapsedMs": 29739.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.0990324101448059,
+              "y": 1.0528589626312257,
+              "z": -8.298959533309937
+            },
+            "rotation": {
+              "x": 2.0101893072906742,
+              "y": -101.79718173979815
+            }
+          }
+        },
+        {
+          "elapsedMs": 29752.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.09996258590445439,
+              "y": 1.0528829635333683,
+              "z": -8.27578602033539
+            },
+            "rotation": {
+              "x": 2.0217049762270713,
+              "y": -101.30766107612622
+            }
+          }
+        },
+        {
+          "elapsedMs": 29765.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10094241352495736,
+              "y": 1.0529082455798984,
+              "z": -8.25137552818805
+            },
+            "rotation": {
+              "x": 2.0337677073332,
+              "y": -100.79200494978961
+            }
+          }
+        },
+        {
+          "elapsedMs": 29779.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10183191763195726,
+              "y": 1.0529311970498827,
+              "z": -8.229215270031823
+            },
+            "rotation": {
+              "x": 2.04465756162118,
+              "y": -100.32387883460561
+            }
+          }
+        },
+        {
+          "elapsedMs": 29792.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10270183909138561,
+              "y": 1.0529536432377167,
+              "z": -8.20754287530664
+            },
+            "rotation": {
+              "x": 2.055250895680973,
+              "y": -99.86605424579
+            }
+          }
+        },
+        {
+          "elapsedMs": 29805.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10361677746549766,
+              "y": 1.0529772509765294,
+              "z": -8.184748972043229
+            },
+            "rotation": {
+              "x": 2.066331089015171,
+              "y": -99.38453334930027
+            }
+          }
+        },
+        {
+          "elapsedMs": 29819.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10444602727227742,
+              "y": 1.0529986477322049,
+              "z": -8.164089832136366
+            },
+            "rotation": {
+              "x": 2.076318605179183,
+              "y": -98.9481051425541
+            }
+          }
+        },
+        {
+          "elapsedMs": 29847.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10525569443148561,
+              "y": 1.05301953920573,
+              "z": -8.143918555660546
+            },
+            "rotation": {
+              "x": 2.0860192679596867,
+              "y": -98.5219793226026
+            }
+          }
+        },
+        {
+          "elapsedMs": 29847.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10610574355920674,
+              "y": 1.0530414726368256,
+              "z": -8.122741241281066
+            },
+            "rotation": {
+              "x": 2.0961489347003757,
+              "y": -98.07459650628331
+            }
+          }
+        },
+        {
+          "elapsedMs": 29859.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10687473906576633,
+              "y": 1.0530613146781922,
+              "z": -8.103583219623566
+            },
+            "rotation": {
+              "x": 2.1052638407731656,
+              "y": -97.66986880524195
+            }
+          }
+        },
+        {
+          "elapsedMs": 29872.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10762415192475439,
+              "y": 1.0530806514374085,
+              "z": -8.08491306139711
+            },
+            "rotation": {
+              "x": 2.114101509762274,
+              "y": -97.27544430185321
+            }
+          }
+        },
+        {
+          "elapsedMs": 29885.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10840931180608457,
+              "y": 1.0531009105607867,
+              "z": -8.065352335901558
+            },
+            "rotation": {
+              "x": 2.123312495602152,
+              "y": -96.86220225195821
+            }
+          }
+        },
+        {
+          "elapsedMs": 29899.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10911805301242405,
+              "y": 1.0531191978878445,
+              "z": -8.047695432493422
+            },
+            "rotation": {
+              "x": 2.1315842038972495,
+              "y": -96.48917749599133
+            }
+          }
+        },
+        {
+          "elapsedMs": 29912.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.10980721157119194,
+              "y": 1.053136979932752,
+              "z": -8.030526392516329
+            },
+            "rotation": {
+              "x": 2.13958809004245,
+              "y": -96.1264566940816
+            }
+          }
+        },
+        {
+          "elapsedMs": 29925.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.1105274822061312,
+              "y": 1.053155564748413,
+              "z": -8.012582255904707
+            },
+            "rotation": {
+              "x": 2.147911575345825,
+              "y": -95.74735791658348
+            }
+          }
+        },
+        {
+          "elapsedMs": 29939.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11117596911225056,
+              "y": 1.053172297361162,
+              "z": -7.996426470745934
+            },
+            "rotation": {
+              "x": 2.1553687343892967,
+              "y": -95.40603837346553
+            }
+          }
+        },
+        {
+          "elapsedMs": 29952.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11185243950587595,
+              "y": 1.053189752019114,
+              "z": -7.979573531630966
+            },
+            "rotation": {
+              "x": 2.163110238564814,
+              "y": -95.04998762490858
+            }
+          }
+        },
+        {
+          "elapsedMs": 29966,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11246025475934665,
+              "y": 1.0532054351997044,
+              "z": -7.964431001290514
+            },
+            "rotation": {
+              "x": 2.1700331997954034,
+              "y": -94.73007029121015
+            }
+          }
+        },
+        {
+          "elapsedMs": 29988.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11304848736524581,
+              "y": 1.0532206130981445,
+              "z": -7.949776334381104
+            },
+            "rotation": {
+              "x": 2.176703292494902,
+              "y": -94.42045804705172
+            }
+          }
+        },
+        {
+          "elapsedMs": 29997.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11361713732357345,
+              "y": 1.0532352857144343,
+              "z": -7.935609530902736
+            },
+            "rotation": {
+              "x": 2.1831232611238267,
+              "y": -94.12115109288484
+            }
+          }
+        },
+        {
+          "elapsedMs": 30005.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11420762946573085,
+              "y": 1.0532505219146608,
+              "z": -7.9208985720589755
+            },
+            "rotation": {
+              "x": 2.1897604269287547,
+              "y": -93.81034560000596
+            }
+          }
+        },
+        {
+          "elapsedMs": 30017.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11473560777140987,
+              "y": 1.053264145098792,
+              "z": -7.907745023398929
+            },
+            "rotation": {
+              "x": 2.195669412819462,
+              "y": -93.53244255224266
+            }
+          }
+        },
+        {
+          "elapsedMs": 30032.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11520559131312702,
+              "y": 1.0532762718704012,
+              "z": -7.896036301053895
+            },
+            "rotation": {
+              "x": 2.2009089502449832,
+              "y": -93.28506387566617
+            }
+          }
+        },
+        {
+          "elapsedMs": 30045.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11576960632528385,
+              "y": 1.0532908248932826,
+              "z": -7.881984968210094
+            },
+            "rotation": {
+              "x": 2.2071712900305047,
+              "y": -92.9881894814083
+            }
+          }
+        },
+        {
+          "elapsedMs": 30059.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11623733033074274,
+              "y": 1.053302893363105,
+              "z": -7.8703325377994116
+            },
+            "rotation": {
+              "x": 2.212343289373949,
+              "y": -92.74199733429529
+            }
+          }
+        },
+        {
+          "elapsedMs": 30072.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11668547168863005,
+              "y": 1.053314456550777,
+              "z": -7.8591679708197715
+            },
+            "rotation": {
+              "x": 2.217280615535761,
+              "y": -92.50611156422532
+            }
+          }
+        },
+        {
+          "elapsedMs": 30085.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11714618533800564,
+              "y": 1.0533263441355691,
+              "z": -7.84769018974387
+            },
+            "rotation": {
+              "x": 2.2223378673517784,
+              "y": -92.26360697643659
+            }
+          }
+        },
+        {
+          "elapsedMs": 30099.39999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11755365504324436,
+              "y": 1.0533368578910827,
+              "z": -7.83753887758255
+            },
+            "rotation": {
+              "x": 2.226794884870673,
+              "y": -92.04912723852688
+            }
+          }
+        },
+        {
+          "elapsedMs": 30112.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11797056845130607,
+              "y": 1.0533476153181658,
+              "z": -7.827152294003301
+            },
+            "rotation": {
+              "x": 2.231339805183828,
+              "y": -91.82967563064673
+            }
+          }
+        },
+        {
+          "elapsedMs": 30129.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.1183373665038962,
+              "y": 1.053357079641521,
+              "z": -7.818014236660302
+            },
+            "rotation": {
+              "x": 2.2353254714743453,
+              "y": -91.63660252259866
+            }
+          }
+        },
+        {
+          "elapsedMs": 30139.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11868458190891479,
+              "y": 1.0533660386827257,
+              "z": -7.809364042748346
+            },
+            "rotation": {
+              "x": 2.2390871575758573,
+              "y": -91.45383650572394
+            }
+          }
+        },
+        {
+          "elapsedMs": 30152.699999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11901221466636183,
+              "y": 1.05337449244178,
+              "z": -7.8012017122674315
+            },
+            "rotation": {
+              "x": 2.242626670247423,
+              "y": -91.2813776978051
+            }
+          }
+        },
+        {
+          "elapsedMs": 30165.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11934314982295555,
+              "y": 1.0533830314111379,
+              "z": -7.79295710895939
+            },
+            "rotation": {
+              "x": 2.2461919518876607,
+              "y": -91.10717995195795
+            }
+          }
+        },
+        {
+          "elapsedMs": 30179.10000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.119630110927754,
+              "y": 1.0533904357380337,
+              "z": -7.785808033296797
+            },
+            "rotation": {
+              "x": 2.249275399350733,
+              "y": -90.95612877127706
+            }
+          }
+        },
+        {
+          "elapsedMs": 30192.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.11989748938498088,
+              "y": 1.0533973347827792,
+              "z": -7.779146821065247
+            },
+            "rotation": {
+              "x": 2.25214164861536,
+              "y": -90.81538511974205
+            }
+          }
+        },
+        {
+          "elapsedMs": 30205.800000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12016353529518367,
+              "y": 1.0534041994444199,
+              "z": -7.772518806641135
+            },
+            "rotation": {
+              "x": 2.25498710471611,
+              "y": -90.67534249207446
+            }
+          }
+        },
+        {
+          "elapsedMs": 30219.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12039024209976196,
+              "y": 1.0534100490570069,
+              "z": -7.766870849227906
+            },
+            "rotation": {
+              "x": 2.257406678987838,
+              "y": -90.55600706680582
+            }
+          }
+        },
+        {
+          "elapsedMs": 30232.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.1205973662567687,
+              "y": 1.0534153933874435,
+              "z": -7.761710755245719
+            },
+            "rotation": {
+              "x": 2.259613112745976,
+              "y": -90.44697942741716
+            }
+          }
+        },
+        {
+          "elapsedMs": 30246,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.1207985229205806,
+              "y": 1.0534205837413668,
+              "z": -7.756699329705536
+            },
+            "rotation": {
+              "x": 2.261752184097153,
+              "y": -90.34109276869489
+            }
+          }
+        },
+        {
+          "elapsedMs": 30267,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12096497542493873,
+              "y": 1.053424878639645,
+              "z": -7.75255249054167
+            },
+            "rotation": {
+              "x": 2.2635193855517626,
+              "y": -90.25347382320244
+            }
+          }
+        },
+        {
+          "elapsedMs": 30272.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12111184528172533,
+              "y": 1.0534286682557727,
+              "z": -7.748893514808847
+            },
+            "rotation": {
+              "x": 2.265076548505229,
+              "y": -90.17616285725052
+            }
+          }
+        },
+        {
+          "elapsedMs": 30286,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12124811269914629,
+              "y": 1.053432184301979,
+              "z": -7.745498678152594
+            },
+            "rotation": {
+              "x": 2.2665195103876714,
+              "y": -90.10443280923435
+            }
+          }
+        },
+        {
+          "elapsedMs": 30299.199999999255,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12135431090328427,
+              "y": 1.0534349244859484,
+              "z": -7.7428529572380915
+            },
+            "rotation": {
+              "x": 2.267642867142368,
+              "y": -90.04853087419424
+            }
+          }
+        },
+        {
+          "elapsedMs": 30312.60000000149,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12144677807939136,
+              "y": 1.0534373103744454,
+              "z": -7.740549318078491
+            },
+            "rotation": {
+              "x": 2.2686201236169783,
+              "y": -89.99985679640083
+            }
+          }
+        },
+        {
+          "elapsedMs": 30325.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12151230463088075,
+              "y": 1.0534390011262562,
+              "z": -7.738916851982308
+            },
+            "rotation": {
+              "x": 2.2693121711451,
+              "y": -89.96536404626653
+            }
+          }
+        },
+        {
+          "elapsedMs": 30339.300000000745,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12155824853479863,
+              "y": 1.0534401865959166,
+              "z": -7.737772249317169
+            },
+            "rotation": {
+              "x": 2.269797161293971,
+              "y": -89.94117945969667
+            }
+          }
+        },
+        {
+          "elapsedMs": 30353.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12158582646451477,
+              "y": 1.0534408981766965,
+              "z": -7.737085199041499
+            },
+            "rotation": {
+              "x": 2.270088183205217,
+              "y": -89.92666260244332
+            }
+          }
+        },
+        {
+          "elapsedMs": 30366,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12159162014722824,
+              "y": 1.053441047668457,
+              "z": -7.736940860748291
+            },
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.92361284196369
+            }
+          }
+        },
+        {
+          "elapsedMs": 68542.5,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          }
+        },
+        {
+          "elapsedMs": 68568.69999999925,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            }
+          }
+        },
+        {
+          "elapsedMs": 75797.89999999851,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          }
+        },
+        {
+          "elapsedMs": 75822.80000000075,
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "0239ty3md5c3964u6rcweyepc",
+            "position": {
+              "x": -10.6160249710083,
+              "y": 1.079540729522705,
+              "z": -4.650704860687256
+            },
+            "rotation": {
+              "x": 0.17315592439053507,
+              "y": -76.07745710416926
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "complete": true,
+  "browser": "124.0.6367.119",
+  "visualReview": {
+    "initial": "Blank/checker before explicit navigation.",
+    "afterL30": "Blank/checker after user navigation; white app details panel invalidated composite brightness-band detection.",
+    "publicTransitions": "Default FADE and user-navigation raw screenshot reads timed out. Successful650msFADE,1682msFLY andINSTANT Renderer readbacks all show blank/checker.",
+    "tourNext": "53travel screenshots preserved; phase still traveling at20s. No successful visual transition is claimed.",
+    "limitations": "No reliable cause isolated. Earlier DPR3initial mask A/B was rendered in every arm; context order and DPR are not deterministic causes. Chrome124 is old; current-engine comparison is pending."
+  }
+}

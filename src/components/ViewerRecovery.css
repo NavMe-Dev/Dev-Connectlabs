@@ -1,0 +1,42 @@
+/* A failed scene must offer reachable recovery above the selected POI panel.
+   The portal stays inside the experience, including its Full View element. */
+.viewer-recovery-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 70;
+  pointer-events: none;
+}
+.viewer-recovery-layer .viewer-load-error {
+  box-sizing: border-box;
+  --recovery-top: calc(var(--experience-header-bottom, 82px) + 64px);
+  top: var(--recovery-top);
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+  width: min(360px, calc(100% - 24px));
+  max-height: calc(100% - var(--recovery-top) - 12px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  pointer-events: auto;
+}
+.viewer-load-error > strong {
+  display: block;
+  min-height: 32px;
+  padding-inline-end: 44px;
+}
+
+.viewer-recovery-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.viewer-recovery-layer .viewer-recovery-close {
+  position: absolute;
+  inset-block-start: 6px;
+  inset-inline-end: 6px;
+  width: 44px;
+  padding: 0;
+}
+
+.viewer-recovery-layer[data-admin-preview="true"] .viewer-load-error {
+  --recovery-top: calc(var(--admin-header-bottom, 76px) + 64px);
+}

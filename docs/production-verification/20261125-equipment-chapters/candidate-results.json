@@ -1,0 +1,134 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "errors": [],
+    "chapters": [
+      {
+        "heading": "L-1 · Core Lab",
+        "items": [
+          "Artec 3D Scanner",
+          "Bambu 3D Printer",
+          "Epilog Edge Laser Cutter",
+          "Kobalt Air Compressor",
+          "Mayku Replicator",
+          "Tormach CNC Milling Machine"
+        ],
+        "expectedSweep": "q8ag6mhmikk7hk0qqiparxf4a",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "q8ag6mhmikk7hk0qqiparxf4a",
+            "position": {
+              "x": -10.492822647094727,
+              "y": 1.4783031940460205,
+              "z": 3.5984950065612793
+            }
+          },
+          "current": {
+            "id": "q8ag6mhmikk7hk0qqiparxf4a",
+            "sid": "q8ag6mhmikk7hk0qqiparxf4a",
+            "uuid": "ea52851d5c3043cd8d166e0310d6d927"
+          }
+        }
+      },
+      {
+        "heading": "L-15",
+        "items": [
+          "Basic Vortex Mixer",
+          "Biological Safety Cabinet",
+          "CO2 Incubator",
+          "Isotemp 5L Water Bath",
+          "Sorvall ST8FR Centrifuge",
+          "Tri Inverted Microscope"
+        ],
+        "expectedSweep": "w2ssnx5xs6dxmzpxcw29wp5sd",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "position": {
+              "x": -57.21829605102539,
+              "y": 1.051792860031128,
+              "z": -4.520020961761475
+            }
+          },
+          "current": {
+            "id": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "sid": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "uuid": "98f8f9ee6b7b4f12b7ed92fe2429b2aa"
+          }
+        }
+      }
+    ],
+    "pass": true
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "errors": [],
+    "chapters": [
+      {
+        "heading": "L-1 · Core Lab",
+        "items": [
+          "Artec 3D Scanner",
+          "Bambu 3D Printer",
+          "Epilog Edge Laser Cutter",
+          "Kobalt Air Compressor",
+          "Mayku Replicator",
+          "Tormach CNC Milling Machine"
+        ],
+        "expectedSweep": "q8ag6mhmikk7hk0qqiparxf4a",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "q8ag6mhmikk7hk0qqiparxf4a",
+            "position": {
+              "x": -10.492822647094727,
+              "y": 1.4783031940460205,
+              "z": 3.5984950065612793
+            }
+          },
+          "current": {
+            "id": "q8ag6mhmikk7hk0qqiparxf4a",
+            "sid": "q8ag6mhmikk7hk0qqiparxf4a",
+            "uuid": "ea52851d5c3043cd8d166e0310d6d927"
+          }
+        }
+      },
+      {
+        "heading": "L-15",
+        "items": [
+          "Basic Vortex Mixer",
+          "Biological Safety Cabinet",
+          "CO2 Incubator",
+          "Isotemp 5L Water Bath",
+          "Sorvall ST8FR Centrifuge",
+          "Tri Inverted Microscope"
+        ],
+        "expectedSweep": "w2ssnx5xs6dxmzpxcw29wp5sd",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "position": {
+              "x": -57.21829605102539,
+              "y": 1.051792860031128,
+              "z": -4.520020961761475
+            }
+          },
+          "current": {
+            "id": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "sid": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "uuid": "98f8f9ee6b7b4f12b7ed92fe2429b2aa"
+          }
+        }
+      }
+    ],
+    "pass": true
+  }
+]

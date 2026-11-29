@@ -1,0 +1,1195 @@
+{
+  "status": "review-required",
+  "producer": "offline-local-m2m100",
+  "stops": [
+    {
+      "tour": "connectlabs experience",
+      "publishedVersionId": "f3049fea-62da-4048-9bef-b593b20b6323",
+      "stableStopId": "custom:09f13078-a02d-4ce1-aade-fbba4bf439e1",
+      "englishScriptSha256": "d14f65043b31253d01299295452e2a04a50da173a25ee9aace6e664fa9d9442b",
+      "source": {
+        "title": "C-3",
+        "description": "Let's start with the cafe, a welcoming space designed to bring people together.\n\nUnlike traditional office break rooms, this area encourages members to step away from their workstations, enjoy a coffee, meet other members and exchange ideas.\n\nWhether it's an informal conversation, a quick meeting or simply a moment to relax, the cafe helps create a sense of community.\n\nSometimes, the best ideas begin with a simple conversation.",
+        "narration": "Let's start with the cafe, a welcoming space designed to bring people together.\n\nUnlike traditional office break rooms, this area encourages members to step away from their workstations, enjoy a coffee, meet other members and exchange ideas.\n\nWhether it's an informal conversation, a quick meeting or simply a moment to relax, the cafe helps create a sense of community.\n\nSometimes, the best ideas begin with a simple conversation.",
+        "audioDescription": ""
+      },
+      "sourceHash": "1b7546d37f79dd2986bfc8ee38e2de2f08d835a3f221d3a7d7540cb89aa803e3",
+      "status": "review-required",
+      "tracks": {
+        "en-US": {
+          "title": "C-3",
+          "description": "Let's start with the cafe, a welcoming space designed to bring people together.\n\nUnlike traditional office break rooms, this area encourages members to step away from their workstations, enjoy a coffee, meet other members and exchange ideas.\n\nWhether it's an informal conversation, a quick meeting or simply a moment to relax, the cafe helps create a sense of community.\n\nSometimes, the best ideas begin with a simple conversation.",
+          "narration": "Let's start with the cafe, a welcoming space designed to bring people together.\n\nUnlike traditional office break rooms, this area encourages members to step away from their workstations, enjoy a coffee, meet other members and exchange ideas.\n\nWhether it's an informal conversation, a quick meeting or simply a moment to relax, the cafe helps create a sense of community.\n\nSometimes, the best ideas begin with a simple conversation.",
+          "audioDescription": ""
+        },
+        "es-US": {
+          "title": "C-3",
+          "description": "Empecemos por la cafetería, un espacio acogedor diseñado para reunir a las personas.\n\nA diferencia de las salas de descanso tradicionales de una oficina, esta zona invita a los miembros a dejar por un momento sus puestos de trabajo, tomar un café, conocer a otros miembros e intercambiar ideas.\n\nYa sea para conversar de manera informal, celebrar una reunión breve o simplemente relajarse, la cafetería ayuda a crear un sentido de comunidad.\n\nA veces, las mejores ideas nacen de una simple conversación.",
+          "narration": "Empecemos por la cafetería, un espacio acogedor diseñado para reunir a las personas.\n\nA diferencia de las salas de descanso tradicionales de una oficina, esta zona invita a los miembros a dejar por un momento sus puestos de trabajo, tomar un café, conocer a otros miembros e intercambiar ideas.\n\nYa sea para conversar de manera informal, celebrar una reunión breve o simplemente relajarse, la cafetería ayuda a crear un sentido de comunidad.\n\nA veces, las mejores ideas nacen de una simple conversación.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "1b7546d37f79dd2986bfc8ee38e2de2f08d835a3f221d3a7d7540cb89aa803e3",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:25:11.709Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "fr-FR": {
+          "title": "C-3",
+          "description": "Commençons par le café, un espace accueillant conçu pour rassembler les gens.\n\nContrairement aux salles de pause traditionnelles des bureaux, cet espace invite les membres à quitter un moment leur poste de travail pour prendre un café, rencontrer d’autres membres et échanger des idées.\n\nQu’il s’agisse d’une conversation informelle, d’une courte réunion ou simplement d’un moment de détente, le café contribue à créer un sentiment d’appartenance à la communauté.\n\nParfois, les meilleures idées naissent d’une simple conversation.",
+          "narration": "Commençons par le café, un espace accueillant conçu pour rassembler les gens.\n\nContrairement aux salles de pause traditionnelles des bureaux, cet espace invite les membres à quitter un moment leur poste de travail pour prendre un café, rencontrer d’autres membres et échanger des idées.\n\nQu’il s’agisse d’une conversation informelle, d’une courte réunion ou simplement d’un moment de détente, le café contribue à créer un sentiment d’appartenance à la communauté.\n\nParfois, les meilleures idées naissent d’une simple conversation.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "1b7546d37f79dd2986bfc8ee38e2de2f08d835a3f221d3a7d7540cb89aa803e3",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:25:25.850Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ar": {
+          "title": "C-3",
+          "description": "لنبدأ بالمقهى، وهو مساحة ترحيبية صُممت لتجمع الناس.\n\nبخلاف غرف الاستراحة التقليدية في المكاتب، تشجع هذه المساحة الأعضاء على الابتعاد قليلًا عن أماكن عملهم، والاستمتاع بفنجان قهوة، والتعرّف إلى أعضاء آخرين وتبادل الأفكار.\n\nسواء كان الأمر حديثًا غير رسمي، أو اجتماعًا قصيرًا، أو مجرد لحظة للاسترخاء، فإن المقهى يساعد على ترسيخ روح المجتمع.\n\nأحيانًا تبدأ أفضل الأفكار بمحادثة بسيطة.",
+          "narration": "لنبدأ بالمقهى، وهو مساحة ترحيبية صُممت لتجمع الناس.\n\nبخلاف غرف الاستراحة التقليدية في المكاتب، تشجع هذه المساحة الأعضاء على الابتعاد قليلًا عن أماكن عملهم، والاستمتاع بفنجان قهوة، والتعرّف إلى أعضاء آخرين وتبادل الأفكار.\n\nسواء كان الأمر حديثًا غير رسمي، أو اجتماعًا قصيرًا، أو مجرد لحظة للاسترخاء، فإن المقهى يساعد على ترسيخ روح المجتمع.\n\nأحيانًا تبدأ أفضل الأفكار بمحادثة بسيطة.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "1b7546d37f79dd2986bfc8ee38e2de2f08d835a3f221d3a7d7540cb89aa803e3",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:25:40.657Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "zh-CN": {
+          "title": "C-3",
+          "description": "我们先从咖啡区开始。这里是一个温馨的空间，旨在让人们相聚。\n\n与传统的办公室休息室不同，这片区域鼓励成员暂时离开工位，喝杯咖啡、结识其他成员并交流想法。\n\n无论是随意交谈、简短开会，还是稍作放松，咖啡区都有助于营造社区归属感。\n\n有时，最好的想法就始于一次简单的交谈。",
+          "narration": "我们先从咖啡区开始。这里是一个温馨的空间，旨在让人们相聚。\n\n与传统的办公室休息室不同，这片区域鼓励成员暂时离开工位，喝杯咖啡、结识其他成员并交流想法。\n\n无论是随意交谈、简短开会，还是稍作放松，咖啡区都有助于营造社区归属感。\n\n有时，最好的想法就始于一次简单的交谈。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "1b7546d37f79dd2986bfc8ee38e2de2f08d835a3f221d3a7d7540cb89aa803e3",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:25:52.159Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ja-JP": {
+          "title": "C-3",
+          "description": "まずは、人々が集まれるように設けられた居心地のよいカフェからご案内します。\n\n従来のオフィスの休憩室とは異なり、ここではメンバーが仕事場を少し離れ、コーヒーを楽しみ、ほかのメンバーと出会い、アイデアを交換できます。\n\n気軽な会話や短い打ち合わせ、あるいはひと息つく時間を通じて、カフェはコミュニティのつながりを育みます。\n\n優れたアイデアは、何気ない会話から生まれることもあります。",
+          "narration": "まずは、人々が集まれるように設けられた居心地のよいカフェからご案内します。\n\n従来のオフィスの休憩室とは異なり、ここではメンバーが仕事場を少し離れ、コーヒーを楽しみ、ほかのメンバーと出会い、アイデアを交換できます。\n\n気軽な会話や短い打ち合わせ、あるいはひと息つく時間を通じて、カフェはコミュニティのつながりを育みます。\n\n優れたアイデアは、何気ない会話から生まれることもあります。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "1b7546d37f79dd2986bfc8ee38e2de2f08d835a3f221d3a7d7540cb89aa803e3",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:26:07.970Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "pt-BR": {
+          "title": "C-3",
+          "description": "Vamos começar pelo café, um espaço acolhedor pensado para reunir as pessoas.\n\nDiferentemente das salas de descanso tradicionais dos escritórios, esta área convida os membros a se afastarem por um momento de seus postos de trabalho, tomarem um café, conhecerem outros membros e trocarem ideias.\n\nSeja para uma conversa informal, uma reunião rápida ou simplesmente um momento de descanso, o café ajuda a criar um senso de comunidade.\n\nÀs vezes, as melhores ideias começam com uma simples conversa.",
+          "narration": "Vamos começar pelo café, um espaço acolhedor pensado para reunir as pessoas.\n\nDiferentemente das salas de descanso tradicionais dos escritórios, esta área convida os membros a se afastarem por um momento de seus postos de trabalho, tomarem um café, conhecerem outros membros e trocarem ideias.\n\nSeja para uma conversa informal, uma reunião rápida ou simplesmente um momento de descanso, o café ajuda a criar um senso de comunidade.\n\nÀs vezes, as melhores ideias começam com uma simples conversa.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "1b7546d37f79dd2986bfc8ee38e2de2f08d835a3f221d3a7d7540cb89aa803e3",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:26:21.144Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        }
+      }
+    },
+    {
+      "tour": "connectlabs experience",
+      "publishedVersionId": "f3049fea-62da-4048-9bef-b593b20b6323",
+      "stableStopId": "custom:6efb9a2b-2223-403c-95a1-860e2826e4c2",
+      "englishScriptSha256": "a286c4439abd40e734cf41388883ab61888953fa2450aafc769b8632ef4e4bfa",
+      "source": {
+        "title": "R705",
+        "description": "Art plays an important role in shaping the atmosphere of this workspace.\n\nThroughout the building, you'll find artwork created by local artists, bringing colour, personality and inspiration into the environment.\n\nQuarterly public art shows, organized in collaboration with local arts organizations, provide opportunities for artists, scientists, entrepreneurs and community members to meet and exchange ideas.\n\nThe artwork also changes over time, so every visit can offer something new to discover.",
+        "narration": "Art plays an important role in shaping the atmosphere of this workspace.\n\nThroughout the building, you'll find artwork created by local artists, bringing colour, personality and inspiration into the environment.\n\nQuarterly public art shows, organized in collaboration with local arts organizations, provide opportunities for artists, scientists, entrepreneurs and community members to meet and exchange ideas.\n\nThe artwork also changes over time, so every visit can offer something new to discover.",
+        "audioDescription": ""
+      },
+      "sourceHash": "3a3bf28e9faee4cae809b67c2430ae70b041eee46eefb0a41e1b0d1aa5f299aa",
+      "status": "review-required",
+      "tracks": {
+        "en-US": {
+          "title": "R705",
+          "description": "Art plays an important role in shaping the atmosphere of this workspace.\n\nThroughout the building, you'll find artwork created by local artists, bringing colour, personality and inspiration into the environment.\n\nQuarterly public art shows, organized in collaboration with local arts organizations, provide opportunities for artists, scientists, entrepreneurs and community members to meet and exchange ideas.\n\nThe artwork also changes over time, so every visit can offer something new to discover.",
+          "narration": "Art plays an important role in shaping the atmosphere of this workspace.\n\nThroughout the building, you'll find artwork created by local artists, bringing colour, personality and inspiration into the environment.\n\nQuarterly public art shows, organized in collaboration with local arts organizations, provide opportunities for artists, scientists, entrepreneurs and community members to meet and exchange ideas.\n\nThe artwork also changes over time, so every visit can offer something new to discover.",
+          "audioDescription": ""
+        },
+        "es-US": {
+          "title": "R705",
+          "description": "El arte desempeña un papel importante en el ambiente de este espacio de trabajo.\n\nEn todo el edificio encontrará obras de artistas locales que aportan color, personalidad e inspiración al entorno.\n\nLas exposiciones de arte abiertas al público que se celebran cada trimestre, organizadas en colaboración con entidades artísticas locales, ofrecen a artistas, científicos, emprendedores y miembros de la comunidad oportunidades para conocerse e intercambiar ideas.\n\nLas obras también cambian con el tiempo, de modo que cada visita puede ofrecer algo nuevo por descubrir.",
+          "narration": "El arte desempeña un papel importante en el ambiente de este espacio de trabajo.\n\nEn todo el edificio encontrará obras de artistas locales que aportan color, personalidad e inspiración al entorno.\n\nLas exposiciones de arte abiertas al público que se celebran cada trimestre, organizadas en colaboración con entidades artísticas locales, ofrecen a artistas, científicos, emprendedores y miembros de la comunidad oportunidades para conocerse e intercambiar ideas.\n\nLas obras también cambian con el tiempo, de modo que cada visita puede ofrecer algo nuevo por descubrir.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "3a3bf28e9faee4cae809b67c2430ae70b041eee46eefb0a41e1b0d1aa5f299aa",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:26:36.321Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "fr-FR": {
+          "title": "R705",
+          "description": "L’art joue un rôle important dans l’atmosphère de cet espace de travail.\n\nDans tout le bâtiment, vous découvrirez des œuvres créées par des artistes locaux, qui apportent couleur, personnalité et inspiration aux lieux.\n\nOrganisées chaque trimestre avec des organismes artistiques locaux, les expositions d’art ouvertes au public permettent aux artistes, scientifiques, entrepreneurs et membres de la communauté de se rencontrer et d’échanger des idées.\n\nLes œuvres changent aussi au fil du temps : chaque visite peut donc réserver une nouvelle découverte.",
+          "narration": "L’art joue un rôle important dans l’atmosphère de cet espace de travail.\n\nDans tout le bâtiment, vous découvrirez des œuvres créées par des artistes locaux, qui apportent couleur, personnalité et inspiration aux lieux.\n\nOrganisées chaque trimestre avec des organismes artistiques locaux, les expositions d’art ouvertes au public permettent aux artistes, scientifiques, entrepreneurs et membres de la communauté de se rencontrer et d’échanger des idées.\n\nLes œuvres changent aussi au fil du temps : chaque visite peut donc réserver une nouvelle découverte.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "3a3bf28e9faee4cae809b67c2430ae70b041eee46eefb0a41e1b0d1aa5f299aa",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:26:55.108Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ar": {
+          "title": "R705",
+          "description": "يؤدي الفن دورًا مهمًا في تشكيل أجواء مساحة العمل هذه.\n\nفي أنحاء المبنى، ستجدون أعمالًا فنية لفنانين محليين تضفي على المكان ألوانًا وطابعًا مميزًا وإلهامًا.\n\nوتتيح المعارض الفنية المفتوحة للجمهور، التي تُقام كل ثلاثة أشهر بالتعاون مع مؤسسات فنية محلية، فرصًا للفنانين والعلماء ورواد الأعمال وأفراد المجتمع للالتقاء وتبادل الأفكار.\n\nكما تتغير الأعمال الفنية بمرور الوقت، لذا قد تحمل كل زيارة شيئًا جديدًا لاكتشافه.",
+          "narration": "يؤدي الفن دورًا مهمًا في تشكيل أجواء مساحة العمل هذه.\n\nفي أنحاء المبنى، ستجدون أعمالًا فنية لفنانين محليين تضفي على المكان ألوانًا وطابعًا مميزًا وإلهامًا.\n\nوتتيح المعارض الفنية المفتوحة للجمهور، التي تُقام كل ثلاثة أشهر بالتعاون مع مؤسسات فنية محلية، فرصًا للفنانين والعلماء ورواد الأعمال وأفراد المجتمع للالتقاء وتبادل الأفكار.\n\nكما تتغير الأعمال الفنية بمرور الوقت، لذا قد تحمل كل زيارة شيئًا جديدًا لاكتشافه.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "3a3bf28e9faee4cae809b67c2430ae70b041eee46eefb0a41e1b0d1aa5f299aa",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:27:11.937Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "zh-CN": {
+          "title": "R705",
+          "description": "艺术在塑造这处工作空间的氛围方面发挥着重要作用。\n\n整栋建筑中都有本地艺术家创作的作品，为环境增添色彩、个性与灵感。\n\n每季度与本地艺术机构合作举办的面向公众的艺术展，为艺术家、科学家、创业者和社区成员提供了相识与交流想法的机会。\n\n艺术作品也会随着时间更换，因此每次来访都可能有新的发现。",
+          "narration": "艺术在塑造这处工作空间的氛围方面发挥着重要作用。\n\n整栋建筑中都有本地艺术家创作的作品，为环境增添色彩、个性与灵感。\n\n每季度与本地艺术机构合作举办的面向公众的艺术展，为艺术家、科学家、创业者和社区成员提供了相识与交流想法的机会。\n\n艺术作品也会随着时间更换，因此每次来访都可能有新的发现。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "3a3bf28e9faee4cae809b67c2430ae70b041eee46eefb0a41e1b0d1aa5f299aa",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:27:25.642Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ja-JP": {
+          "title": "R705",
+          "description": "アートは、このワークスペースの雰囲気を形づくるうえで大切な役割を果たしています。\n\n建物の各所には地元のアーティストによる作品があり、空間に彩りや個性、ひらめきをもたらしています。\n\n地元の芸術団体と協力して四半期ごとに開催される一般公開のアート展は、アーティスト、科学者、起業家、地域の人々が出会い、アイデアを交わす機会になっています。\n\n展示作品も時とともに変わるため、訪れるたびに新しい発見があるかもしれません。",
+          "narration": "アートは、このワークスペースの雰囲気を形づくるうえで大切な役割を果たしています。\n\n建物の各所には地元のアーティストによる作品があり、空間に彩りや個性、ひらめきをもたらしています。\n\n地元の芸術団体と協力して四半期ごとに開催される一般公開のアート展は、アーティスト、科学者、起業家、地域の人々が出会い、アイデアを交わす機会になっています。\n\n展示作品も時とともに変わるため、訪れるたびに新しい発見があるかもしれません。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "3a3bf28e9faee4cae809b67c2430ae70b041eee46eefb0a41e1b0d1aa5f299aa",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:27:42.760Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "pt-BR": {
+          "title": "R705",
+          "description": "A arte desempenha um papel importante na atmosfera deste espaço de trabalho.\n\nPor todo o edifício, você encontrará obras de artistas locais que trazem cor, personalidade e inspiração ao ambiente.\n\nAs exposições de arte abertas ao público, realizadas a cada trimestre em colaboração com organizações artísticas locais, oferecem a artistas, cientistas, empreendedores e membros da comunidade oportunidades de se conhecer e trocar ideias.\n\nAs obras também mudam com o tempo, de modo que cada visita pode trazer algo novo para descobrir.",
+          "narration": "A arte desempenha um papel importante na atmosfera deste espaço de trabalho.\n\nPor todo o edifício, você encontrará obras de artistas locais que trazem cor, personalidade e inspiração ao ambiente.\n\nAs exposições de arte abertas ao público, realizadas a cada trimestre em colaboração com organizações artísticas locais, oferecem a artistas, cientistas, empreendedores e membros da comunidade oportunidades de se conhecer e trocar ideias.\n\nAs obras também mudam com o tempo, de modo que cada visita pode trazer algo novo para descobrir.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "3a3bf28e9faee4cae809b67c2430ae70b041eee46eefb0a41e1b0d1aa5f299aa",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "editorial-revision",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:27:57.328Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        }
+      }
+    },
+    {
+      "tour": "Equipment Tour",
+      "publishedVersionId": "1ddf43c9-6d97-4eaf-b8fa-53dbee7e6481",
+      "stableStopId": "custom:legacy-equipment-950ecf1c-0fdf-45b7-84ba-b0d3b7a5d67d",
+      "englishScriptSha256": "497cfe3bf211414d368cc330fef67a058fa824a44907be802c5224310870ada0",
+      "source": {
+        "title": "L-1 · Core Lab",
+        "description": "Explore the equipment in this lab.",
+        "narration": "Explore the equipment in this lab.",
+        "audioDescription": ""
+      },
+      "sourceHash": "f736c82d62d83989308981e6d438fa25f66851c321d6cce2e88910b2f858f142",
+      "status": "review-required",
+      "tracks": {
+        "en-US": {
+          "title": "L-1 · Core Lab",
+          "description": "Explore the equipment in this lab.",
+          "narration": "Explore the equipment in this lab.",
+          "audioDescription": ""
+        },
+        "es-US": {
+          "title": "L-1 · Core Lab",
+          "description": "Explora el equipamiento de este laboratorio.",
+          "narration": "Explora el equipamiento de este laboratorio.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "f736c82d62d83989308981e6d438fa25f66851c321d6cce2e88910b2f858f142",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:00.253Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "fr-FR": {
+          "title": "L-1 · Core Lab",
+          "description": "Découvrez les équipements de ce laboratoire.",
+          "narration": "Découvrez les équipements de ce laboratoire.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "f736c82d62d83989308981e6d438fa25f66851c321d6cce2e88910b2f858f142",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:03.392Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ar": {
+          "title": "L-1 · Core Lab",
+          "description": "استكشف المعدات في هذا المختبر.",
+          "narration": "استكشف المعدات في هذا المختبر.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "f736c82d62d83989308981e6d438fa25f66851c321d6cce2e88910b2f858f142",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:06.627Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "zh-CN": {
+          "title": "L-1 · Core Lab",
+          "description": "探索此实验室的设备。",
+          "narration": "探索此实验室的设备。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "f736c82d62d83989308981e6d438fa25f66851c321d6cce2e88910b2f858f142",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:09.416Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ja-JP": {
+          "title": "L-1 · Core Lab",
+          "description": "この研究室の機器をご覧ください。",
+          "narration": "この研究室の機器をご覧ください。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "f736c82d62d83989308981e6d438fa25f66851c321d6cce2e88910b2f858f142",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:12.604Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "pt-BR": {
+          "title": "L-1 · Core Lab",
+          "description": "Explore os equipamentos deste laboratório.",
+          "narration": "Explore os equipamentos deste laboratório.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "f736c82d62d83989308981e6d438fa25f66851c321d6cce2e88910b2f858f142",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "title": {
+                "provider": "local-m2m100",
+                "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+                "policyVersion": "m2m100-sentences-glossary-v2",
+                "reviewRequired": true
+              },
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.398Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        }
+      }
+    },
+    {
+      "tour": "Equipment Tour",
+      "publishedVersionId": "1ddf43c9-6d97-4eaf-b8fa-53dbee7e6481",
+      "stableStopId": "custom:legacy-equipment-a1b5b297-987a-4f56-a6f2-9bd801e43fc6",
+      "englishScriptSha256": "497cfe3bf211414d368cc330fef67a058fa824a44907be802c5224310870ada0",
+      "source": {
+        "title": "L-15",
+        "description": "Explore the equipment in this lab.",
+        "narration": "Explore the equipment in this lab.",
+        "audioDescription": ""
+      },
+      "sourceHash": "5b42ecf7e54ce060a6d0be0002f4d6dd32aa3c2133e63bdb51fc820ab8b4fc66",
+      "status": "review-required",
+      "tracks": {
+        "en-US": {
+          "title": "L-15",
+          "description": "Explore the equipment in this lab.",
+          "narration": "Explore the equipment in this lab.",
+          "audioDescription": ""
+        },
+        "es-US": {
+          "title": "L-15",
+          "description": "Explora el equipamiento de este laboratorio.",
+          "narration": "Explora el equipamiento de este laboratorio.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "5b42ecf7e54ce060a6d0be0002f4d6dd32aa3c2133e63bdb51fc820ab8b4fc66",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.399Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "fr-FR": {
+          "title": "L-15",
+          "description": "Découvrez les équipements de ce laboratoire.",
+          "narration": "Découvrez les équipements de ce laboratoire.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "5b42ecf7e54ce060a6d0be0002f4d6dd32aa3c2133e63bdb51fc820ab8b4fc66",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.399Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ar": {
+          "title": "L-15",
+          "description": "استكشف المعدات في هذا المختبر.",
+          "narration": "استكشف المعدات في هذا المختبر.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "5b42ecf7e54ce060a6d0be0002f4d6dd32aa3c2133e63bdb51fc820ab8b4fc66",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.399Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "zh-CN": {
+          "title": "L-15",
+          "description": "探索此实验室的设备。",
+          "narration": "探索此实验室的设备。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "5b42ecf7e54ce060a6d0be0002f4d6dd32aa3c2133e63bdb51fc820ab8b4fc66",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.399Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ja-JP": {
+          "title": "L-15",
+          "description": "この研究室の機器をご覧ください。",
+          "narration": "この研究室の機器をご覧ください。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "5b42ecf7e54ce060a6d0be0002f4d6dd32aa3c2133e63bdb51fc820ab8b4fc66",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.400Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "pt-BR": {
+          "title": "L-15",
+          "description": "Explore os equipamentos deste laboratório.",
+          "narration": "Explore os equipamentos deste laboratório.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "5b42ecf7e54ce060a6d0be0002f4d6dd32aa3c2133e63bdb51fc820ab8b4fc66",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.400Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        }
+      }
+    },
+    {
+      "tour": "Equipment Tour",
+      "publishedVersionId": "1ddf43c9-6d97-4eaf-b8fa-53dbee7e6481",
+      "stableStopId": "custom:legacy-equipment-7f68b622-39fc-4efe-a37d-001a2ed1234f",
+      "englishScriptSha256": "497cfe3bf211414d368cc330fef67a058fa824a44907be802c5224310870ada0",
+      "source": {
+        "title": "L-35",
+        "description": "Explore the equipment in this lab.",
+        "narration": "Explore the equipment in this lab.",
+        "audioDescription": ""
+      },
+      "sourceHash": "4a031c86c8b6d224942111ad21c6dd5dbb0501bd552b62bd49f3c600ba2af2e2",
+      "status": "review-required",
+      "tracks": {
+        "en-US": {
+          "title": "L-35",
+          "description": "Explore the equipment in this lab.",
+          "narration": "Explore the equipment in this lab.",
+          "audioDescription": ""
+        },
+        "es-US": {
+          "title": "L-35",
+          "description": "Explora el equipamiento de este laboratorio.",
+          "narration": "Explora el equipamiento de este laboratorio.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "4a031c86c8b6d224942111ad21c6dd5dbb0501bd552b62bd49f3c600ba2af2e2",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.401Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "fr-FR": {
+          "title": "L-35",
+          "description": "Découvrez les équipements de ce laboratoire.",
+          "narration": "Découvrez les équipements de ce laboratoire.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "4a031c86c8b6d224942111ad21c6dd5dbb0501bd552b62bd49f3c600ba2af2e2",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.401Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ar": {
+          "title": "L-35",
+          "description": "استكشف المعدات في هذا المختبر.",
+          "narration": "استكشف المعدات في هذا المختبر.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "4a031c86c8b6d224942111ad21c6dd5dbb0501bd552b62bd49f3c600ba2af2e2",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.402Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "zh-CN": {
+          "title": "L-35",
+          "description": "探索此实验室的设备。",
+          "narration": "探索此实验室的设备。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "4a031c86c8b6d224942111ad21c6dd5dbb0501bd552b62bd49f3c600ba2af2e2",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.402Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ja-JP": {
+          "title": "L-35",
+          "description": "この研究室の機器をご覧ください。",
+          "narration": "この研究室の機器をご覧ください。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "4a031c86c8b6d224942111ad21c6dd5dbb0501bd552b62bd49f3c600ba2af2e2",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.402Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "pt-BR": {
+          "title": "L-35",
+          "description": "Explore os equipamentos deste laboratório.",
+          "narration": "Explore os equipamentos deste laboratório.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "4a031c86c8b6d224942111ad21c6dd5dbb0501bd552b62bd49f3c600ba2af2e2",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.402Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        }
+      }
+    },
+    {
+      "tour": "Equipment Tour",
+      "publishedVersionId": "1ddf43c9-6d97-4eaf-b8fa-53dbee7e6481",
+      "stableStopId": "custom:legacy-equipment-db2979de-30c9-41cc-81b3-fc2d3e2b88b9",
+      "englishScriptSha256": "497cfe3bf211414d368cc330fef67a058fa824a44907be802c5224310870ada0",
+      "source": {
+        "title": "L-36",
+        "description": "Explore the equipment in this lab.",
+        "narration": "Explore the equipment in this lab.",
+        "audioDescription": ""
+      },
+      "sourceHash": "adc7baccb5eb1ec4521e205848ebdc80ab78a99b95c41b57075ca4e168c81b6d",
+      "status": "review-required",
+      "tracks": {
+        "en-US": {
+          "title": "L-36",
+          "description": "Explore the equipment in this lab.",
+          "narration": "Explore the equipment in this lab.",
+          "audioDescription": ""
+        },
+        "es-US": {
+          "title": "L-36",
+          "description": "Explora el equipamiento de este laboratorio.",
+          "narration": "Explora el equipamiento de este laboratorio.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "adc7baccb5eb1ec4521e205848ebdc80ab78a99b95c41b57075ca4e168c81b6d",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.410Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "fr-FR": {
+          "title": "L-36",
+          "description": "Découvrez les équipements de ce laboratoire.",
+          "narration": "Découvrez les équipements de ce laboratoire.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "adc7baccb5eb1ec4521e205848ebdc80ab78a99b95c41b57075ca4e168c81b6d",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.410Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ar": {
+          "title": "L-36",
+          "description": "استكشف المعدات في هذا المختبر.",
+          "narration": "استكشف المعدات في هذا المختبر.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "adc7baccb5eb1ec4521e205848ebdc80ab78a99b95c41b57075ca4e168c81b6d",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.410Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "zh-CN": {
+          "title": "L-36",
+          "description": "探索此实验室的设备。",
+          "narration": "探索此实验室的设备。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "adc7baccb5eb1ec4521e205848ebdc80ab78a99b95c41b57075ca4e168c81b6d",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.410Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "ja-JP": {
+          "title": "L-36",
+          "description": "この研究室の機器をご覧ください。",
+          "narration": "この研究室の機器をご覧ください。",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "adc7baccb5eb1ec4521e205848ebdc80ab78a99b95c41b57075ca4e168c81b6d",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.411Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        },
+        "pt-BR": {
+          "title": "L-36",
+          "description": "Explore os equipamentos deste laboratório.",
+          "narration": "Explore os equipamentos deste laboratório.",
+          "audioDescription": "",
+          "translationReview": {
+            "status": "review-required",
+            "sourceHash": "adc7baccb5eb1ec4521e205848ebdc80ab78a99b95c41b57075ca4e168c81b6d",
+            "glossaryHash": "3898e29eae66d33e493fc3a30e30e347f7fd66acc55a8da6e22e4b1359e85135",
+            "modelRevision": "55c2e61bbf05dfb8d7abccdc3fae6fc8512fd636",
+            "policyVersion": "m2m100-sentences-glossary-v2",
+            "provider": "local-m2m100",
+            "fieldSources": {
+              "description": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              },
+              "narration": {
+                "provider": "existing-app-locale",
+                "key": "Explore the equipment in this lab.",
+                "reviewRequired": true
+              }
+            },
+            "generatedAt": "2026-11-28T05:28:15.411Z",
+            "editorialNote": "Meaning, punctuation and room identifiers checked; native-speaker approval still required."
+          }
+        }
+      }
+    }
+  ],
+  "editorialPass": "2026-11-28; machine errors corrected; no native-speaker approval claimed"
+}

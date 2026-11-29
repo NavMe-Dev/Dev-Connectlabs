@@ -1,0 +1,20 @@
+{
+  "sourceCommit": "b3d061696321b9e4019c8400f6598c01d5898023",
+  "renderDeploy": "dep-dc4te6g473hc73a3tkmg",
+  "frontendLive": true,
+  "tourId": "430d873c-9d7b-41ce-a445-3caef5a958ee",
+  "versionId": "5b4f85e6-a971-40b2-a0c2-6c76601bd3c6",
+  "versionNumber": 35,
+  "sourceRevision": 34,
+  "mode": "browser-speech",
+  "stops": [
+    "C-3"
+  ],
+  "requiredAssets": 0,
+  "approvedAssets": 0,
+  "anonymousAvailability": true,
+  "unitTestsPassed": 827,
+  "browserTestsPassed": 2,
+  "browserTestScope": "Fresh anonymous desktop/mobile emulation with deterministic speech and SDK fixture; public API omits internal publication flags.",
+  "physicalMobileTested": false
+}

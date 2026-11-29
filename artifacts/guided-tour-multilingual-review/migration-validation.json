@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "database": "isolated in-memory PGlite/PostgreSQL",
+  "testedAt": "2026-11-28T07:09:26.252Z",
+  "assertions": {
+    "migrationApplied": true,
+    "tourRowsUnchanged": true,
+    "versionAndStopIdsUnchanged": true,
+    "englishManifestUnchanged": true,
+    "sevenLanguagesStoredAndRetrieved": true,
+    "rlsPoliciesUnchanged": true,
+    "functionPermissionsUnchanged": true,
+    "forwardRollbackRestoresBaseline": true,
+    "validationReportsRequestedVariantCount": true
+  },
+  "limits": "Fixture schema and hash helper stand in for the hosted Supabase schema; no production or hosted database was modified."
+}

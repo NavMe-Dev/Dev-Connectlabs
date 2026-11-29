@@ -1,0 +1,613 @@
+.cinematic-arrival {
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  padding: calc(var(--experience-header-bottom, 90px) + 18px)
+    max(24px, env(safe-area-inset-right))
+    max(38px, calc(env(safe-area-inset-bottom) + 28px))
+    max(24px, env(safe-area-inset-left));
+  overflow: hidden;
+  color: #fff9f2;
+  background: #111c2b;
+  isolation: isolate;
+}
+.arrival-visual {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 60% 35%, #19334a, #0b1420 75%);
+  transition: opacity 800ms ease;
+}
+.cinematic-arrival[data-destination="true"][data-scene="matterport"] {
+  background: transparent;
+}
+.cinematic-arrival[data-destination="true"][data-scene="matterport"]
+  .arrival-visual {
+  opacity: 0;
+}
+.experience[data-shared-arrival="true"] .experience-spaces {
+  visibility: hidden;
+}
+.arrival-destination-highlight text {
+  font-family: inherit;
+  letter-spacing: 0.02em;
+}
+.arrival-layer,
+.arrival-renderer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.arrival-earth {
+  z-index: 2;
+}
+.arrival-earth canvas {
+  display: block;
+  background: #0b1420;
+}
+.arrival-map {
+  z-index: 1;
+}
+/* Edited reception still is separate from the unchanged live Matterport scan. */
+.arrival-reception {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0;
+  transition: opacity 900ms ease;
+}
+.cinematic-arrival[data-reception-visible="true"] .arrival-reception {
+  opacity: 1;
+}
+@media (max-width: 700px) {
+  .arrival-reception {
+    object-position: 96% center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .arrival-reception {
+    transition: none;
+  }
+}
+:root[data-a11y-motion="true"] .arrival-reception {
+  transition: none;
+}
+.cinematic-arrival::after {
+  content: "";
+  position: absolute;
+  z-index: 4;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(0deg, #0b142066, transparent 65%);
+}
+.arrival-stage {
+  position: relative;
+  z-index: 5;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  margin: 0 auto 16px;
+  max-width: 1180px;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+}
+.arrival-floorplan {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  max-height: 480px;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 22px;
+  border-radius: 18px;
+  border: 1px solid #dcdedc;
+  background: #fff;
+  box-shadow: 0 20px 70px #0004;
+  transform-origin: center;
+  will-change: transform, opacity;
+}
+.arrival-floorplan svg {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+.arrival-floorplan figcaption {
+  text-align: center;
+  color: #515861;
+  font-size: 12px;
+  padding-top: 14px;
+  font-weight: 600;
+}
+.arrival-panel {
+  position: relative;
+  z-index: 6;
+  flex: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "copy controls";
+  gap: 24px;
+  align-items: center;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  border: 1px solid #ffffff26;
+  border-radius: 16px;
+  background: #17212cf2;
+  box-shadow: 0 12px 40px #0003;
+}
+.arrival-controls {
+  /* The shared keyboard treatment inherits the dock's colours, so focused
+     controls keep the same surface instead of becoming a separate patch. */
+  --interaction-tint: #ffffff24;
+  --text-primary: #fff9f2;
+  --border-subtle: #ffffff40;
+  --interaction-accent: #ffb079;
+  --interaction-indicator: #ffb079;
+  grid-area: controls;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  max-width: 410px;
+}
+.arrival-copy {
+  grid-area: copy;
+  min-width: 0;
+}
+.arrival-copy h1 {
+  font-size: clamp(22px, 2.2vw, 32px);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin: 8px 0;
+  color: #fff9f2;
+}
+.arrival-copy p {
+  color: #e0e3e8;
+  margin: 6px 0;
+  font-size: 13px;
+}
+.arrival-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffab79;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+}
+.arrival-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.cinematic-arrival .button {
+  min-height: 44px;
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  padding: 10px 12px;
+}
+.cinematic-arrival .button.secondary {
+  background: #fff9f2;
+  color: #252a30;
+  border: 1px solid #d9d5d1;
+}
+.cinematic-arrival .button.primary {
+  background: #f36b21;
+  color: #171c21;
+  border: 1px solid #f36b21;
+}
+.arrival-copy .arrival-status {
+  font-size: 12px;
+  margin-top: 10px;
+}
+.arrival-copy progress {
+  display: block;
+  width: min(300px, 100%);
+  height: 3px;
+  accent-color: #f36b21;
+  margin-top: 10px;
+}
+.arrival-attribution {
+  position: absolute;
+  z-index: 6;
+  bottom: max(6px, env(safe-area-inset-bottom));
+  inset-inline-end: max(24px, env(safe-area-inset-right));
+  font-size: 9px;
+  color: #fff9f2;
+  background: #252a30;
+  padding: 3px 6px;
+  border-radius: 4px;
+}
+.arrival-attribution a {
+  color: inherit;
+  text-decoration: underline;
+}
+.experience[data-arrival="true"] > .experience-header {
+  z-index: 41;
+}
+.experience[data-arrival="true"] .experience-back-building {
+  display: none;
+}
+.arrival-replay {
+  min-height: 36px;
+}
+.arrival-pearl-pin {
+  padding: 9px 13px;
+  border: 2px solid #fff;
+  border-radius: 9px;
+  background: #252a30;
+  color: #fff;
+  font: 700 13px system-ui;
+  box-shadow: 0 4px 24px #0005;
+}
+.arrival-pearl-pin[data-floor-selected="true"] {
+  background: #f9fafbf2;
+  color: #252a30;
+  border-color: #ffffff;
+}
+.arrival-steps {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #e0e3e8;
+}
+.arrival-steps [aria-current="step"] {
+  color: #ffab79;
+  font-weight: 700;
+}
+@media (max-width: 800px) {
+  .cinematic-arrival {
+    padding-inline: max(12px, env(safe-area-inset-left))
+      max(12px, env(safe-area-inset-right));
+  }
+  .arrival-panel {
+    grid-template-columns: 1fr;
+    grid-template-areas: "copy" "controls";
+    gap: 12px;
+    padding: 16px;
+  }
+  .arrival-controls {
+    justify-content: flex-start;
+    max-width: none;
+    gap: 6px;
+  }
+  .cinematic-arrival .button {
+    padding: 8px 10px;
+  }
+  .arrival-copy h1 {
+    font-size: 24px;
+  }
+  .arrival-floorplan {
+    max-height: 260px;
+    padding: 12px;
+    border-radius: 12px;
+  }
+  .arrival-stage {
+    margin-bottom: 12px;
+  }
+}
+@media (max-height: 600px) {
+  .arrival-panel {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+  .arrival-copy h1 {
+    font-size: 20px;
+    margin: 4px 0;
+  }
+  .arrival-copy .arrival-status {
+    margin-top: 4px;
+  }
+  .arrival-eyebrow {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .arrival-visual {
+    transition: none;
+  }
+}
+:root[data-a11y-motion="true"] .arrival-visual {
+  transition: none;
+}
+/* Explicit replay opts only these introduction fades into motion. The saved
+   preference and ordinary viewer controls keep their reduced-motion behavior. */
+.cinematic-arrival[data-playback-requested="true"] .arrival-visual,
+.cinematic-arrival[data-playback-requested="true"] .arrival-reception,
+.cinematic-arrival[data-playback-requested="true"][data-reception-visible="true"]
+  .arrival-floorplan {
+  transition: opacity 800ms ease !important;
+}
+:root[data-a11y-contrast="true"] .arrival-panel {
+  background: #000;
+  border: 1px solid #fff;
+}
+.cinematic-arrival[data-reception-visible="true"] .arrival-floorplan {
+  transition: opacity 800ms ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cinematic-arrival[data-reception-visible="true"] .arrival-floorplan {
+    transition: none;
+  }
+}
+:root[data-a11y-motion="true"]
+  .cinematic-arrival[data-reception-visible="true"]
+  .arrival-floorplan {
+  transition: none;
+}
+
+/* The final arrival returns to the landing caption over the reception photograph.
+   Playback keeps its compact unified panel and top-view floorplan. */
+.cinematic-arrival[data-scene="complete"]::after {
+  background: linear-gradient(0deg, #0b1420f5, #0b1420a6 25%, transparent 72%);
+}
+.cinematic-arrival[data-scene="complete"] .arrival-panel {
+  display: block;
+  max-width: 920px;
+  margin: 0;
+  padding: 24px clamp(0px, 3vw, 48px) 16px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-copy h1 {
+  font-size: clamp(32px, 4.5vw, 60px);
+  line-height: 1.06;
+  letter-spacing: -0.035em;
+  margin: 16px 0 12px;
+  text-wrap: balance;
+}
+.cinematic-arrival[data-scene="complete"]
+  .arrival-copy
+  > p:not(.arrival-status) {
+  font-size: 15px;
+  color: #e0e3e8;
+}
+.cinematic-arrival[data-scene="complete"]
+  .arrival-steps
+  > :not(.arrival-floor-label) {
+  display: none;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-floor-label {
+  display: inline-block;
+  padding: 6px 10px;
+  border: 1px solid #ffffff40;
+  border-radius: 6px;
+  color: #fff9f2;
+  background: #ffffff12;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-actions {
+  margin-top: 22px;
+  gap: 10px;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-actions .button {
+  font-size: 14px;
+  padding: 12px 16px;
+  min-height: 48px;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-actions a.button {
+  color: #e0e3e8;
+  background: transparent;
+  border-color: transparent;
+  text-decoration: underline;
+}
+@media (max-width: 600px) {
+  .cinematic-arrival[data-scene="complete"] .arrival-panel {
+    padding: 16px 8px 8px;
+  }
+  .cinematic-arrival[data-scene="complete"] .arrival-copy h1 {
+    font-size: clamp(30px, 8.5vw, 38px);
+  }
+  .cinematic-arrival[data-scene="complete"] .arrival-actions .button {
+    font-size: 12px;
+    padding: 10px 12px;
+  }
+}
+@media (max-height: 600px) {
+  .cinematic-arrival[data-scene="complete"] .arrival-copy h1 {
+    font-size: 30px;
+    margin: 8px 0;
+  }
+  .cinematic-arrival[data-scene="complete"] .arrival-actions {
+    margin-top: 10px;
+  }
+}
+:root[data-a11y-contrast="true"]
+  .cinematic-arrival[data-scene="complete"]
+  .arrival-panel {
+  background: #000;
+  border: 1px solid #fff;
+}
+
+/* Hide inactive viewer chrome behind the arrival without unmounting the SDK. */
+.experience[data-arrival="true"]
+  .experience-explorer
+  :is(
+    .experience-view-controls,
+    .viewer-toolbar,
+    .viewer-control-dock,
+    .viewer-platform-brand,
+    .viewer-contact-dock,
+    .viewer-ask-craig,
+    .connect-bottom
+  ) {
+  visibility: hidden;
+}
+.cinematic-arrival[data-scene="complete"] {
+  padding-bottom: max(144px, calc(env(safe-area-inset-bottom) + 134px));
+}
+.cinematic-arrival[data-scene="complete"] .arrival-attribution {
+  inset-inline-start: max(16px, env(safe-area-inset-left));
+  inset-inline-end: auto;
+  max-width: calc(100% - 160px);
+}
+.cinematic-arrival > .viewer-contact-dock {
+  z-index: 6;
+}
+
+/* Minimal playback dock keeps the globe, building and floorplan unobstructed. */
+.cinematic-arrival:not([data-scene="complete"]):not(
+    [data-graphics-failed="true"]
+  )
+  .arrival-panel {
+  width: min(100%, 720px);
+  padding: 8px 12px 12px;
+  gap: 14px;
+  border-radius: 14px;
+  background: #202830e8;
+  box-shadow: 0 6px 24px #0002;
+}
+.cinematic-arrival:not([data-scene="complete"]):not(
+    [data-graphics-failed="true"]
+  )
+  .arrival-copy
+  :is(.arrival-eyebrow, .arrival-steps, p) {
+  display: none;
+}
+.cinematic-arrival:not([data-scene="complete"]):not(
+    [data-graphics-failed="true"]
+  )
+  .arrival-copy
+  h1 {
+  font-size: 14px;
+  line-height: 1.3;
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.cinematic-arrival:not([data-scene="complete"]) .arrival-copy progress {
+  position: absolute;
+  inset: auto 12px 4px;
+  width: calc(100% - 24px);
+  margin: 0;
+  height: 2px;
+}
+.arrival-controls .button.secondary {
+  background: #ffffff0d;
+  color: #fff9f2;
+  border-color: #ffffff26;
+}
+.arrival-controls .button.secondary:hover {
+  background: #ffffff24;
+}
+.arrival-pearl-pin {
+  max-width: min(340px, calc(100vw - 32px));
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.4;
+  padding: 8px 12px;
+  background: #f9fafbf2;
+  color: #252a30;
+  border: 1px solid #fff;
+  box-shadow: 0 3px 16px #0002;
+}
+@media (max-width: 800px) {
+  .cinematic-arrival:not([data-scene="complete"]):not(
+      [data-graphics-failed="true"]
+    )
+    .arrival-panel {
+    gap: 4px;
+    padding: 8px 10px 12px;
+    max-width: 390px;
+  }
+  .cinematic-arrival:not([data-scene="complete"]) .arrival-copy h1 {
+    text-align: center;
+  }
+  .arrival-controls {
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+  .arrival-controls .button {
+    min-width: 0;
+    font-size: 11px;
+    padding: 8px;
+    gap: 4px;
+  }
+  .arrival-controls .button svg {
+    flex-shrink: 0;
+  }
+}
+
+/* A quiet bottom caption keeps the reception photograph visible. */
+.cinematic-arrival[data-scene="complete"] .arrival-panel {
+  max-width: none;
+  width: 100%;
+  padding: 10px 24px;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-copy {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 32px;
+  align-items: center;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-copy > * {
+  grid-column: 1;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-copy h1 {
+  font-size: clamp(26px, 2.6vw, 40px);
+  margin: 8px 0;
+  line-height: 1.1;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-steps {
+  display: none;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-copy .arrival-actions {
+  grid-column: 2;
+  grid-row: 1 / 5;
+  margin: 0;
+}
+.cinematic-arrival[data-scene="complete"] .arrival-copy .arrival-status {
+  font-size: 11px;
+  margin: 4px 0 0;
+}
+.cinematic-arrival[data-scene="complete"]::after {
+  background: linear-gradient(0deg, #0b1420e8, #0b142080 14%, transparent 36%);
+}
+@media (max-width: 800px) {
+  .cinematic-arrival[data-scene="complete"] .arrival-panel {
+    padding: 8px;
+  }
+  .cinematic-arrival[data-scene="complete"] .arrival-copy {
+    display: block;
+  }
+  .cinematic-arrival[data-scene="complete"] .arrival-copy h1 {
+    font-size: 26px;
+    margin: 8px 0;
+  }
+  .cinematic-arrival[data-scene="complete"]
+    .arrival-copy
+    > p:not(.arrival-status) {
+    font-size: 12px;
+    margin: 6px 0;
+  }
+  .cinematic-arrival[data-scene="complete"] .arrival-copy .arrival-actions {
+    margin-top: 12px;
+  }
+}
+
+.cinematic-arrival[data-status-notice="true"]:not([data-scene="complete"])
+  .arrival-copy
+  p.arrival-status {
+  display: block;
+  font-size: 11px;
+  margin: 4px 0 0;
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "mobileEmulation": false,
+    "title": "C-3",
+    "realMatterport": true,
+    "speechStartEvents": 1,
+    "voices": [
+      "Samantha"
+    ],
+    "languages": [
+      "en-US"
+    ],
+    "mediaOrGenerationRequests": [],
+    "browserErrors": []
+  },
+  {
+    "mobileEmulation": true,
+    "title": "C-3",
+    "realMatterport": true,
+    "speechStartEvents": 1,
+    "voices": [
+      "Samantha"
+    ],
+    "languages": [
+      "en-US"
+    ],
+    "mediaOrGenerationRequests": [],
+    "browserErrors": []
+  }
+]

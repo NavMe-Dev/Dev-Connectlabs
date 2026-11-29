@@ -1,0 +1,119 @@
+{
+  "project": "mrlljcfrybwwhdcbouqr",
+  "migration": "20261111190620_inventory_space_type_check",
+  "allowedTypes": [
+    "AV / IT",
+    "Cafe",
+    "Closet",
+    "Collaboration",
+    "Conference",
+    "Conference room",
+    "Copy",
+    "Core Lab",
+    "Corridor",
+    "Coworking area",
+    "Dedicated desk",
+    "Electrical",
+    "Elevator Lobby",
+    "Equipment",
+    "Flex Lab",
+    "Gas",
+    "Glass Wash / AutoClave",
+    "Hot desk zone",
+    "IT",
+    "Large Lab",
+    "Lobby / Management",
+    "Mail",
+    "Medium Lab",
+    "Meeting room",
+    "Men",
+    "Office",
+    "Other",
+    "Phone",
+    "Private office",
+    "Shared Support Lab",
+    "Shared Work Space",
+    "Shared office",
+    "Small Lab",
+    "Wellness",
+    "Women"
+  ],
+  "validated": true,
+  "recordsUnchanged": true,
+  "before": [
+    {
+      "name": "spatial_equipment",
+      "count": 21,
+      "fingerprint": "8d2d31f82062cdbacbf77678aef97c14"
+    },
+    {
+      "name": "spatial_markers",
+      "count": 52,
+      "fingerprint": "85700caef3e8c2b49679e82136d16801"
+    },
+    {
+      "name": "spatial_occupancies",
+      "count": 10,
+      "fingerprint": "f468ddbeaac480192612cab09b9fbf37"
+    },
+    {
+      "name": "spatial_spaces",
+      "count": 52,
+      "fingerprint": "643a8b3c11674eafe383f6ddb72354a2"
+    }
+  ],
+  "afterMigration": [
+    {
+      "name": "spatial_equipment",
+      "count": 21,
+      "fingerprint": "8d2d31f82062cdbacbf77678aef97c14"
+    },
+    {
+      "name": "spatial_markers",
+      "count": 52,
+      "fingerprint": "85700caef3e8c2b49679e82136d16801"
+    },
+    {
+      "name": "spatial_occupancies",
+      "count": 10,
+      "fingerprint": "f468ddbeaac480192612cab09b9fbf37"
+    },
+    {
+      "name": "spatial_spaces",
+      "count": 52,
+      "fingerprint": "643a8b3c11674eafe383f6ddb72354a2"
+    }
+  ],
+  "afterRollbackTests": [
+    {
+      "name": "spatial_equipment",
+      "count": 21,
+      "fingerprint": "8d2d31f82062cdbacbf77678aef97c14"
+    },
+    {
+      "name": "spatial_markers",
+      "count": 52,
+      "fingerprint": "85700caef3e8c2b49679e82136d16801"
+    },
+    {
+      "name": "spatial_occupancies",
+      "count": 10,
+      "fingerprint": "f468ddbeaac480192612cab09b9fbf37"
+    },
+    {
+      "name": "spatial_spaces",
+      "count": 52,
+      "fingerprint": "643a8b3c11674eafe383f6ddb72354a2"
+    }
+  ],
+  "otherSpaceConstraintsUnchanged": true,
+  "liveSaveTests": {
+    "L-12": "Small Lab saved and read back as authenticated owner",
+    "L-19": "Medium Lab saved and read back as authenticated owner",
+    "allowed_type_saves": 35,
+    "categories_unchanged": true,
+    "invalid_types_rejected": 5,
+    "test_updates_rolled_back": true,
+    "exact_original_rows_restored": true
+  }
+}

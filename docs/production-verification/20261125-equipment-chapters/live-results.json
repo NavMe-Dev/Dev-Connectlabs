@@ -1,0 +1,246 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "sourceCommit": "f888252d9a97ba2ebb9e6a58a0d77512de66926b",
+    "verifiedAt": "2026-11-25T14:20:24.040Z",
+    "errors": [],
+    "chapters": [
+      {
+        "heading": "L-1 · Core Lab",
+        "items": [
+          "Artec 3D Scanner",
+          "Bambu 3D Printer",
+          "Epilog Edge Laser Cutter",
+          "Kobalt Air Compressor",
+          "Mayku Replicator",
+          "Tormach CNC Milling Machine"
+        ],
+        "expectedSweep": "q8ag6mhmikk7hk0qqiparxf4a",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "q8ag6mhmikk7hk0qqiparxf4a",
+            "position": {
+              "x": -10.492822647094727,
+              "y": 1.4783031940460205,
+              "z": 3.5984950065612793
+            }
+          },
+          "current": {
+            "id": "q8ag6mhmikk7hk0qqiparxf4a",
+            "sid": "q8ag6mhmikk7hk0qqiparxf4a",
+            "uuid": "ea52851d5c3043cd8d166e0310d6d927"
+          }
+        }
+      },
+      {
+        "heading": "L-15",
+        "items": [
+          "Basic Vortex Mixer",
+          "Biological Safety Cabinet",
+          "CO2 Incubator",
+          "Isotemp 5L Water Bath",
+          "Sorvall ST8FR Centrifuge",
+          "Tri Inverted Microscope"
+        ],
+        "expectedSweep": "w2ssnx5xs6dxmzpxcw29wp5sd",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "position": {
+              "x": -57.21829605102539,
+              "y": 1.051792860031128,
+              "z": -4.520020961761475
+            }
+          },
+          "current": {
+            "id": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "sid": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "uuid": "98f8f9ee6b7b4f12b7ed92fe2429b2aa"
+          }
+        }
+      },
+      {
+        "heading": "L-35",
+        "items": [
+          "Labconco Glasswasher",
+          "Milli-Q IQ 7015 Water System",
+          "Scotsman Ice Maker",
+          "Tuttnauer Autoclave 5075HSG"
+        ],
+        "expectedSweep": "zse2bm0g7ab4x66r4705argud",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "zse2bm0g7ab4x66r4705argud",
+            "position": {
+              "x": -35.53464126586914,
+              "y": 1.063014268875122,
+              "z": -2.709584951400757
+            }
+          },
+          "current": {
+            "id": "zse2bm0g7ab4x66r4705argud",
+            "sid": "zse2bm0g7ab4x66r4705argud",
+            "uuid": "d041d35941c141f5b899c0ddbba77393"
+          }
+        }
+      },
+      {
+        "heading": "L-36",
+        "items": [
+          "FormLabs 4B Medical Package",
+          "FormLabs Cure",
+          "FormLabs Washer",
+          "TSX -30 C Freezer",
+          "TSX -80 C ULT Freezer",
+          "TSX Lab Refrigerator"
+        ],
+        "expectedSweep": "si78erf6i4pachpuc5s803z3d",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "si78erf6i4pachpuc5s803z3d",
+            "position": {
+              "x": -35.85794448852539,
+              "y": 1.465501070022583,
+              "z": -6.0648369789123535
+            }
+          },
+          "current": {
+            "id": "si78erf6i4pachpuc5s803z3d",
+            "sid": "si78erf6i4pachpuc5s803z3d",
+            "uuid": "03348e15c4f7450fbcd736f3f628b0e2"
+          }
+        }
+      }
+    ],
+    "pass": true
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "sourceCommit": "f888252d9a97ba2ebb9e6a58a0d77512de66926b",
+    "verifiedAt": "2026-11-25T14:21:01.933Z",
+    "errors": [],
+    "chapters": [
+      {
+        "heading": "L-1 · Core Lab",
+        "items": [
+          "Artec 3D Scanner",
+          "Bambu 3D Printer",
+          "Epilog Edge Laser Cutter",
+          "Kobalt Air Compressor",
+          "Mayku Replicator",
+          "Tormach CNC Milling Machine"
+        ],
+        "expectedSweep": "q8ag6mhmikk7hk0qqiparxf4a",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "q8ag6mhmikk7hk0qqiparxf4a",
+            "position": {
+              "x": -10.492822647094727,
+              "y": 1.4783031940460205,
+              "z": 3.5984950065612793
+            }
+          },
+          "current": {
+            "id": "q8ag6mhmikk7hk0qqiparxf4a",
+            "sid": "q8ag6mhmikk7hk0qqiparxf4a",
+            "uuid": "ea52851d5c3043cd8d166e0310d6d927"
+          }
+        }
+      },
+      {
+        "heading": "L-15",
+        "items": [
+          "Basic Vortex Mixer",
+          "Biological Safety Cabinet",
+          "CO2 Incubator",
+          "Isotemp 5L Water Bath",
+          "Sorvall ST8FR Centrifuge",
+          "Tri Inverted Microscope"
+        ],
+        "expectedSweep": "w2ssnx5xs6dxmzpxcw29wp5sd",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "position": {
+              "x": -57.21829605102539,
+              "y": 1.051792860031128,
+              "z": -4.520020961761475
+            }
+          },
+          "current": {
+            "id": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "sid": "w2ssnx5xs6dxmzpxcw29wp5sd",
+            "uuid": "98f8f9ee6b7b4f12b7ed92fe2429b2aa"
+          }
+        }
+      },
+      {
+        "heading": "L-35",
+        "items": [
+          "Labconco Glasswasher",
+          "Milli-Q IQ 7015 Water System",
+          "Scotsman Ice Maker",
+          "Tuttnauer Autoclave 5075HSG"
+        ],
+        "expectedSweep": "zse2bm0g7ab4x66r4705argud",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "zse2bm0g7ab4x66r4705argud",
+            "position": {
+              "x": -35.53464126586914,
+              "y": 1.063014268875122,
+              "z": -2.709584951400757
+            }
+          },
+          "current": {
+            "id": "zse2bm0g7ab4x66r4705argud",
+            "sid": "zse2bm0g7ab4x66r4705argud",
+            "uuid": "d041d35941c141f5b899c0ddbba77393"
+          }
+        }
+      },
+      {
+        "heading": "L-36",
+        "items": [
+          "FormLabs 4B Medical Package",
+          "FormLabs Cure",
+          "FormLabs Washer",
+          "TSX -30 C Freezer",
+          "TSX -80 C ULT Freezer",
+          "TSX Lab Refrigerator"
+        ],
+        "expectedSweep": "si78erf6i4pachpuc5s803z3d",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "si78erf6i4pachpuc5s803z3d",
+            "position": {
+              "x": -35.85794448852539,
+              "y": 1.465501070022583,
+              "z": -6.0648369789123535
+            }
+          },
+          "current": {
+            "id": "si78erf6i4pachpuc5s803z3d",
+            "sid": "si78erf6i4pachpuc5s803z3d",
+            "uuid": "03348e15c4f7450fbcd736f3f628b0e2"
+          }
+        }
+      }
+    ],
+    "pass": true
+  }
+]

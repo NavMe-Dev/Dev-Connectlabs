@@ -1,0 +1,555 @@
+{
+  "date": "2026-11-20T06:35:30.123Z",
+  "base": "https://connectlabs.onrender.com",
+  "sourceCommit": "2188a02301ec4641476297dd330ef378c18e7a1c",
+  "count": 78,
+  "passed": true,
+  "results": [
+    {
+      "path": "assets/Building3DViewer-lMsq9fBP.js",
+      "status": 200,
+      "expected": "5d19af9a74e9d0747553b5ddf57a776e28e2a1a681899d2d55ce5d9c7137ba17",
+      "actual": "5d19af9a74e9d0747553b5ddf57a776e28e2a1a681899d2d55ce5d9c7137ba17",
+      "matches": true
+    },
+    {
+      "path": "assets/CharlotteFlyover-qvkd0SPb.css",
+      "status": 200,
+      "expected": "280f62458bee97adaab9c817e977cc89e02cc34d07a3107ba4a545c17c41976d",
+      "actual": "280f62458bee97adaab9c817e977cc89e02cc34d07a3107ba4a545c17c41976d",
+      "matches": true
+    },
+    {
+      "path": "assets/AccessibilityCenter-lHpgTONo.js",
+      "status": 200,
+      "expected": "7fd01a2e61d11f35bfe509dbb80edb34d8e5db1dded1d79413c510e7d548488a",
+      "actual": "7fd01a2e61d11f35bfe509dbb80edb34d8e5db1dded1d79413c510e7d548488a",
+      "matches": true
+    },
+    {
+      "path": "assets/CharlotteFlyover-CulJc_E6.js",
+      "status": 200,
+      "expected": "b109a6f879459ae758a6bfd0c791937639239b3257728c49c264beeba5fc0bcf",
+      "actual": "b109a6f879459ae758a6bfd0c791937639239b3257728c49c264beeba5fc0bcf",
+      "matches": true
+    },
+    {
+      "path": "assets/AccessibilityCenter-BpAFViMz.js",
+      "status": 200,
+      "expected": "b6bd135a8e63910b7a001b940030b3b5a242e1a7363817e2a9714f564fd179e3",
+      "actual": "b6bd135a8e63910b7a001b940030b3b5a242e1a7363817e2a9714f564fd179e3",
+      "matches": true
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "expected": "39db60fc0111bf93a9e1ac580ae3e778b87c642a0e365c5ef03fbac75f6cb8d9",
+      "actual": "39db60fc0111bf93a9e1ac580ae3e778b87c642a0e365c5ef03fbac75f6cb8d9",
+      "matches": true
+    },
+    {
+      "path": "assets/CinematicArrival-4vVsMcB5.css",
+      "status": 200,
+      "expected": "8648712e352d565b7af19b002c2ac3c1eaf11b84640b60eeffc46dad5ea7c328",
+      "actual": "8648712e352d565b7af19b002c2ac3c1eaf11b84640b60eeffc46dad5ea7c328",
+      "matches": true
+    },
+    {
+      "path": "assets/GLTFLoader-Cb5OHE5p.js",
+      "status": 200,
+      "expected": "808fed553c845ddff892474452ddbc6f3a60ed3758164c46694d3db869d223ff",
+      "actual": "808fed553c845ddff892474452ddbc6f3a60ed3758164c46694d3db869d223ff",
+      "matches": true
+    },
+    {
+      "path": "assets/EarthGlobe-BDMULuoC.js",
+      "status": 200,
+      "expected": "db2360d502256856ddb87a577cf630687b960d48b643fec0fe78764527f93b63",
+      "actual": "db2360d502256856ddb87a577cf630687b960d48b643fec0fe78764527f93b63",
+      "matches": true
+    },
+    {
+      "path": "assets/GuidedTours-BgPNC-5Y.js",
+      "status": 200,
+      "expected": "e03874bf2a4e337c208b9e489b4fb2fe4f59227c5df786fe01a555488dd26140",
+      "actual": "e03874bf2a4e337c208b9e489b4fb2fe4f59227c5df786fe01a555488dd26140",
+      "matches": true
+    },
+    {
+      "path": "assets/CinematicArrival-BpifvDNU.js",
+      "status": 200,
+      "expected": "538cb51850b56a54c332a3a9d2939c2ac13ad8ccbd871ea191c084a4dc0e4756",
+      "actual": "538cb51850b56a54c332a3a9d2939c2ac13ad8ccbd871ea191c084a4dc0e4756",
+      "matches": true
+    },
+    {
+      "path": "assets/GooglePhotorealistic3DMap-DTk6ooZ6.js",
+      "status": 200,
+      "expected": "10eb72f27fce47b249cba71714f167771683d25d32e514219ea83ddc350dee44",
+      "actual": "10eb72f27fce47b249cba71714f167771683d25d32e514219ea83ddc350dee44",
+      "matches": true
+    },
+    {
+      "path": "assets/MasterData-DAuK6Mvc.js",
+      "status": 200,
+      "expected": "03fb12af0a1d9cfb98a37cae614cc9f162497ddeff7f1c9eb1c48955aef1335c",
+      "actual": "03fb12af0a1d9cfb98a37cae614cc9f162497ddeff7f1c9eb1c48955aef1335c",
+      "matches": true
+    },
+    {
+      "path": "assets/GuidedTours-DgfQT3IS.css",
+      "status": 200,
+      "expected": "341a70b304e3aaf30bdadcd5ed58742f366100b29db158ae537fb145c95c92a2",
+      "actual": "341a70b304e3aaf30bdadcd5ed58742f366100b29db158ae537fb145c95c92a2",
+      "matches": true
+    },
+    {
+      "path": "assets/MatterportViewer-BLCuDQ1K.js",
+      "status": 200,
+      "expected": "8405d6ff03d6510d4223060ccfe3ce12b7f0161a50475fdf9a846e7779c40bc1",
+      "actual": "8405d6ff03d6510d4223060ccfe3ce12b7f0161a50475fdf9a846e7779c40bc1",
+      "matches": true
+    },
+    {
+      "path": "assets/GuidedTours-BvcEzb2b.js",
+      "status": 200,
+      "expected": "44b530227d7d02b3c40433f4e07e713a248cc77b928fa0cc7a6ac02bb34ce9b2",
+      "actual": "44b530227d7d02b3c40433f4e07e713a248cc77b928fa0cc7a6ac02bb34ce9b2",
+      "matches": true
+    },
+    {
+      "path": "assets/GuidedTours-DTWZKCR3.js",
+      "status": 200,
+      "expected": "ce330a55a0fd38b00307ae6c28d9521e82f93f66dd1afc1a43a2d6e899485571",
+      "actual": "ce330a55a0fd38b00307ae6c28d9521e82f93f66dd1afc1a43a2d6e899485571",
+      "matches": true
+    },
+    {
+      "path": "assets/MasterData-DbWbdO0K.css",
+      "status": 200,
+      "expected": "e9237c1517918d9128436902426b2b6c9e5eebb82bb329a433b169c0cd13337f",
+      "actual": "e9237c1517918d9128436902426b2b6c9e5eebb82bb329a433b169c0cd13337f",
+      "matches": true
+    },
+    {
+      "path": "assets/OccupancyFilterFooter-PsDDXKPq.js",
+      "status": 200,
+      "expected": "f6405efc4e97edfb5d0ff9d2cfc7e4788a6329cd310d1e99742230d0357d4da4",
+      "actual": "f6405efc4e97edfb5d0ff9d2cfc7e4788a6329cd310d1e99742230d0357d4da4",
+      "matches": true
+    },
+    {
+      "path": "assets/PublicExperience-Buz-9cud.css",
+      "status": 200,
+      "expected": "06bbfbc7c0d7bf09ff9b1d711c1e473dfdbd0eede8d4dd187e9df84b66a219dd",
+      "actual": "06bbfbc7c0d7bf09ff9b1d711c1e473dfdbd0eede8d4dd187e9df84b66a219dd",
+      "matches": true
+    },
+    {
+      "path": "assets/OrbitControls-DVf70a7w.js",
+      "status": 200,
+      "expected": "16d84c5125c6e78a4f8a3e852fb18524530ee4ebbead9c3ea309a1edb743f012",
+      "actual": "16d84c5125c6e78a4f8a3e852fb18524530ee4ebbead9c3ea309a1edb743f012",
+      "matches": true
+    },
+    {
+      "path": "assets/OccupancyFilterFooter-Wk4zIfh4.css",
+      "status": 200,
+      "expected": "2cd6bad97e92d89054ffc3d2449f83c606b30c506caafa9715003f85139d0501",
+      "actual": "2cd6bad97e92d89054ffc3d2449f83c606b30c506caafa9715003f85139d0501",
+      "matches": true
+    },
+    {
+      "path": "assets/MatterportViewer-Dj3gIruV.css",
+      "status": 200,
+      "expected": "3d6b450fddbb45bc9d579177e5f6ae2e5f267d84566e5c9b6afc82cf63cfcf37",
+      "actual": "3d6b450fddbb45bc9d579177e5f6ae2e5f267d84566e5c9b6afc82cf63cfcf37",
+      "matches": true
+    },
+    {
+      "path": "assets/PublicExperience-Dmg9Mq0u.js",
+      "status": 200,
+      "expected": "e515bdc71ace525e8ddd90f1bd14a736d0539dedacaffb8ba7f77e5992a1f0e7",
+      "actual": "e515bdc71ace525e8ddd90f1bd14a736d0539dedacaffb8ba7f77e5992a1f0e7",
+      "matches": true
+    },
+    {
+      "path": "assets/TourFocus-5obsWS-m.css",
+      "status": 200,
+      "expected": "3581fc57797d6291b4c1a7391a273fddc3c3c063a77e4a728b0a5a10d83217ee",
+      "actual": "3581fc57797d6291b4c1a7391a273fddc3c3c063a77e4a728b0a5a10d83217ee",
+      "matches": true
+    },
+    {
+      "path": "assets/PublicFloorplan-Cb-KPZIC.js",
+      "status": 200,
+      "expected": "c8197fdd6ec2c0f17308a8c26535bf03201c65a7f03f17f3b4ba1c410ecbcf9c",
+      "actual": "c8197fdd6ec2c0f17308a8c26535bf03201c65a7f03f17f3b4ba1c410ecbcf9c",
+      "matches": true
+    },
+    {
+      "path": "assets/Publishing-CNvwjqMX.js",
+      "status": 200,
+      "expected": "78cdb8a4aec41ffafa18b8594ef36b6ea89b994e7e0014e0254252ca86e827b8",
+      "actual": "78cdb8a4aec41ffafa18b8594ef36b6ea89b994e7e0014e0254252ca86e827b8",
+      "matches": true
+    },
+    {
+      "path": "assets/TourPreviewPlayer-C1uKYw6R.js",
+      "status": 200,
+      "expected": "3113b25aac1fbd8628f50ec692adc0b97835f73766734d23798570947bbdb30d",
+      "actual": "3113b25aac1fbd8628f50ec692adc0b97835f73766734d23798570947bbdb30d",
+      "matches": true
+    },
+    {
+      "path": "assets/TourFocus-DbVcb9EM.js",
+      "status": 200,
+      "expected": "2950c5f8accd5244e1be07e7cc56ab7324b6daf27fa6488ed35e271f30d1a594",
+      "actual": "2950c5f8accd5244e1be07e7cc56ab7324b6daf27fa6488ed35e271f30d1a594",
+      "matches": true
+    },
+    {
+      "path": "assets/SpaceAssistant-CsXEiUbe.js",
+      "status": 200,
+      "expected": "2a61e7337b7058cb093faddbf81b1de791ca179989c39d28ec3a13024845ed9d",
+      "actual": "2a61e7337b7058cb093faddbf81b1de791ca179989c39d28ec3a13024845ed9d",
+      "matches": true
+    },
+    {
+      "path": "assets/ViewerPlatformBrand-C4iQ9pzf.js",
+      "status": 200,
+      "expected": "5078f034b3ce5f7bc3cf5e9e0a11704b86adb1b5c9f24c60633ddaf319f43cfa",
+      "actual": "5078f034b3ce5f7bc3cf5e9e0a11704b86adb1b5c9f24c60633ddaf319f43cfa",
+      "matches": true
+    },
+    {
+      "path": "assets/ViewerPlatformBrand-Nknas0eX.css",
+      "status": 200,
+      "expected": "c728a575af6ea80dcc68c14c5e6b6e1173a9d49121ba1a4ea89ff568e302a79b",
+      "actual": "c728a575af6ea80dcc68c14c5e6b6e1173a9d49121ba1a4ea89ff568e302a79b",
+      "matches": true
+    },
+    {
+      "path": "assets/accessibility-content-C3DVe9TB.js",
+      "status": 200,
+      "expected": "4c5512868f0145d0fb1c4aa80fb523e97a6d876052c4a51b4409f400e338d278",
+      "actual": "4c5512868f0145d0fb1c4aa80fb523e97a6d876052c4a51b4409f400e338d278",
+      "matches": true
+    },
+    {
+      "path": "assets/TourPreviewPlayer-DRyoExD7.js",
+      "status": 200,
+      "expected": "3242308640c69415f141339200d2c5dcfd880b040c41d4d9d61f1851d2e1dc37",
+      "actual": "3242308640c69415f141339200d2c5dcfd880b040c41d4d9d61f1851d2e1dc37",
+      "matches": true
+    },
+    {
+      "path": "assets/UnifiedWorkspace-DAaTt5eM.css",
+      "status": 200,
+      "expected": "bbc74ea10de4e4fd821fa7f6410da467863fdc1232118a062f45f7b5e8c20b65",
+      "actual": "bbc74ea10de4e4fd821fa7f6410da467863fdc1232118a062f45f7b5e8c20b65",
+      "matches": true
+    },
+    {
+      "path": "assets/UnifiedWorkspace-DayeOvIn.js",
+      "status": 200,
+      "expected": "39bf541735a9df4724485d447c4c669b017c10455dfc568fbcd957167b46a1bc",
+      "actual": "39bf541735a9df4724485d447c4c669b017c10455dfc568fbcd957167b46a1bc",
+      "matches": true
+    },
+    {
+      "path": "assets/building-software-renderer-D_V3VVC3.js",
+      "status": 200,
+      "expected": "3385612a6883a74662afd1eea34ee2e9eed19226ae6c34f25a2d318cafc5a4c1",
+      "actual": "3385612a6883a74662afd1eea34ee2e9eed19226ae6c34f25a2d318cafc5a4c1",
+      "matches": true
+    },
+    {
+      "path": "assets/crosshair-CZqCILwU.js",
+      "status": 200,
+      "expected": "cafe635690d85e7f8565d2f600be3b4d9112b22bf1024761926985ded54bd788",
+      "actual": "cafe635690d85e7f8565d2f600be3b4d9112b22bf1024761926985ded54bd788",
+      "matches": true
+    },
+    {
+      "path": "assets/chevron-up-Cjvczhs5.js",
+      "status": 200,
+      "expected": "8986242e304c2ddd0c6a55da4dda4cff2a4ffebb55886bd670a9d6ed44bf9407",
+      "actual": "8986242e304c2ddd0c6a55da4dda4cff2a4ffebb55886bd670a9d6ed44bf9407",
+      "matches": true
+    },
+    {
+      "path": "assets/createLucideIcon-Dz4mELdK.js",
+      "status": 200,
+      "expected": "6aed4e82ecf6e357195eafffde21586d5fe9f696d256ed846144d13d1970f821",
+      "actual": "6aed4e82ecf6e357195eafffde21586d5fe9f696d256ed846144d13d1970f821",
+      "matches": true
+    },
+    {
+      "path": "assets/client-BV07W4CI.js",
+      "status": 200,
+      "expected": "5ff6320f7ed3e19cc0ec9cd42c35fb24d0a69211e3d0c49efb7917c24171253a",
+      "actual": "5ff6320f7ed3e19cc0ec9cd42c35fb24d0a69211e3d0c49efb7917c24171253a",
+      "matches": true
+    },
+    {
+      "path": "assets/enquiries-BzjB3Uhu.js",
+      "status": 200,
+      "expected": "896a5628c491cc735cb21daa48433336b758754f4c5d71b2a268c344d7c54d6e",
+      "actual": "896a5628c491cc735cb21daa48433336b758754f4c5d71b2a268c344d7c54d6e",
+      "matches": true
+    },
+    {
+      "path": "assets/index-BKniYjXB.css",
+      "status": 200,
+      "expected": "8615d52a53784fa060a0dfe44a080b152b490b3464f4693a72e399dddeb6eca7",
+      "actual": "8615d52a53784fa060a0dfe44a080b152b490b3464f4693a72e399dddeb6eca7",
+      "matches": true
+    },
+    {
+      "path": "assets/experience-TecI0V3i.js",
+      "status": 200,
+      "expected": "ca762330086136ecd1bb9bd5e28857b157948efc739051acb1d1f6f0d4e9311d",
+      "actual": "ca762330086136ecd1bb9bd5e28857b157948efc739051acb1d1f6f0d4e9311d",
+      "matches": true
+    },
+    {
+      "path": "assets/maximize-BSVDPqpU.js",
+      "status": 200,
+      "expected": "ab30bdce2babf7f00d1996eed9cf6ef719fc4771dfd8d4b8e115e85177018771",
+      "actual": "ab30bdce2babf7f00d1996eed9cf6ef719fc4771dfd8d4b8e115e85177018771",
+      "matches": true
+    },
+    {
+      "path": "assets/index.esm-B_i9S0Jw.js",
+      "status": 200,
+      "expected": "d94c2c6c8aeab82b62714fdb96b08a44f98c7b23d90014c9d7f8e5c049d7bc83",
+      "actual": "d94c2c6c8aeab82b62714fdb96b08a44f98c7b23d90014c9d7f8e5c049d7bc83",
+      "matches": true
+    },
+    {
+      "path": "assets/maplibre-gl-worker-CZtFQQIV.mjs",
+      "status": 200,
+      "expected": "73d7a024a4efe1a46e49db193e18cfe33271e3ecc652ec7542c281a4ef5f0f04",
+      "actual": "73d7a024a4efe1a46e49db193e18cfe33271e3ecc652ec7542c281a4ef5f0f04",
+      "matches": true
+    },
+    {
+      "path": "assets/index-DJ24wJOe.js",
+      "status": 200,
+      "expected": "043e73461256f3831b20aaa771df4eea8756bce9e974bddf6f2e3aa1a914709d",
+      "actual": "043e73461256f3831b20aaa771df4eea8756bce9e974bddf6f2e3aa1a914709d",
+      "matches": true
+    },
+    {
+      "path": "assets/poi-sharing-ukSGahXq.js",
+      "status": 200,
+      "expected": "c01df7be230a192e8cb1f29271cebdb950f29e5b159cfc6e33e93160349639e5",
+      "actual": "c01df7be230a192e8cb1f29271cebdb950f29e5b159cfc6e33e93160349639e5",
+      "matches": true
+    },
+    {
+      "path": "assets/pause-C3PMdQmO.js",
+      "status": 200,
+      "expected": "992274a8a1d366670737723ea2ae46dec922c237168e734ac6b60d1112e12103",
+      "actual": "992274a8a1d366670737723ea2ae46dec922c237168e734ac6b60d1112e12103",
+      "matches": true
+    },
+    {
+      "path": "assets/refresh-cw-sJ-IIHqG.js",
+      "status": 200,
+      "expected": "d85cd78c9186dbff40c358ae4d908cf81c71e5ee07c3989c7b60f39f4ad79b4b",
+      "actual": "d85cd78c9186dbff40c358ae4d908cf81c71e5ee07c3989c7b60f39f4ad79b4b",
+      "matches": true
+    },
+    {
+      "path": "assets/react-C1iE8mnY.js",
+      "status": 200,
+      "expected": "da12a137fe3f1fd2470fbf431f134ee9c9c4fad70dc30193ddd4a7195ce196cf",
+      "actual": "da12a137fe3f1fd2470fbf431f134ee9c9c4fad70dc30193ddd4a7195ce196cf",
+      "matches": true
+    },
+    {
+      "path": "assets/pearl-plan-bounds-lbV2Cnry.js",
+      "status": 200,
+      "expected": "e26dfbfb8d2159adba7e6cbdfe2e842dd26811d4eb8e2af87103bce061c45c93",
+      "actual": "e26dfbfb8d2159adba7e6cbdfe2e842dd26811d4eb8e2af87103bce061c45c93",
+      "matches": true
+    },
+    {
+      "path": "assets/pencil-CjFw1YQc.js",
+      "status": 200,
+      "expected": "821603d4b2788e513c4879c65885db7475cb63b1dbf4c69f486ac55802ddc421",
+      "actual": "821603d4b2788e513c4879c65885db7475cb63b1dbf4c69f486ac55802ddc421",
+      "matches": true
+    },
+    {
+      "path": "assets/skip-forward-DshIT2HQ.js",
+      "status": 200,
+      "expected": "d3a5ad1f108c7b3c91e90fa582d38ce5d949cdb83d61d040b2007af2d2c7fac2",
+      "actual": "d3a5ad1f108c7b3c91e90fa582d38ce5d949cdb83d61d040b2007af2d2c7fac2",
+      "matches": true
+    },
+    {
+      "path": "assets/send-DNG9qxmn.js",
+      "status": 200,
+      "expected": "9ecb9db4a83a6abaf3bdee83c5a6b175a328abfb98b6ab63fb2473c958ddfd64",
+      "actual": "9ecb9db4a83a6abaf3bdee83c5a6b175a328abfb98b6ab63fb2473c958ddfd64",
+      "matches": true
+    },
+    {
+      "path": "assets/supabase-CE3ipEC1.js",
+      "status": 200,
+      "expected": "c3b90ebacef43fd5bd1d86ca6452a6f844eb51372cf0fe166daf57a81f83c8ee",
+      "actual": "c3b90ebacef43fd5bd1d86ca6452a6f844eb51372cf0fe166daf57a81f83c8ee",
+      "matches": true
+    },
+    {
+      "path": "assets/rolldown-runtime-XKyaHtl9.js",
+      "status": 200,
+      "expected": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7",
+      "actual": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7",
+      "matches": true
+    },
+    {
+      "path": "assets/rotate-ccw-BeL8_jJH.js",
+      "status": 200,
+      "expected": "7f8bd477309a1db4da347719367180da426d0edb3463900b0ec05fba5a7e828f",
+      "actual": "7f8bd477309a1db4da347719367180da426d0edb3463900b0ec05fba5a7e828f",
+      "matches": true
+    },
+    {
+      "path": "assets/three.module-CeVBJVoU.js",
+      "status": 200,
+      "expected": "f6c9deda0d05b4b6308059695a787dba88a7b3d95ff561ae293ccb99d6bf57e7",
+      "actual": "f6c9deda0d05b4b6308059695a787dba88a7b3d95ff561ae293ccb99d6bf57e7",
+      "matches": true
+    },
+    {
+      "path": "assets/tour-preview-DLl8Mgj2.js",
+      "status": 200,
+      "expected": "d3a6a3abdd6909e7d5b6645665daa7c64554744607bf2595495014795fb21e33",
+      "actual": "d3a6a3abdd6909e7d5b6645665daa7c64554744607bf2595495014795fb21e33",
+      "matches": true
+    },
+    {
+      "path": "assets/use-floorplan-viewport-CoDLxweF.js",
+      "status": 200,
+      "expected": "4772bf046e79a7b005cfee170f96b8e7c6002aed95d1496589b87840f2af06c0",
+      "actual": "4772bf046e79a7b005cfee170f96b8e7c6002aed95d1496589b87840f2af06c0",
+      "matches": true
+    },
+    {
+      "path": "assets/use-description-speech-CuAqV6M5.js",
+      "status": 200,
+      "expected": "6a83d0eb94756626d6191871409b435cf1c1d3cf4c588aabdb0bee52d876bea9",
+      "actual": "6a83d0eb94756626d6191871409b435cf1c1d3cf4c588aabdb0bee52d876bea9",
+      "matches": true
+    },
+    {
+      "path": "assets/trash-CeIszAqk.js",
+      "status": 200,
+      "expected": "3d18a33f6605822d85ed3c40d6353fa00e10608e1b3c62c4fd45a2c74a03be07",
+      "actual": "3d18a33f6605822d85ed3c40d6353fa00e10608e1b3c62c4fd45a2c74a03be07",
+      "matches": true
+    },
+    {
+      "path": "assets/viewer-viewport-BG-l35Iy.js",
+      "status": 200,
+      "expected": "eabadcf545adc20ba252aa28502eca9820681d0a8404ccf8b82f534e1bc99609",
+      "actual": "eabadcf545adc20ba252aa28502eca9820681d0a8404ccf8b82f534e1bc99609",
+      "matches": true
+    },
+    {
+      "path": "assets/use-guided-tour-CbUfzJTp.js",
+      "status": 200,
+      "expected": "473c996cf40ead6026acfe049428ad5c72b1a990fe67d3ddebe81c4ba6420dd3",
+      "actual": "473c996cf40ead6026acfe049428ad5c72b1a990fe67d3ddebe81c4ba6420dd3",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/pearl-l7-1600.webp",
+      "status": 200,
+      "expected": "9eee299292026a2882ad0ba714e1f265fe7a7f667ab3875e650f866667f70a53",
+      "actual": "9eee299292026a2882ad0ba714e1f265fe7a7f667ab3875e650f866667f70a53",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/navme-48.webp",
+      "status": 200,
+      "expected": "69e5e5ed7265e2524c5ac345d2f61076ae1354615869dfaf31295bebfc8bfc4b",
+      "actual": "69e5e5ed7265e2524c5ac345d2f61076ae1354615869dfaf31295bebfc8bfc4b",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/navme-96.webp",
+      "status": 200,
+      "expected": "688e8997a3a4bd1db4cf1fe52ea24720e6338cacb26cc34533b40f9472c9855a",
+      "actual": "688e8997a3a4bd1db4cf1fe52ea24720e6338cacb26cc34533b40f9472c9855a",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/navme-192.webp",
+      "status": 200,
+      "expected": "588ed40e4fe413793b72e681e23464551110a5cd72201bfa049003189f0089bc",
+      "actual": "588ed40e4fe413793b72e681e23464551110a5cd72201bfa049003189f0089bc",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/pearl-l7-4536.webp",
+      "status": 200,
+      "expected": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "actual": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/pearl-l7-2560.webp",
+      "status": 200,
+      "expected": "303103e1176cc3ad5a154737a79a5dfbe45ade6eb21bdd9c4d9141bc3e7944c8",
+      "actual": "303103e1176cc3ad5a154737a79a5dfbe45ade6eb21bdd9c4d9141bc3e7944c8",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/pearl-l7-960.webp",
+      "status": 200,
+      "expected": "aaf3de2b67a3f07241009e32f9e6cf16cac01f475e29973b6a45af4ca5b62b3f",
+      "actual": "aaf3de2b67a3f07241009e32f9e6cf16cac01f475e29973b6a45af4ca5b62b3f",
+      "matches": true
+    },
+    {
+      "path": "blueprints/pearl-l7.webp",
+      "status": 200,
+      "expected": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "actual": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/reception-480.webp",
+      "status": 200,
+      "expected": "a8aea802ad03a6b563765c5183dc095d3d451eed5aa4866fc3ae311a8722f142",
+      "actual": "a8aea802ad03a6b563765c5183dc095d3d451eed5aa4866fc3ae311a8722f142",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/reception-1672.webp",
+      "status": 200,
+      "expected": "7e9346b0375ff26a9dc504985a206d525c32f4a7aa788d8cbf5fcb149a5de2bf",
+      "actual": "7e9346b0375ff26a9dc504985a206d525c32f4a7aa788d8cbf5fcb149a5de2bf",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/reception-1440.webp",
+      "status": 200,
+      "expected": "47d1616652a90afc585596c167192a0c130bd78384ba6840c824a73be40c869d",
+      "actual": "47d1616652a90afc585596c167192a0c130bd78384ba6840c824a73be40c869d",
+      "matches": true
+    },
+    {
+      "path": "images/responsive/reception-960.webp",
+      "status": 200,
+      "expected": "658391120b8d9169ab0b37c880016e0785cd21dfb7258fde58fc0ca8eeccee7a",
+      "actual": "658391120b8d9169ab0b37c880016e0785cd21dfb7258fde58fc0ca8eeccee7a",
+      "matches": true
+    }
+  ]
+}

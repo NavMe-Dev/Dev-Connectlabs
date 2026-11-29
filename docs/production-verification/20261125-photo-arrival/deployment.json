@@ -1,0 +1,14 @@
+{
+  "commit": {
+    "createdAt": "2026-11-25T13:27:46Z",
+    "id": "807c481c543ea2dad8c54d262eb326bef06dfcaa",
+    "message": "Cover room arrivals with photographs and avoid damaged mesh travel"
+  },
+  "createdAt": "2026-11-25T13:27:50.30011Z",
+  "finishedAt": "2026-11-25T13:28:10.750722Z",
+  "id": "dep-dc3e4llbedkc73dl2vpg",
+  "startedAt": "2026-11-25T13:27:50.298187Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-25T13:28:10.750988Z"
+}

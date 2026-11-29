@@ -1,0 +1,46 @@
+{
+  "sourceCommit": "164f1d2e499f9423db96ac24f232440f93b6ce45",
+  "qualification": "Local deterministic blank-renderer fault fixtures; these are UI layout captures, not real Matterport photography. No PNGs are committed.",
+  "images": [
+    {
+      "file": "mobile-reloaded.png",
+      "localPath": "/tmp/connectlabs-blank-ui/mobile-reloaded.png",
+      "sha256": "8bca74c3407b3a448f35a0a218632251be2e344fa9c9c89fe0f95f8ab9b71ea0",
+      "bytes": 43869
+    },
+    {
+      "file": "recovery-1440x900.png",
+      "localPath": "/tmp/connectlabs-blank-ui/recovery-1440x900.png",
+      "sha256": "d4395ba4446ed6b4d649c2cde25b5e39c838c2a390e89c8fc0aca1829f083d58",
+      "bytes": 92198
+    },
+    {
+      "file": "recovery-1920x1080.png",
+      "localPath": "/tmp/connectlabs-blank-ui/recovery-1920x1080.png",
+      "sha256": "c2181d80828e5e00418e2d3915de81ee1ad6b3a9a122ec3e798c291fdfac610b",
+      "bytes": 97057
+    },
+    {
+      "file": "recovery-390x844.png",
+      "localPath": "/tmp/connectlabs-blank-ui/recovery-390x844.png",
+      "sha256": "7fddab80c9de6af2bab600e1051ad47156ef76a52257234eb368fd39aed46ef0",
+      "bytes": 58186
+    },
+    {
+      "file": "recovery-768x1024.png",
+      "localPath": "/tmp/connectlabs-blank-ui/recovery-768x1024.png",
+      "sha256": "a4af850468de342d49b071cf2a7ab8aa9bb662fa4ccd4cc0a67fa6e1f0701ed2",
+      "bytes": 80611
+    },
+    {
+      "file": "recovery-844x330.png",
+      "localPath": "/tmp/connectlabs-blank-ui/recovery-844x330.png",
+      "sha256": "63462717b94624e265e215616ac4ff04932fb99efabbbca71ba0c9244575bc57",
+      "bytes": 48054
+    }
+  ],
+  "reviewed": [
+    "recovery-390x844.png",
+    "recovery-844x330.png"
+  ]
+}

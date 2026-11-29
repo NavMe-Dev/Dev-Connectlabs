@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-20T11:02:53.179Z",
+  "workspaceId": "tea-d9dsalurnols73d3t4cg",
+  "serviceId": "srv-dbngu5qjnfac73cbkc10",
+  "url": "https://connectlabs.navme.space/experience",
+  "verificationSource": "Render MCP list_deploys",
+  "commit": {
+    "createdAt": "2026-11-20T10:58:07Z",
+    "id": "515c84813c48b9e37d51b1af1bbf4af841a085b5",
+    "message": "Show location sharing only after verified POI arrival"
+  },
+  "createdAt": "2026-11-20T10:58:58.639388Z",
+  "finishedAt": "2026-11-20T10:59:19.827297Z",
+  "id": "dep-dc02fsg473hc7384v1og",
+  "startedAt": "2026-11-20T10:58:58.637863Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-20T10:59:19.827591Z"
+}

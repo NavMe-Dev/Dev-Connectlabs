@@ -1,0 +1,835 @@
+{
+  "date": "2026-11-20T07:00:44.124Z",
+  "base": "https://connectlabs.navme.space",
+  "sourceCommit": "df27fa1a42638818eb3435bda4b86735865269bb",
+  "expectedReleaseCommit": "df27fa1a42638818eb3435bda4b86735865269bb",
+  "count": 82,
+  "responsiveImageCount": 11,
+  "browser": "124.0.6367.119",
+  "documentUrl": "https://connectlabs.navme.space/images/responsive/navme-48.webp?v=lossless-20261120",
+  "passed": true,
+  "results": [
+    {
+      "path": "assets/AccessibilityCenter-IfFOLJsQ.js",
+      "status": 200,
+      "expected": "7df4fb088c414b73d1fd55d5c380e0caf2302e489b2feb4860b2a11818d32a19",
+      "actual": "7df4fb088c414b73d1fd55d5c380e0caf2302e489b2feb4860b2a11818d32a19",
+      "matches": true,
+      "bytes": 12539,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/AccessibilityCenter-_p02aF3k.js",
+      "status": 200,
+      "expected": "f5e2f09c6e4b6343c53cdefddec9d6c676519d4e1fbf6071546e1a9116a59328",
+      "actual": "f5e2f09c6e4b6343c53cdefddec9d6c676519d4e1fbf6071546e1a9116a59328",
+      "matches": true,
+      "bytes": 12537,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/Building3DViewer-6rzr0FDg.js",
+      "status": 200,
+      "expected": "84259174d62eb59853aa3eefc9f1e2cae425c0441697a8038818b925ca29dbe9",
+      "actual": "84259174d62eb59853aa3eefc9f1e2cae425c0441697a8038818b925ca29dbe9",
+      "matches": true,
+      "bytes": 14246,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/CharlotteFlyover-BxLB2pUD.js",
+      "status": 200,
+      "expected": "2ce6174906da5ffb1fbc6392c8e90227800f145604600244dfb7bac6dfd36553",
+      "actual": "2ce6174906da5ffb1fbc6392c8e90227800f145604600244dfb7bac6dfd36553",
+      "matches": true,
+      "bytes": 1073377,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/CharlotteFlyover-qvkd0SPb.css",
+      "status": 200,
+      "expected": "280f62458bee97adaab9c817e977cc89e02cc34d07a3107ba4a545c17c41976d",
+      "actual": "280f62458bee97adaab9c817e977cc89e02cc34d07a3107ba4a545c17c41976d",
+      "matches": true,
+      "bytes": 71339,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/CinematicArrival-4vVsMcB5.css",
+      "status": 200,
+      "expected": "8648712e352d565b7af19b002c2ac3c1eaf11b84640b60eeffc46dad5ea7c328",
+      "actual": "8648712e352d565b7af19b002c2ac3c1eaf11b84640b60eeffc46dad5ea7c328",
+      "matches": true,
+      "bytes": 11714,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/CinematicArrival-DuQendLX.js",
+      "status": 200,
+      "expected": "c3521cdf083ff2f2af1bca0d3316acd0408f42fcc619d7bef2689ec6e9455e9e",
+      "actual": "c3521cdf083ff2f2af1bca0d3316acd0408f42fcc619d7bef2689ec6e9455e9e",
+      "matches": true,
+      "bytes": 10601,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/Connect_Labs_by_Wexford_-_Orange-BQcurG4z.webp",
+      "status": 200,
+      "expected": "d334113239b0f1d67e4fcf80ffcf579756f7cf4685d5bfaa60027d864d2a4d6f",
+      "actual": "d334113239b0f1d67e4fcf80ffcf579756f7cf4685d5bfaa60027d864d2a4d6f",
+      "matches": true,
+      "bytes": 9358,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/EarthGlobe-BaerG_2d.js",
+      "status": 200,
+      "expected": "8dae0bbc69ce413a8aad914391239bf921c54b0881cb37a0034dc38e551b32e7",
+      "actual": "8dae0bbc69ce413a8aad914391239bf921c54b0881cb37a0034dc38e551b32e7",
+      "matches": true,
+      "bytes": 3312,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/GLTFLoader-Cb5OHE5p.js",
+      "status": 200,
+      "expected": "808fed553c845ddff892474452ddbc6f3a60ed3758164c46694d3db869d223ff",
+      "actual": "808fed553c845ddff892474452ddbc6f3a60ed3758164c46694d3db869d223ff",
+      "matches": true,
+      "bytes": 47185,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/GooglePhotorealistic3DMap-Zn0j4p6o.js",
+      "status": 200,
+      "expected": "c56dfb85aeaf342c0557cbe179de168325b2bf32fdd4f8bd5c8b1f17728fdca2",
+      "actual": "c56dfb85aeaf342c0557cbe179de168325b2bf32fdd4f8bd5c8b1f17728fdca2",
+      "matches": true,
+      "bytes": 5871,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/GuidedTours-BvcEzb2b.js",
+      "status": 200,
+      "expected": "44b530227d7d02b3c40433f4e07e713a248cc77b928fa0cc7a6ac02bb34ce9b2",
+      "actual": "44b530227d7d02b3c40433f4e07e713a248cc77b928fa0cc7a6ac02bb34ce9b2",
+      "matches": true,
+      "bytes": 618,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/GuidedTours-CPFNQh67.js",
+      "status": 200,
+      "expected": "58d8417b3b5a1e0f251930cb59f4e1cc6aa6aaa81ac35f50cd819f04f0adcd01",
+      "actual": "58d8417b3b5a1e0f251930cb59f4e1cc6aa6aaa81ac35f50cd819f04f0adcd01",
+      "matches": true,
+      "bytes": 6318,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/GuidedTours-DgfQT3IS.css",
+      "status": 200,
+      "expected": "341a70b304e3aaf30bdadcd5ed58742f366100b29db158ae537fb145c95c92a2",
+      "actual": "341a70b304e3aaf30bdadcd5ed58742f366100b29db158ae537fb145c95c92a2",
+      "matches": true,
+      "bytes": 3079,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/GuidedTours-ZPuH3hwi.js",
+      "status": 200,
+      "expected": "c728413074d20767bf87041850a2cfedb044befa33ff9eba212b23ed84ae2a11",
+      "actual": "c728413074d20767bf87041850a2cfedb044befa33ff9eba212b23ed84ae2a11",
+      "matches": true,
+      "bytes": 6320,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/MasterData-BLubGT_N.js",
+      "status": 200,
+      "expected": "73a1a997408c8e0d350e2a3bc962765c0cf1462f86de53caeef9ca212fb19ad4",
+      "actual": "73a1a997408c8e0d350e2a3bc962765c0cf1462f86de53caeef9ca212fb19ad4",
+      "matches": true,
+      "bytes": 35411,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/MasterData-DbWbdO0K.css",
+      "status": 200,
+      "expected": "e9237c1517918d9128436902426b2b6c9e5eebb82bb329a433b169c0cd13337f",
+      "actual": "e9237c1517918d9128436902426b2b6c9e5eebb82bb329a433b169c0cd13337f",
+      "matches": true,
+      "bytes": 4347,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/MatterportViewer-Dj3gIruV.css",
+      "status": 200,
+      "expected": "3d6b450fddbb45bc9d579177e5f6ae2e5f267d84566e5c9b6afc82cf63cfcf37",
+      "actual": "3d6b450fddbb45bc9d579177e5f6ae2e5f267d84566e5c9b6afc82cf63cfcf37",
+      "matches": true,
+      "bytes": 14848,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/MatterportViewer-J4xnY3T6.js",
+      "status": 200,
+      "expected": "0611327afaba73340a53a61fe9888a9d062cf6337310c69e5be8033578830263",
+      "actual": "0611327afaba73340a53a61fe9888a9d062cf6337310c69e5be8033578830263",
+      "matches": true,
+      "bytes": 98587,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/OccupancyFilterFooter-CCc8L-OR.js",
+      "status": 200,
+      "expected": "ac89111b3306085d47153bfcb4b0f7d88bc001cb5c8236939a50da4c26a3ca29",
+      "actual": "ac89111b3306085d47153bfcb4b0f7d88bc001cb5c8236939a50da4c26a3ca29",
+      "matches": true,
+      "bytes": 18506,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/OccupancyFilterFooter-Wk4zIfh4.css",
+      "status": 200,
+      "expected": "2cd6bad97e92d89054ffc3d2449f83c606b30c506caafa9715003f85139d0501",
+      "actual": "2cd6bad97e92d89054ffc3d2449f83c606b30c506caafa9715003f85139d0501",
+      "matches": true,
+      "bytes": 3444,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/OrbitControls-DVf70a7w.js",
+      "status": 200,
+      "expected": "16d84c5125c6e78a4f8a3e852fb18524530ee4ebbead9c3ea309a1edb743f012",
+      "actual": "16d84c5125c6e78a4f8a3e852fb18524530ee4ebbead9c3ea309a1edb743f012",
+      "matches": true,
+      "bytes": 20135,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/PublicExperience-Buz-9cud.css",
+      "status": 200,
+      "expected": "06bbfbc7c0d7bf09ff9b1d711c1e473dfdbd0eede8d4dd187e9df84b66a219dd",
+      "actual": "06bbfbc7c0d7bf09ff9b1d711c1e473dfdbd0eede8d4dd187e9df84b66a219dd",
+      "matches": true,
+      "bytes": 42427,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/PublicExperience-CBlIeeXA.js",
+      "status": 200,
+      "expected": "d2f63c3899b2036ec8e79e193d44d46508d433be577d767f86d125b8095c0b95",
+      "actual": "d2f63c3899b2036ec8e79e193d44d46508d433be577d767f86d125b8095c0b95",
+      "matches": true,
+      "bytes": 46317,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/PublicFloorplan-lWa4ACAk.js",
+      "status": 200,
+      "expected": "fb9f7b3e7c4b2978c31f723a05c7492eee4ca59d68c2488eb0aaea810e75854a",
+      "actual": "fb9f7b3e7c4b2978c31f723a05c7492eee4ca59d68c2488eb0aaea810e75854a",
+      "matches": true,
+      "bytes": 5036,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/Publishing-DeLRrFYJ.js",
+      "status": 200,
+      "expected": "0f2833c1207978a93c00a5745b360a133ff8b07d9b8aef55ffd192949e38b815",
+      "actual": "0f2833c1207978a93c00a5745b360a133ff8b07d9b8aef55ffd192949e38b815",
+      "matches": true,
+      "bytes": 11312,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/SpaceAssistant-ZTIpHrqj.js",
+      "status": 200,
+      "expected": "5957dd3dcd0edb7855f69f2569e4da9fe194776273213f1d6dd459970b5e260d",
+      "actual": "5957dd3dcd0edb7855f69f2569e4da9fe194776273213f1d6dd459970b5e260d",
+      "matches": true,
+      "bytes": 6585,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/TourFocus-5obsWS-m.css",
+      "status": 200,
+      "expected": "3581fc57797d6291b4c1a7391a273fddc3c3c063a77e4a728b0a5a10d83217ee",
+      "actual": "3581fc57797d6291b4c1a7391a273fddc3c3c063a77e4a728b0a5a10d83217ee",
+      "matches": true,
+      "bytes": 9820,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/TourFocus-DbVcb9EM.js",
+      "status": 200,
+      "expected": "2950c5f8accd5244e1be07e7cc56ab7324b6daf27fa6488ed35e271f30d1a594",
+      "actual": "2950c5f8accd5244e1be07e7cc56ab7324b6daf27fa6488ed35e271f30d1a594",
+      "matches": true,
+      "bytes": 10549,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/TourPreviewPlayer-DjJLFNud.js",
+      "status": 200,
+      "expected": "ec04c0308c19f579137fb585736481d1bae98f76939ebc8a6c4795c5c54bf3b1",
+      "actual": "ec04c0308c19f579137fb585736481d1bae98f76939ebc8a6c4795c5c54bf3b1",
+      "matches": true,
+      "bytes": 8875,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/TourPreviewPlayer-_63pXmIc.js",
+      "status": 200,
+      "expected": "d272f390cf6a27c51d06f42aac27213d9f0120e161723ad2fffbaad8bb7e7678",
+      "actual": "d272f390cf6a27c51d06f42aac27213d9f0120e161723ad2fffbaad8bb7e7678",
+      "matches": true,
+      "bytes": 8877,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/UnifiedWorkspace-BktlxSLi.js",
+      "status": 200,
+      "expected": "c9f284f2e2380fef18fc39543f38ad555791b318b48c3cc010f13f239daa23a0",
+      "actual": "c9f284f2e2380fef18fc39543f38ad555791b318b48c3cc010f13f239daa23a0",
+      "matches": true,
+      "bytes": 135869,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/UnifiedWorkspace-DAaTt5eM.css",
+      "status": 200,
+      "expected": "bbc74ea10de4e4fd821fa7f6410da467863fdc1232118a062f45f7b5e8c20b65",
+      "actual": "bbc74ea10de4e4fd821fa7f6410da467863fdc1232118a062f45f7b5e8c20b65",
+      "matches": true,
+      "bytes": 24001,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/ViewerPlatformBrand-BiacT7vQ.js",
+      "status": 200,
+      "expected": "6bcf2ae212a2a67bbd2625e24cd9b5bf74d6dff3c533fdb6768e598014ce2641",
+      "actual": "6bcf2ae212a2a67bbd2625e24cd9b5bf74d6dff3c533fdb6768e598014ce2641",
+      "matches": true,
+      "bytes": 3580,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/ViewerPlatformBrand-Nknas0eX.css",
+      "status": 200,
+      "expected": "c728a575af6ea80dcc68c14c5e6b6e1173a9d49121ba1a4ea89ff568e302a79b",
+      "actual": "c728a575af6ea80dcc68c14c5e6b6e1173a9d49121ba1a4ea89ff568e302a79b",
+      "matches": true,
+      "bytes": 3785,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/accessibility-content-C3DVe9TB.js",
+      "status": 200,
+      "expected": "4c5512868f0145d0fb1c4aa80fb523e97a6d876052c4a51b4409f400e338d278",
+      "actual": "4c5512868f0145d0fb1c4aa80fb523e97a6d876052c4a51b4409f400e338d278",
+      "matches": true,
+      "bytes": 244,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/building-software-renderer-D_V3VVC3.js",
+      "status": 200,
+      "expected": "3385612a6883a74662afd1eea34ee2e9eed19226ae6c34f25a2d318cafc5a4c1",
+      "actual": "3385612a6883a74662afd1eea34ee2e9eed19226ae6c34f25a2d318cafc5a4c1",
+      "matches": true,
+      "bytes": 5414,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/building_exterior-V8ZzXP7R.glb",
+      "status": 200,
+      "expected": "e5c78c1aa60dfd5443ad3298a902fd897c541a37e385509af68871ca971b65f5",
+      "actual": "e5c78c1aa60dfd5443ad3298a902fd897c541a37e385509af68871ca971b65f5",
+      "matches": true,
+      "bytes": 5234556,
+      "contentType": "binary/octet-stream",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/chevron-up-Cjvczhs5.js",
+      "status": 200,
+      "expected": "8986242e304c2ddd0c6a55da4dda4cff2a4ffebb55886bd670a9d6ed44bf9407",
+      "actual": "8986242e304c2ddd0c6a55da4dda4cff2a4ffebb55886bd670a9d6ed44bf9407",
+      "matches": true,
+      "bytes": 168,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/client-BV07W4CI.js",
+      "status": 200,
+      "expected": "5ff6320f7ed3e19cc0ec9cd42c35fb24d0a69211e3d0c49efb7917c24171253a",
+      "actual": "5ff6320f7ed3e19cc0ec9cd42c35fb24d0a69211e3d0c49efb7917c24171253a",
+      "matches": true,
+      "bytes": 2146,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/createLucideIcon-Dz4mELdK.js",
+      "status": 200,
+      "expected": "6aed4e82ecf6e357195eafffde21586d5fe9f696d256ed846144d13d1970f821",
+      "actual": "6aed4e82ecf6e357195eafffde21586d5fe9f696d256ed846144d13d1970f821",
+      "matches": true,
+      "bytes": 3126,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/crosshair-CZqCILwU.js",
+      "status": 200,
+      "expected": "cafe635690d85e7f8565d2f600be3b4d9112b22bf1024761926985ded54bd788",
+      "actual": "cafe635690d85e7f8565d2f600be3b4d9112b22bf1024761926985ded54bd788",
+      "matches": true,
+      "bytes": 393,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/enquiries-DGtzAc24.js",
+      "status": 200,
+      "expected": "2a38cf7890eac8393d2aaf5b48eafe85f50855aa74d0fdeeac75080f8943de55",
+      "actual": "2a38cf7890eac8393d2aaf5b48eafe85f50855aa74d0fdeeac75080f8943de55",
+      "matches": true,
+      "bytes": 29154,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/experience-Dc7jWFTk.js",
+      "status": 200,
+      "expected": "b7c2e055ff21438a28cbd41de654348a4479d9493a0e92a129049717a0268043",
+      "actual": "b7c2e055ff21438a28cbd41de654348a4479d9493a0e92a129049717a0268043",
+      "matches": true,
+      "bytes": 3350,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/index-BKniYjXB.css",
+      "status": 200,
+      "expected": "8615d52a53784fa060a0dfe44a080b152b490b3464f4693a72e399dddeb6eca7",
+      "actual": "8615d52a53784fa060a0dfe44a080b152b490b3464f4693a72e399dddeb6eca7",
+      "matches": true,
+      "bytes": 193801,
+      "contentType": "text/css; charset=utf-8",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/index-xHx0Er8W.js",
+      "status": 200,
+      "expected": "53adf7bd9548805e458495d24ba8019b42f19dd072ebffc7dada73be9395caaf",
+      "actual": "53adf7bd9548805e458495d24ba8019b42f19dd072ebffc7dada73be9395caaf",
+      "matches": true,
+      "bytes": 955437,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/index.esm-B_i9S0Jw.js",
+      "status": 200,
+      "expected": "d94c2c6c8aeab82b62714fdb96b08a44f98c7b23d90014c9d7f8e5c049d7bc83",
+      "actual": "d94c2c6c8aeab82b62714fdb96b08a44f98c7b23d90014c9d7f8e5c049d7bc83",
+      "matches": true,
+      "bytes": 11696,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/maplibre-gl-worker-CZtFQQIV.mjs",
+      "status": 200,
+      "expected": "73d7a024a4efe1a46e49db193e18cfe33271e3ecc652ec7542c281a4ef5f0f04",
+      "actual": "73d7a024a4efe1a46e49db193e18cfe33271e3ecc652ec7542c281a4ef5f0f04",
+      "matches": true,
+      "bytes": 520114,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/maximize-BSVDPqpU.js",
+      "status": 200,
+      "expected": "ab30bdce2babf7f00d1996eed9cf6ef719fc4771dfd8d4b8e115e85177018771",
+      "actual": "ab30bdce2babf7f00d1996eed9cf6ef719fc4771dfd8d4b8e115e85177018771",
+      "matches": true,
+      "bytes": 333,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/navme-logo-DsXconl7.png",
+      "status": 200,
+      "expected": "e25261a6c728656fcfbc0cd21fb015d096587858961c15d280264319631bf1c0",
+      "actual": "e25261a6c728656fcfbc0cd21fb015d096587858961c15d280264319631bf1c0",
+      "matches": true,
+      "bytes": 274856,
+      "contentType": "image/png",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/pause-C3PMdQmO.js",
+      "status": 200,
+      "expected": "992274a8a1d366670737723ea2ae46dec922c237168e734ac6b60d1112e12103",
+      "actual": "992274a8a1d366670737723ea2ae46dec922c237168e734ac6b60d1112e12103",
+      "matches": true,
+      "bytes": 251,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/pearl-plan-bounds-lbV2Cnry.js",
+      "status": 200,
+      "expected": "e26dfbfb8d2159adba7e6cbdfe2e842dd26811d4eb8e2af87103bce061c45c93",
+      "actual": "e26dfbfb8d2159adba7e6cbdfe2e842dd26811d4eb8e2af87103bce061c45c93",
+      "matches": true,
+      "bytes": 48,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/pencil-CjFw1YQc.js",
+      "status": 200,
+      "expected": "821603d4b2788e513c4879c65885db7475cb63b1dbf4c69f486ac55802ddc421",
+      "actual": "821603d4b2788e513c4879c65885db7475cb63b1dbf4c69f486ac55802ddc421",
+      "matches": true,
+      "bytes": 316,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/poi-sharing-CMsiYPfC.js",
+      "status": 200,
+      "expected": "a22e0df60c9266e668929ba2492ad1fc1496a26da8b683c7514d78a316c533b9",
+      "actual": "a22e0df60c9266e668929ba2492ad1fc1496a26da8b683c7514d78a316c533b9",
+      "matches": true,
+      "bytes": 6078,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/react-C1iE8mnY.js",
+      "status": 200,
+      "expected": "da12a137fe3f1fd2470fbf431f134ee9c9c4fad70dc30193ddd4a7195ce196cf",
+      "actual": "da12a137fe3f1fd2470fbf431f134ee9c9c4fad70dc30193ddd4a7195ce196cf",
+      "matches": true,
+      "bytes": 218754,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/reception-landing-CZhLBz3v.png",
+      "status": 200,
+      "expected": "0ae2cc393fc32b5968cecaea726b3da7c221c625245930a1b2199497d23eb56d",
+      "actual": "0ae2cc393fc32b5968cecaea726b3da7c221c625245930a1b2199497d23eb56d",
+      "matches": true,
+      "bytes": 2429965,
+      "contentType": "image/png",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/refresh-cw-sJ-IIHqG.js",
+      "status": 200,
+      "expected": "d85cd78c9186dbff40c358ae4d908cf81c71e5ee07c3989c7b60f39f4ad79b4b",
+      "actual": "d85cd78c9186dbff40c358ae4d908cf81c71e5ee07c3989c7b60f39f4ad79b4b",
+      "matches": true,
+      "bytes": 361,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/rolldown-runtime-XKyaHtl9.js",
+      "status": 200,
+      "expected": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7",
+      "actual": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7",
+      "matches": true,
+      "bytes": 726,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/rotate-ccw-BeL8_jJH.js",
+      "status": 200,
+      "expected": "7f8bd477309a1db4da347719367180da426d0edb3463900b0ec05fba5a7e828f",
+      "actual": "7f8bd477309a1db4da347719367180da426d0edb3463900b0ec05fba5a7e828f",
+      "matches": true,
+      "bytes": 240,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/send-DNG9qxmn.js",
+      "status": 200,
+      "expected": "9ecb9db4a83a6abaf3bdee83c5a6b175a328abfb98b6ab63fb2473c958ddfd64",
+      "actual": "9ecb9db4a83a6abaf3bdee83c5a6b175a328abfb98b6ab63fb2473c958ddfd64",
+      "matches": true,
+      "bytes": 330,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/skip-forward-DshIT2HQ.js",
+      "status": 200,
+      "expected": "d3a5ad1f108c7b3c91e90fa582d38ce5d949cdb83d61d040b2007af2d2c7fac2",
+      "actual": "d3a5ad1f108c7b3c91e90fa582d38ce5d949cdb83d61d040b2007af2d2c7fac2",
+      "matches": true,
+      "bytes": 439,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/supabase-CE3ipEC1.js",
+      "status": 200,
+      "expected": "c3b90ebacef43fd5bd1d86ca6452a6f844eb51372cf0fe166daf57a81f83c8ee",
+      "actual": "c3b90ebacef43fd5bd1d86ca6452a6f844eb51372cf0fe166daf57a81f83c8ee",
+      "matches": true,
+      "bytes": 216431,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/three.module-CeVBJVoU.js",
+      "status": 200,
+      "expected": "f6c9deda0d05b4b6308059695a787dba88a7b3d95ff561ae293ccb99d6bf57e7",
+      "actual": "f6c9deda0d05b4b6308059695a787dba88a7b3d95ff561ae293ccb99d6bf57e7",
+      "matches": true,
+      "bytes": 742801,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/tour-preview-B5FhKYA0.js",
+      "status": 200,
+      "expected": "90e74fb9a34069550492269980356180b12a123c8af9b4d283cb0aaa9fff1672",
+      "actual": "90e74fb9a34069550492269980356180b12a123c8af9b4d283cb0aaa9fff1672",
+      "matches": true,
+      "bytes": 374,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/trash-CeIszAqk.js",
+      "status": 200,
+      "expected": "3d18a33f6605822d85ed3c40d6353fa00e10608e1b3c62c4fd45a2c74a03be07",
+      "actual": "3d18a33f6605822d85ed3c40d6353fa00e10608e1b3c62c4fd45a2c74a03be07",
+      "matches": true,
+      "bytes": 386,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/use-description-speech-C2wWhq2C.js",
+      "status": 200,
+      "expected": "c6cafc38e9b40219f4277e7eda64aaa2749d42674a907b74600e3a906373a435",
+      "actual": "c6cafc38e9b40219f4277e7eda64aaa2749d42674a907b74600e3a906373a435",
+      "matches": true,
+      "bytes": 8203,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/use-floorplan-viewport-CoDLxweF.js",
+      "status": 200,
+      "expected": "4772bf046e79a7b005cfee170f96b8e7c6002aed95d1496589b87840f2af06c0",
+      "actual": "4772bf046e79a7b005cfee170f96b8e7c6002aed95d1496589b87840f2af06c0",
+      "matches": true,
+      "bytes": 3649,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/use-guided-tour-CBOukagc.js",
+      "status": 200,
+      "expected": "9e06d724c9f34d22bc80e4e45d8762bca73dfdb213b96eb0da195d1de781ddfe",
+      "actual": "9e06d724c9f34d22bc80e4e45d8762bca73dfdb213b96eb0da195d1de781ddfe",
+      "matches": true,
+      "bytes": 1704,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "assets/viewer-viewport-BG-l35Iy.js",
+      "status": 200,
+      "expected": "eabadcf545adc20ba252aa28502eca9820681d0a8404ccf8b82f534e1bc99609",
+      "actual": "eabadcf545adc20ba252aa28502eca9820681d0a8404ccf8b82f534e1bc99609",
+      "matches": true,
+      "bytes": 1109,
+      "contentType": "application/javascript",
+      "cfPolished": null
+    },
+    {
+      "path": "blueprints/pearl-l7.webp",
+      "status": 200,
+      "expected": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "actual": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "matches": true,
+      "bytes": 314288,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/navme-192.webp",
+      "status": 200,
+      "expected": "588ed40e4fe413793b72e681e23464551110a5cd72201bfa049003189f0089bc",
+      "actual": "588ed40e4fe413793b72e681e23464551110a5cd72201bfa049003189f0089bc",
+      "matches": true,
+      "bytes": 33810,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/navme-48.webp",
+      "status": 200,
+      "expected": "69e5e5ed7265e2524c5ac345d2f61076ae1354615869dfaf31295bebfc8bfc4b",
+      "actual": "69e5e5ed7265e2524c5ac345d2f61076ae1354615869dfaf31295bebfc8bfc4b",
+      "matches": true,
+      "bytes": 4140,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/navme-96.webp",
+      "status": 200,
+      "expected": "688e8997a3a4bd1db4cf1fe52ea24720e6338cacb26cc34533b40f9472c9855a",
+      "actual": "688e8997a3a4bd1db4cf1fe52ea24720e6338cacb26cc34533b40f9472c9855a",
+      "matches": true,
+      "bytes": 11002,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/pearl-l7-1600.webp",
+      "status": 200,
+      "expected": "9eee299292026a2882ad0ba714e1f265fe7a7f667ab3875e650f866667f70a53",
+      "actual": "9eee299292026a2882ad0ba714e1f265fe7a7f667ab3875e650f866667f70a53",
+      "matches": true,
+      "bytes": 176066,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/pearl-l7-2560.webp",
+      "status": 200,
+      "expected": "303103e1176cc3ad5a154737a79a5dfbe45ade6eb21bdd9c4d9141bc3e7944c8",
+      "actual": "303103e1176cc3ad5a154737a79a5dfbe45ade6eb21bdd9c4d9141bc3e7944c8",
+      "matches": true,
+      "bytes": 308968,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/pearl-l7-4536.webp",
+      "status": 200,
+      "expected": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "actual": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "matches": true,
+      "bytes": 314288,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/pearl-l7-960.webp",
+      "status": 200,
+      "expected": "aaf3de2b67a3f07241009e32f9e6cf16cac01f475e29973b6a45af4ca5b62b3f",
+      "actual": "aaf3de2b67a3f07241009e32f9e6cf16cac01f475e29973b6a45af4ca5b62b3f",
+      "matches": true,
+      "bytes": 89048,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/reception-1440.webp",
+      "status": 200,
+      "expected": "47d1616652a90afc585596c167192a0c130bd78384ba6840c824a73be40c869d",
+      "actual": "47d1616652a90afc585596c167192a0c130bd78384ba6840c824a73be40c869d",
+      "matches": true,
+      "bytes": 1247676,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/reception-1672.webp",
+      "status": 200,
+      "expected": "7e9346b0375ff26a9dc504985a206d525c32f4a7aa788d8cbf5fcb149a5de2bf",
+      "actual": "7e9346b0375ff26a9dc504985a206d525c32f4a7aa788d8cbf5fcb149a5de2bf",
+      "matches": true,
+      "bytes": 1639132,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/reception-480.webp",
+      "status": 200,
+      "expected": "a8aea802ad03a6b563765c5183dc095d3d451eed5aa4866fc3ae311a8722f142",
+      "actual": "a8aea802ad03a6b563765c5183dc095d3d451eed5aa4866fc3ae311a8722f142",
+      "matches": true,
+      "bytes": 132106,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "images/responsive/reception-960.webp",
+      "status": 200,
+      "expected": "658391120b8d9169ab0b37c880016e0785cd21dfb7258fde58fc0ca8eeccee7a",
+      "actual": "658391120b8d9169ab0b37c880016e0785cd21dfb7258fde58fc0ca8eeccee7a",
+      "matches": true,
+      "bytes": 539420,
+      "contentType": "image/webp",
+      "cfPolished": null
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "expected": "04fd1bcd4834ce5fff3fc8034797834afcb37f2f3db2116e64c6e6636652d888",
+      "actual": "04fd1bcd4834ce5fff3fc8034797834afcb37f2f3db2116e64c6e6636652d888",
+      "matches": true,
+      "bytes": 1943,
+      "contentType": "text/html; charset=utf-8",
+      "cfPolished": null
+    }
+  ],
+  "documentStatus": 200,
+  "finalDocumentUrl": "https://connectlabs.navme.space/images/responsive/navme-48.webp?v=lossless-20261120"
+}

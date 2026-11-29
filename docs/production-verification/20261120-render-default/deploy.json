@@ -1,0 +1,18 @@
+{
+  "workspaceId": "tea-d9dsalurnols73d3t4cg",
+  "serviceId": "srv-dbngu5qjnfac73cbkc10",
+  "url": "https://connectlabs.navme.space/experience",
+  "verificationSource": "Render MCP get_deploy",
+  "commit": {
+    "createdAt": "2026-11-20T12:10:35Z",
+    "id": "799714976e249fe6fae36e8d1e8d22a7e26044f0",
+    "message": "Use the current hosted Pearl Park tour for scan setup"
+  },
+  "createdAt": "2026-11-20T12:11:14.161439Z",
+  "finishedAt": "2026-11-20T12:11:35.912363Z",
+  "id": "dep-dc03hokipgvc738ucrhg",
+  "startedAt": "2026-11-20T12:11:14.159976Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-20T12:11:35.912622Z"
+}

@@ -1,0 +1,972 @@
+{
+  "sourceCommit": "240819c3ac8e82e3d805a991a905c9fa1f8d54af",
+  "qualification": "Local app composites and supported Renderer captures; metadata only is versioned. All17productionrawendpoints passed a broad blank-scene gate, not fulltexture certification.",
+  "images": [
+    {
+      "file": "desktop-equipment-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-equipment-after10s-app.png",
+      "sha256": "faa7a94fe43e76937395ebefc6f4dd289e1dbbc66af7b09c0d1e6d2d03f8660e",
+      "bytes": 2011664
+    },
+    {
+      "file": "desktop-equipment-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-equipment-after10s-iframe-region.png",
+      "sha256": "faa7a94fe43e76937395ebefc6f4dd289e1dbbc66af7b09c0d1e6d2d03f8660e",
+      "bytes": 2011664
+    },
+    {
+      "file": "desktop-equipment-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-equipment-after10s-raw-scene.jpg",
+      "sha256": "373c1fb9faa5c08ab315915187054d5735704e6055eaa122a1744bbba6740433",
+      "bytes": 359192
+    },
+    {
+      "file": "desktop-equipment-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-equipment-arrival-app.png",
+      "sha256": "faa7a94fe43e76937395ebefc6f4dd289e1dbbc66af7b09c0d1e6d2d03f8660e",
+      "bytes": 2011664
+    },
+    {
+      "file": "desktop-equipment-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-equipment-arrival-iframe-region.png",
+      "sha256": "faa7a94fe43e76937395ebefc6f4dd289e1dbbc66af7b09c0d1e6d2d03f8660e",
+      "bytes": 2011664
+    },
+    {
+      "file": "desktop-initial-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-initial-after10s-raw-scene.jpg",
+      "sha256": "11d8d1f7d2ab3752b9346d2a2e36fa2d5c343617253b024ea251febcc3fa4367",
+      "bytes": 435849
+    },
+    {
+      "file": "desktop-l2-after-2d-return-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-after-2d-return-app.png",
+      "sha256": "a69fff8db42351bf932a81d1de5f1d714f663a415cf729b5268f8f32fac7c650",
+      "bytes": 1206664
+    },
+    {
+      "file": "desktop-l2-after-2d-return-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-after-2d-return-iframe-region.png",
+      "sha256": "a69fff8db42351bf932a81d1de5f1d714f663a415cf729b5268f8f32fac7c650",
+      "bytes": 1206664
+    },
+    {
+      "file": "desktop-l2-after-2d-return-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-after-2d-return-raw-scene.jpg",
+      "sha256": "ad8ec76c6edb5bf1acccc5d6ce8fd777192bb9219256cd9191b556596570582d",
+      "bytes": 215245
+    },
+    {
+      "file": "desktop-l2-after-manual-reload-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-after-manual-reload-app.png",
+      "sha256": "99f23d05aab01a56f700eed73f90bd4325973a8c6346a9c3b042977cbeeb24ef",
+      "bytes": 1121675
+    },
+    {
+      "file": "desktop-l2-after-manual-reload-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-after-manual-reload-iframe-region.png",
+      "sha256": "99f23d05aab01a56f700eed73f90bd4325973a8c6346a9c3b042977cbeeb24ef",
+      "bytes": 1121675
+    },
+    {
+      "file": "desktop-l2-after-manual-reload-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-after-manual-reload-raw-scene.jpg",
+      "sha256": "ad8ec76c6edb5bf1acccc5d6ce8fd777192bb9219256cd9191b556596570582d",
+      "bytes": 215245
+    },
+    {
+      "file": "desktop-l2-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-after10s-app.png",
+      "sha256": "09bd60d56cafd94d7ec16364a0ab28e8e1fc21053d131be6cf4615136d8ad487",
+      "bytes": 1121357
+    },
+    {
+      "file": "desktop-l2-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-after10s-iframe-region.png",
+      "sha256": "09bd60d56cafd94d7ec16364a0ab28e8e1fc21053d131be6cf4615136d8ad487",
+      "bytes": 1121357
+    },
+    {
+      "file": "desktop-l2-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-after10s-raw-scene.jpg",
+      "sha256": "ad8ec76c6edb5bf1acccc5d6ce8fd777192bb9219256cd9191b556596570582d",
+      "bytes": 215245
+    },
+    {
+      "file": "desktop-l2-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-arrival-app.png",
+      "sha256": "09bd60d56cafd94d7ec16364a0ab28e8e1fc21053d131be6cf4615136d8ad487",
+      "bytes": 1121357
+    },
+    {
+      "file": "desktop-l2-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-l2-arrival-iframe-region.png",
+      "sha256": "09bd60d56cafd94d7ec16364a0ab28e8e1fc21053d131be6cf4615136d8ad487",
+      "bytes": 1121357
+    },
+    {
+      "file": "desktop-room-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-room-after10s-app.png",
+      "sha256": "09bd60d56cafd94d7ec16364a0ab28e8e1fc21053d131be6cf4615136d8ad487",
+      "bytes": 1121357
+    },
+    {
+      "file": "desktop-room-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-room-after10s-iframe-region.png",
+      "sha256": "09bd60d56cafd94d7ec16364a0ab28e8e1fc21053d131be6cf4615136d8ad487",
+      "bytes": 1121357
+    },
+    {
+      "file": "desktop-room-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-room-after10s-raw-scene.jpg",
+      "sha256": "ad8ec76c6edb5bf1acccc5d6ce8fd777192bb9219256cd9191b556596570582d",
+      "bytes": 215245
+    },
+    {
+      "file": "desktop-room-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-room-arrival-app.png",
+      "sha256": "09bd60d56cafd94d7ec16364a0ab28e8e1fc21053d131be6cf4615136d8ad487",
+      "bytes": 1121357
+    },
+    {
+      "file": "desktop-room-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-room-arrival-iframe-region.png",
+      "sha256": "09bd60d56cafd94d7ec16364a0ab28e8e1fc21053d131be6cf4615136d8ad487",
+      "bytes": 1121357
+    },
+    {
+      "file": "desktop-tour-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-after10s-app.png",
+      "sha256": "1ad16f8f630929db16b99946b625f91db57b0f42b150c4043456aed89e4e0096",
+      "bytes": 2451816
+    },
+    {
+      "file": "desktop-tour-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-after10s-iframe-region.png",
+      "sha256": "cfeed85a4907ca3a6ec6ec569807f4fe48814e0706ec746a92366e1a7ff8b46a",
+      "bytes": 2451917
+    },
+    {
+      "file": "desktop-tour-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-after10s-raw-scene.jpg",
+      "sha256": "bb7d81cf92f60201eb7ffd1bf7e0e621e7d5e9e6d7fd26235a4a5d8a7ffe5945",
+      "bytes": 422914
+    },
+    {
+      "file": "desktop-tour-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-arrival-app.png",
+      "sha256": "df99aa94102e88f765217efb07b15339f0fe6803130c446ebd5c045c54bbea22",
+      "bytes": 2452676
+    },
+    {
+      "file": "desktop-tour-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-arrival-iframe-region.png",
+      "sha256": "958dc72b9597c3362997eb6d477aefbf52208b400d7ce9db544e65ccc54e5862",
+      "bytes": 2452424
+    },
+    {
+      "file": "desktop-tour-next-00.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-next-00.png",
+      "sha256": "a103df907a7a85e6fa5871b9bac460114cb3e4921da76a96c3f30ea93c0bd022",
+      "bytes": 2452577
+    },
+    {
+      "file": "desktop-tour-next-01.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-next-01.png",
+      "sha256": "f93afa7ef00197ee9d6733b25df755d029c575eb6bc06d10b978ad23b05fc48d",
+      "bytes": 445341
+    },
+    {
+      "file": "desktop-tour-next-02.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-next-02.png",
+      "sha256": "3bfb27325eb3dd173a344df2c13d30599641e9136362d828f8b146e24fc45270",
+      "bytes": 1874684
+    },
+    {
+      "file": "desktop-tour-next-03.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-next-03.png",
+      "sha256": "b1876e23d242cf1db9d1b39867f3bc8e2e2694189639c0ebf37de53170115d68",
+      "bytes": 2260115
+    },
+    {
+      "file": "desktop-tour-next-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/desktop-tour-next-after10s-raw-scene.jpg",
+      "sha256": "8e4ef991e7779112c88324791fe4b7c448be6b9da05ccee728a56d592d6dd094",
+      "bytes": 579272
+    },
+    {
+      "file": "mobile-equipment-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-equipment-after10s-app.png",
+      "sha256": "ea5a8023ab4d57cad5882c197bdbba56601ed49b20a3b9a4d5e560ec1e5fd7c9",
+      "bytes": 1632671
+    },
+    {
+      "file": "mobile-equipment-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-equipment-after10s-iframe-region.png",
+      "sha256": "ea5a8023ab4d57cad5882c197bdbba56601ed49b20a3b9a4d5e560ec1e5fd7c9",
+      "bytes": 1632671
+    },
+    {
+      "file": "mobile-equipment-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-equipment-after10s-raw-scene.jpg",
+      "sha256": "68d843719229742bf77e97c4bc79a6dc03fae52223d46177b3cebff7e9ad7c31",
+      "bytes": 394934
+    },
+    {
+      "file": "mobile-equipment-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-equipment-arrival-app.png",
+      "sha256": "6ba6b068e03bb83a79ef1b4651b31b1e0ba4e394e873a1a6880bac300c6998ee",
+      "bytes": 1632677
+    },
+    {
+      "file": "mobile-equipment-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-equipment-arrival-iframe-region.png",
+      "sha256": "ea5a8023ab4d57cad5882c197bdbba56601ed49b20a3b9a4d5e560ec1e5fd7c9",
+      "bytes": 1632671
+    },
+    {
+      "file": "mobile-initial-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-initial-after10s-raw-scene.jpg",
+      "sha256": "9bbf9fac4aeef5f34f6a66404e141b6b386ade313030436203e809800176039c",
+      "bytes": 582278
+    },
+    {
+      "file": "mobile-l2-after-2d-return-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-after-2d-return-app.png",
+      "sha256": "78f350064a55becdd4e022cb790030e3a3474cb60c3e8982b7f51d7fe3f65246",
+      "bytes": 405131
+    },
+    {
+      "file": "mobile-l2-after-2d-return-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-after-2d-return-iframe-region.png",
+      "sha256": "78f350064a55becdd4e022cb790030e3a3474cb60c3e8982b7f51d7fe3f65246",
+      "bytes": 405131
+    },
+    {
+      "file": "mobile-l2-after-2d-return-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-after-2d-return-raw-scene.jpg",
+      "sha256": "070e6acddfc6a3c44bc3e9b1475e6ca03b702280347daec0145d9b27ed90d411",
+      "bytes": 129829
+    },
+    {
+      "file": "mobile-l2-after-manual-reload-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-after-manual-reload-app.png",
+      "sha256": "13ff9b00f6285a46f1c040f5794d963bf87f4654565ad78195a16b6953856a26",
+      "bytes": 392891
+    },
+    {
+      "file": "mobile-l2-after-manual-reload-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-after-manual-reload-iframe-region.png",
+      "sha256": "2c32cff4a71491770ee5810dcf49d49f098f28cb89b57895a4690cea07a491b9",
+      "bytes": 392887
+    },
+    {
+      "file": "mobile-l2-after-manual-reload-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-after-manual-reload-raw-scene.jpg",
+      "sha256": "32aee352bc983789684654c292d42da4b6eb75f7df60cb40502396201c093060",
+      "bytes": 129824
+    },
+    {
+      "file": "mobile-l2-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-after10s-app.png",
+      "sha256": "79b847c28f628ebcfe424e3415b3c57dc19d4f8c6aa26a7f75205b2cd4028a53",
+      "bytes": 392891
+    },
+    {
+      "file": "mobile-l2-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-after10s-iframe-region.png",
+      "sha256": "6f99c03e547d24b9ec85572505e760e0823ee5833270b8a3fd66b9ef3965b469",
+      "bytes": 392891
+    },
+    {
+      "file": "mobile-l2-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-after10s-raw-scene.jpg",
+      "sha256": "070e6acddfc6a3c44bc3e9b1475e6ca03b702280347daec0145d9b27ed90d411",
+      "bytes": 129829
+    },
+    {
+      "file": "mobile-l2-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-arrival-app.png",
+      "sha256": "b50cb5aedc679f404498c494aebfcb5f01b5d7605e7cb6fb95945a4953c12835",
+      "bytes": 392898
+    },
+    {
+      "file": "mobile-l2-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-l2-arrival-iframe-region.png",
+      "sha256": "2c32cff4a71491770ee5810dcf49d49f098f28cb89b57895a4690cea07a491b9",
+      "bytes": 392887
+    },
+    {
+      "file": "mobile-manual-reload-initial-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-manual-reload-initial-raw-scene.jpg",
+      "sha256": "9bbf9fac4aeef5f34f6a66404e141b6b386ade313030436203e809800176039c",
+      "bytes": 582278
+    },
+    {
+      "file": "mobile-room-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-room-after10s-app.png",
+      "sha256": "79b847c28f628ebcfe424e3415b3c57dc19d4f8c6aa26a7f75205b2cd4028a53",
+      "bytes": 392891
+    },
+    {
+      "file": "mobile-room-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-room-after10s-iframe-region.png",
+      "sha256": "6f99c03e547d24b9ec85572505e760e0823ee5833270b8a3fd66b9ef3965b469",
+      "bytes": 392891
+    },
+    {
+      "file": "mobile-room-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-room-after10s-raw-scene.jpg",
+      "sha256": "32aee352bc983789684654c292d42da4b6eb75f7df60cb40502396201c093060",
+      "bytes": 129824
+    },
+    {
+      "file": "mobile-room-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-room-arrival-app.png",
+      "sha256": "0d290be3d36e1258f1a92ffc2b1fce195a64cee7a20d80ca97d8f19625f71a97",
+      "bytes": 392694
+    },
+    {
+      "file": "mobile-room-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-room-arrival-iframe-region.png",
+      "sha256": "3541cc4911e9c4f881b7eef8dadc3972b7dad3851633e33d7fc68262ab35bc68",
+      "bytes": 392897
+    },
+    {
+      "file": "mobile-tour-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-tour-after10s-app.png",
+      "sha256": "97de6b757c07a5478cd1b366a5ad0be824a3972d9b2f720d3351b745206f94a7",
+      "bytes": 1681064
+    },
+    {
+      "file": "mobile-tour-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-tour-after10s-iframe-region.png",
+      "sha256": "8331b631e3472206633466001d720f33585f4696c3bd655ac7f58ca1143b685f",
+      "bytes": 1681372
+    },
+    {
+      "file": "mobile-tour-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-tour-after10s-raw-scene.jpg",
+      "sha256": "3b42af0741c06c18f03bc33e057fc154121cae9b065af3a5370467a29e553f04",
+      "bytes": 366355
+    },
+    {
+      "file": "mobile-tour-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-tour-arrival-app.png",
+      "sha256": "95c1485f0e9a1ce3c311af81ab9754bf9791ff12964a47a7645aa37fc999852e",
+      "bytes": 1682952
+    },
+    {
+      "file": "mobile-tour-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-tour-arrival-iframe-region.png",
+      "sha256": "b00675afa15aebbd39aa176deb4598468283eb5cdb0b241a330412fd08aaaab3",
+      "bytes": 1682086
+    },
+    {
+      "file": "mobile-tour-next-00.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-tour-next-00.png",
+      "sha256": "e5ff9e78d3d6ea317ba6a76bfa8404299e99deda966654f4b23b26156e0c0092",
+      "bytes": 1682869
+    },
+    {
+      "file": "mobile-tour-next-01.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-tour-next-01.png",
+      "sha256": "0d97c5046a246813c1b50df4e68d79382556506079879f3e1d99f97b5c6a486e",
+      "bytes": 1176465
+    },
+    {
+      "file": "mobile-tour-next-02.png",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-tour-next-02.png",
+      "sha256": "fd1a8cf31be2fe68b285aaf083a643d82d6ccddb75db0d88a46d32bb51f10eab",
+      "bytes": 1544691
+    },
+    {
+      "file": "mobile-tour-next-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-production-live/mobile-tour-next-after10s-raw-scene.jpg",
+      "sha256": "9a4a22a591ed1adf562c87d37ee17b37f2773e7544722cd3a9664deba2222c99",
+      "bytes": 677340
+    },
+    {
+      "file": "desktop-equipment-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-equipment-after10s-app.png",
+      "sha256": "3f941902b23adcacab3a1c09de05a23d2ff099df0316fe7e8b4470d3bbfde2e0",
+      "bytes": 2011510
+    },
+    {
+      "file": "desktop-equipment-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-equipment-after10s-iframe-region.png",
+      "sha256": "3f941902b23adcacab3a1c09de05a23d2ff099df0316fe7e8b4470d3bbfde2e0",
+      "bytes": 2011510
+    },
+    {
+      "file": "desktop-equipment-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-equipment-after10s-raw-scene.jpg",
+      "sha256": "373c1fb9faa5c08ab315915187054d5735704e6055eaa122a1744bbba6740433",
+      "bytes": 359192
+    },
+    {
+      "file": "desktop-equipment-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-equipment-arrival-app.png",
+      "sha256": "3f941902b23adcacab3a1c09de05a23d2ff099df0316fe7e8b4470d3bbfde2e0",
+      "bytes": 2011510
+    },
+    {
+      "file": "desktop-equipment-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-equipment-arrival-iframe-region.png",
+      "sha256": "3f941902b23adcacab3a1c09de05a23d2ff099df0316fe7e8b4470d3bbfde2e0",
+      "bytes": 2011510
+    },
+    {
+      "file": "desktop-initial-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-initial-after10s-raw-scene.jpg",
+      "sha256": "11d8d1f7d2ab3752b9346d2a2e36fa2d5c343617253b024ea251febcc3fa4367",
+      "bytes": 435849
+    },
+    {
+      "file": "desktop-l2-after-2d-return-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-after-2d-return-app.png",
+      "sha256": "b5dec9e869dbbb8b98199db6acda21d0f8cd90721b4a3b435b1da3bc1c000f56",
+      "bytes": 1206587
+    },
+    {
+      "file": "desktop-l2-after-2d-return-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-after-2d-return-iframe-region.png",
+      "sha256": "b5dec9e869dbbb8b98199db6acda21d0f8cd90721b4a3b435b1da3bc1c000f56",
+      "bytes": 1206587
+    },
+    {
+      "file": "desktop-l2-after-2d-return-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-after-2d-return-raw-scene.jpg",
+      "sha256": "ad8ec76c6edb5bf1acccc5d6ce8fd777192bb9219256cd9191b556596570582d",
+      "bytes": 215245
+    },
+    {
+      "file": "desktop-l2-after-manual-reload-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-after-manual-reload-app.png",
+      "sha256": "95f574f64fe7d45fb6d72932ea6756639f2c53adbf1aeeaac224d3c740eb1ee8",
+      "bytes": 1121087
+    },
+    {
+      "file": "desktop-l2-after-manual-reload-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-after-manual-reload-iframe-region.png",
+      "sha256": "1599cf75289694328476b930f08911de0dcd8a1944b8860be4a4ce15b1b4cc5e",
+      "bytes": 1121343
+    },
+    {
+      "file": "desktop-l2-after-manual-reload-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-after-manual-reload-raw-scene.jpg",
+      "sha256": "ad8ec76c6edb5bf1acccc5d6ce8fd777192bb9219256cd9191b556596570582d",
+      "bytes": 215245
+    },
+    {
+      "file": "desktop-l2-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-after10s-app.png",
+      "sha256": "64cfc1e54728a2c906accae088aee9cba4b1037b2e71b4a31f636b265c8e1ce7",
+      "bytes": 1121246
+    },
+    {
+      "file": "desktop-l2-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-after10s-iframe-region.png",
+      "sha256": "64cfc1e54728a2c906accae088aee9cba4b1037b2e71b4a31f636b265c8e1ce7",
+      "bytes": 1121246
+    },
+    {
+      "file": "desktop-l2-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-after10s-raw-scene.jpg",
+      "sha256": "ad8ec76c6edb5bf1acccc5d6ce8fd777192bb9219256cd9191b556596570582d",
+      "bytes": 215245
+    },
+    {
+      "file": "desktop-l2-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-arrival-app.png",
+      "sha256": "64cfc1e54728a2c906accae088aee9cba4b1037b2e71b4a31f636b265c8e1ce7",
+      "bytes": 1121246
+    },
+    {
+      "file": "desktop-l2-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-l2-arrival-iframe-region.png",
+      "sha256": "64cfc1e54728a2c906accae088aee9cba4b1037b2e71b4a31f636b265c8e1ce7",
+      "bytes": 1121246
+    },
+    {
+      "file": "desktop-room-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-room-after10s-app.png",
+      "sha256": "64cfc1e54728a2c906accae088aee9cba4b1037b2e71b4a31f636b265c8e1ce7",
+      "bytes": 1121246
+    },
+    {
+      "file": "desktop-room-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-room-after10s-iframe-region.png",
+      "sha256": "64cfc1e54728a2c906accae088aee9cba4b1037b2e71b4a31f636b265c8e1ce7",
+      "bytes": 1121246
+    },
+    {
+      "file": "desktop-room-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-room-after10s-raw-scene.jpg",
+      "sha256": "ad8ec76c6edb5bf1acccc5d6ce8fd777192bb9219256cd9191b556596570582d",
+      "bytes": 215245
+    },
+    {
+      "file": "desktop-room-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-room-arrival-app.png",
+      "sha256": "64cfc1e54728a2c906accae088aee9cba4b1037b2e71b4a31f636b265c8e1ce7",
+      "bytes": 1121246
+    },
+    {
+      "file": "desktop-room-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-room-arrival-iframe-region.png",
+      "sha256": "64cfc1e54728a2c906accae088aee9cba4b1037b2e71b4a31f636b265c8e1ce7",
+      "bytes": 1121246
+    },
+    {
+      "file": "desktop-tour-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-after10s-app.png",
+      "sha256": "f69fb735efbcfd3127525624c898c2023a60720b93df5722144b3620efb5c8b2",
+      "bytes": 2451813
+    },
+    {
+      "file": "desktop-tour-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-after10s-iframe-region.png",
+      "sha256": "8f9b579546b13f6d37b7751c6ae7d393b2ed8f78a281997248146598cb502b2f",
+      "bytes": 2451911
+    },
+    {
+      "file": "desktop-tour-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-after10s-raw-scene.jpg",
+      "sha256": "bb7d81cf92f60201eb7ffd1bf7e0e621e7d5e9e6d7fd26235a4a5d8a7ffe5945",
+      "bytes": 422914
+    },
+    {
+      "file": "desktop-tour-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-arrival-app.png",
+      "sha256": "d193c6035b2fffbaa2aacf4f677fae6f2c158075fbeabca1acf5f031cab01004",
+      "bytes": 2452683
+    },
+    {
+      "file": "desktop-tour-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-arrival-iframe-region.png",
+      "sha256": "f17a5c3875633c15c4fcd4a15c1073544bfba5843793c21e6e028d5799f80efa",
+      "bytes": 2452420
+    },
+    {
+      "file": "desktop-tour-next-00.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-next-00.png",
+      "sha256": "da4cfa996695ecd947ba123cfeb7a1006e0aac0791036e42b8ab558f1effc0db",
+      "bytes": 2452399
+    },
+    {
+      "file": "desktop-tour-next-01.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-next-01.png",
+      "sha256": "fa036515fe54bffb82efaca3d0756211b1f7b1aa085b86e902b4b5ba3798ab1b",
+      "bytes": 445913
+    },
+    {
+      "file": "desktop-tour-next-02.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-next-02.png",
+      "sha256": "8b84773cef84a45962dbe725211e1df5da26adf4911775a564825f87a4066ff9",
+      "bytes": 1942967
+    },
+    {
+      "file": "desktop-tour-next-03.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-next-03.png",
+      "sha256": "6f6d0268d750fadf40487350abdf9dacb0014e65b5f5c0d128cd15beead01dd2",
+      "bytes": 2171332
+    },
+    {
+      "file": "desktop-tour-next-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/desktop-tour-next-after10s-raw-scene.jpg",
+      "sha256": "8e4ef991e7779112c88324791fe4b7c448be6b9da05ccee728a56d592d6dd094",
+      "bytes": 579272
+    },
+    {
+      "file": "mobile-equipment-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-equipment-after10s-app.png",
+      "sha256": "52cdb0ac2ef1e96a6d54f9fd2a3e17b0a95bff1b8d7576d0c993e6b6ac43010f",
+      "bytes": 1632702
+    },
+    {
+      "file": "mobile-equipment-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-equipment-after10s-iframe-region.png",
+      "sha256": "52cdb0ac2ef1e96a6d54f9fd2a3e17b0a95bff1b8d7576d0c993e6b6ac43010f",
+      "bytes": 1632702
+    },
+    {
+      "file": "mobile-equipment-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-equipment-after10s-raw-scene.jpg",
+      "sha256": "68d843719229742bf77e97c4bc79a6dc03fae52223d46177b3cebff7e9ad7c31",
+      "bytes": 394934
+    },
+    {
+      "file": "mobile-equipment-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-equipment-arrival-app.png",
+      "sha256": "ec830884644c81b1e8fd049768bc05171f6020e4fbe130b719c80ccdceaa963f",
+      "bytes": 1632703
+    },
+    {
+      "file": "mobile-equipment-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-equipment-arrival-iframe-region.png",
+      "sha256": "52cdb0ac2ef1e96a6d54f9fd2a3e17b0a95bff1b8d7576d0c993e6b6ac43010f",
+      "bytes": 1632702
+    },
+    {
+      "file": "mobile-initial-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-initial-after10s-raw-scene.jpg",
+      "sha256": "9bbf9fac4aeef5f34f6a66404e141b6b386ade313030436203e809800176039c",
+      "bytes": 582278
+    },
+    {
+      "file": "mobile-l2-after-2d-return-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-after-2d-return-app.png",
+      "sha256": "5b1d83c422090ad9880c9a8ed936b0c18d6e70b6f51c030473f15c7282db9503",
+      "bytes": 404874
+    },
+    {
+      "file": "mobile-l2-after-2d-return-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-after-2d-return-iframe-region.png",
+      "sha256": "4d0349bc1356aae9f82b2a0069c4c1010e4c3269f188abc28a5997f99b23d54f",
+      "bytes": 404990
+    },
+    {
+      "file": "mobile-l2-after-2d-return-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-after-2d-return-raw-scene.jpg",
+      "sha256": "070e6acddfc6a3c44bc3e9b1475e6ca03b702280347daec0145d9b27ed90d411",
+      "bytes": 129829
+    },
+    {
+      "file": "mobile-l2-after-manual-reload-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-after-manual-reload-app.png",
+      "sha256": "d4c28d5c2167504dcdc66b5033f9025977dc8470643f405f55dc9d847604ae3d",
+      "bytes": 392907
+    },
+    {
+      "file": "mobile-l2-after-manual-reload-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-after-manual-reload-iframe-region.png",
+      "sha256": "c9a4c7992e2f73f0b0d8d42001866164fae96ed00fbafdc9e4a60b87ebb66b3b",
+      "bytes": 392890
+    },
+    {
+      "file": "mobile-l2-after-manual-reload-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-after-manual-reload-raw-scene.jpg",
+      "sha256": "32aee352bc983789684654c292d42da4b6eb75f7df60cb40502396201c093060",
+      "bytes": 129824
+    },
+    {
+      "file": "mobile-l2-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-after10s-app.png",
+      "sha256": "c02bd751ed19251bf5a14ef2773154b7e0ac540793eba7f1db754695ed0ebc0e",
+      "bytes": 392907
+    },
+    {
+      "file": "mobile-l2-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-after10s-iframe-region.png",
+      "sha256": "d888864cef766a381cebc9a50413bb5265b1ac1f5f24dac78488b37ad23f0162",
+      "bytes": 392811
+    },
+    {
+      "file": "mobile-l2-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-after10s-raw-scene.jpg",
+      "sha256": "070e6acddfc6a3c44bc3e9b1475e6ca03b702280347daec0145d9b27ed90d411",
+      "bytes": 129829
+    },
+    {
+      "file": "mobile-l2-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-arrival-app.png",
+      "sha256": "d888864cef766a381cebc9a50413bb5265b1ac1f5f24dac78488b37ad23f0162",
+      "bytes": 392811
+    },
+    {
+      "file": "mobile-l2-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-l2-arrival-iframe-region.png",
+      "sha256": "bf309b13131bb47d5f90d5a728e99ad370db0950e391683ebf260fa17e38f73f",
+      "bytes": 392911
+    },
+    {
+      "file": "mobile-manual-reload-initial-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-manual-reload-initial-raw-scene.jpg",
+      "sha256": "9bbf9fac4aeef5f34f6a66404e141b6b386ade313030436203e809800176039c",
+      "bytes": 582278
+    },
+    {
+      "file": "mobile-room-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-room-after10s-app.png",
+      "sha256": "d888864cef766a381cebc9a50413bb5265b1ac1f5f24dac78488b37ad23f0162",
+      "bytes": 392811
+    },
+    {
+      "file": "mobile-room-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-room-after10s-iframe-region.png",
+      "sha256": "aee3b722f0ed22ab1bc91ff8e7bc56b0a543af95c79e4a7bcc00bf02c9862134",
+      "bytes": 392810
+    },
+    {
+      "file": "mobile-room-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-room-after10s-raw-scene.jpg",
+      "sha256": "32aee352bc983789684654c292d42da4b6eb75f7df60cb40502396201c093060",
+      "bytes": 129824
+    },
+    {
+      "file": "mobile-room-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-room-arrival-app.png",
+      "sha256": "c4fbf9a97f0d386e51d8ad35ead559419a35ce7d8a06295acc5e65c7c339e753",
+      "bytes": 392912
+    },
+    {
+      "file": "mobile-room-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-room-arrival-iframe-region.png",
+      "sha256": "1993aee140d46000353eeba2641e5da5748012c4743e31c291f8d97fde12ca44",
+      "bytes": 392904
+    },
+    {
+      "file": "mobile-tour-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-after10s-app.png",
+      "sha256": "3ba1313c8b7b1b7e81be34320455b21e7ab7c831a847190eeecbbffc08e6d082",
+      "bytes": 1680904
+    },
+    {
+      "file": "mobile-tour-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-after10s-iframe-region.png",
+      "sha256": "003e97166c3178ae425f7ae3b0d93ff737c27065ede980d8a1c25bae1ece4b7a",
+      "bytes": 1681222
+    },
+    {
+      "file": "mobile-tour-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-after10s-raw-scene.jpg",
+      "sha256": "3b42af0741c06c18f03bc33e057fc154121cae9b065af3a5370467a29e553f04",
+      "bytes": 366355
+    },
+    {
+      "file": "mobile-tour-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-arrival-app.png",
+      "sha256": "939f8015aaa4ea0f64889f599b6578250f30ef221fb034da971ff49336d0bd30",
+      "bytes": 1682853
+    },
+    {
+      "file": "mobile-tour-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-arrival-iframe-region.png",
+      "sha256": "4900f721f095113e086094769b6ca3a27c8c82d48ca578839147155aee0be6de",
+      "bytes": 1681950
+    },
+    {
+      "file": "mobile-tour-next-00.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-next-00.png",
+      "sha256": "66e3303b3bfcfdf4096d3dc6328e472d538064457b98e1f33b94ace6435793d8",
+      "bytes": 1682624
+    },
+    {
+      "file": "mobile-tour-next-01.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-next-01.png",
+      "sha256": "cc315c5adcd27ea8af5a952828624f9b7ef29d3d0dd6ed29cdf180eb83c8407e",
+      "bytes": 1687219
+    },
+    {
+      "file": "mobile-tour-next-02.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-next-02.png",
+      "sha256": "e42f76c7afe36dfde73427d70265fa76a5e04834dc9e1ef27e493d291c9d3b66",
+      "bytes": 1174943
+    },
+    {
+      "file": "mobile-tour-next-03.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-next-03.png",
+      "sha256": "018c0d71c780787c2c720a5391bdb86ec5343447b95d4ae83411a2151ec25a49",
+      "bytes": 1544616
+    },
+    {
+      "file": "mobile-tour-next-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-live/mobile-tour-next-after10s-raw-scene.jpg",
+      "sha256": "9a4a22a591ed1adf562c87d37ee17b37f2773e7544722cd3a9664deba2222c99",
+      "bytes": 677340
+    },
+    {
+      "file": "mobile-equipment-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-equipment-after10s-app.png",
+      "sha256": "52cdb0ac2ef1e96a6d54f9fd2a3e17b0a95bff1b8d7576d0c993e6b6ac43010f",
+      "bytes": 1632702
+    },
+    {
+      "file": "mobile-equipment-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-equipment-after10s-iframe-region.png",
+      "sha256": "52cdb0ac2ef1e96a6d54f9fd2a3e17b0a95bff1b8d7576d0c993e6b6ac43010f",
+      "bytes": 1632702
+    },
+    {
+      "file": "mobile-equipment-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-equipment-after10s-raw-scene.jpg",
+      "sha256": "68d843719229742bf77e97c4bc79a6dc03fae52223d46177b3cebff7e9ad7c31",
+      "bytes": 394934
+    },
+    {
+      "file": "mobile-equipment-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-equipment-arrival-app.png",
+      "sha256": "ec830884644c81b1e8fd049768bc05171f6020e4fbe130b719c80ccdceaa963f",
+      "bytes": 1632703
+    },
+    {
+      "file": "mobile-equipment-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-equipment-arrival-iframe-region.png",
+      "sha256": "52cdb0ac2ef1e96a6d54f9fd2a3e17b0a95bff1b8d7576d0c993e6b6ac43010f",
+      "bytes": 1632702
+    },
+    {
+      "file": "mobile-initial-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-initial-after10s-raw-scene.jpg",
+      "sha256": "9bbf9fac4aeef5f34f6a66404e141b6b386ade313030436203e809800176039c",
+      "bytes": 582278
+    },
+    {
+      "file": "mobile-l2-after-2d-return-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-after-2d-return-app.png",
+      "sha256": "4d0349bc1356aae9f82b2a0069c4c1010e4c3269f188abc28a5997f99b23d54f",
+      "bytes": 404990
+    },
+    {
+      "file": "mobile-l2-after-2d-return-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-after-2d-return-iframe-region.png",
+      "sha256": "4d0349bc1356aae9f82b2a0069c4c1010e4c3269f188abc28a5997f99b23d54f",
+      "bytes": 404990
+    },
+    {
+      "file": "mobile-l2-after-2d-return-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-after-2d-return-raw-scene.jpg",
+      "sha256": "070e6acddfc6a3c44bc3e9b1475e6ca03b702280347daec0145d9b27ed90d411",
+      "bytes": 129829
+    },
+    {
+      "file": "mobile-l2-after-manual-reload-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-after-manual-reload-app.png",
+      "sha256": "c02bd751ed19251bf5a14ef2773154b7e0ac540793eba7f1db754695ed0ebc0e",
+      "bytes": 392907
+    },
+    {
+      "file": "mobile-l2-after-manual-reload-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-after-manual-reload-iframe-region.png",
+      "sha256": "cd23a54f6f8e0aca3eb94fccbf7121bef7f8b11aaa88f6917ffa9288ef723c68",
+      "bytes": 392903
+    },
+    {
+      "file": "mobile-l2-after-manual-reload-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-after-manual-reload-raw-scene.jpg",
+      "sha256": "32aee352bc983789684654c292d42da4b6eb75f7df60cb40502396201c093060",
+      "bytes": 129824
+    },
+    {
+      "file": "mobile-l2-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-after10s-app.png",
+      "sha256": "d4c28d5c2167504dcdc66b5033f9025977dc8470643f405f55dc9d847604ae3d",
+      "bytes": 392907
+    },
+    {
+      "file": "mobile-l2-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-after10s-iframe-region.png",
+      "sha256": "c9a4c7992e2f73f0b0d8d42001866164fae96ed00fbafdc9e4a60b87ebb66b3b",
+      "bytes": 392890
+    },
+    {
+      "file": "mobile-l2-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-after10s-raw-scene.jpg",
+      "sha256": "070e6acddfc6a3c44bc3e9b1475e6ca03b702280347daec0145d9b27ed90d411",
+      "bytes": 129829
+    },
+    {
+      "file": "mobile-l2-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-arrival-app.png",
+      "sha256": "bf309b13131bb47d5f90d5a728e99ad370db0950e391683ebf260fa17e38f73f",
+      "bytes": 392911
+    },
+    {
+      "file": "mobile-l2-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-l2-arrival-iframe-region.png",
+      "sha256": "fcb655a3bac53aa856b01f6e6e3348a6b5f9cf090e3964c93b315764af45f736",
+      "bytes": 392875
+    },
+    {
+      "file": "mobile-manual-reload-initial-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-manual-reload-initial-raw-scene.jpg",
+      "sha256": "9bbf9fac4aeef5f34f6a66404e141b6b386ade313030436203e809800176039c",
+      "bytes": 582278
+    },
+    {
+      "file": "mobile-room-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-room-after10s-app.png",
+      "sha256": "d4c28d5c2167504dcdc66b5033f9025977dc8470643f405f55dc9d847604ae3d",
+      "bytes": 392907
+    },
+    {
+      "file": "mobile-room-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-room-after10s-iframe-region.png",
+      "sha256": "c9a4c7992e2f73f0b0d8d42001866164fae96ed00fbafdc9e4a60b87ebb66b3b",
+      "bytes": 392890
+    },
+    {
+      "file": "mobile-room-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-room-after10s-raw-scene.jpg",
+      "sha256": "32aee352bc983789684654c292d42da4b6eb75f7df60cb40502396201c093060",
+      "bytes": 129824
+    },
+    {
+      "file": "mobile-room-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-room-arrival-app.png",
+      "sha256": "c4fbf9a97f0d386e51d8ad35ead559419a35ce7d8a06295acc5e65c7c339e753",
+      "bytes": 392912
+    },
+    {
+      "file": "mobile-room-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-room-arrival-iframe-region.png",
+      "sha256": "1993aee140d46000353eeba2641e5da5748012c4743e31c291f8d97fde12ca44",
+      "bytes": 392904
+    },
+    {
+      "file": "mobile-tour-after10s-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-after10s-app.png",
+      "sha256": "1c0de99f9a0135d16758942f416b5337096ce6d291a1407f85ed090b5f66a00f",
+      "bytes": 1680887
+    },
+    {
+      "file": "mobile-tour-after10s-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-after10s-iframe-region.png",
+      "sha256": "003e97166c3178ae425f7ae3b0d93ff737c27065ede980d8a1c25bae1ece4b7a",
+      "bytes": 1681222
+    },
+    {
+      "file": "mobile-tour-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-after10s-raw-scene.jpg",
+      "sha256": "3b42af0741c06c18f03bc33e057fc154121cae9b065af3a5370467a29e553f04",
+      "bytes": 366355
+    },
+    {
+      "file": "mobile-tour-arrival-app.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-arrival-app.png",
+      "sha256": "a02157d1cc8d79f8f898e7eb0270416ee4234d3e939feef3f80187216fe18edc",
+      "bytes": 1682838
+    },
+    {
+      "file": "mobile-tour-arrival-iframe-region.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-arrival-iframe-region.png",
+      "sha256": "2ab5832fe6398b8923cfb576fd14b404ef5f0e1ec8fcdf03b22f432ac041c121",
+      "bytes": 1681937
+    },
+    {
+      "file": "mobile-tour-next-00.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-next-00.png",
+      "sha256": "d7275dd417fb76e67b62d69a83349a68621973196a9d64ffcb122f76300b1544",
+      "bytes": 1682637
+    },
+    {
+      "file": "mobile-tour-next-01.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-next-01.png",
+      "sha256": "0d1878d2acaf481dd4f0b516f5b9035df7872e5efd5589bb62ceffba630d763c",
+      "bytes": 1127081
+    },
+    {
+      "file": "mobile-tour-next-02.png",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-next-02.png",
+      "sha256": "26ddf1c2af9ae7b81e096da0805dddc5323ed76a96fd6326945d5e1c21747381",
+      "bytes": 1544697
+    },
+    {
+      "file": "mobile-tour-next-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-blank-candidate-mobile-trace/mobile-tour-next-after10s-raw-scene.jpg",
+      "sha256": "9a4a22a591ed1adf562c87d37ee17b37f2773e7544722cd3a9664deba2222c99",
+      "bytes": 677340
+    }
+  ]
+}

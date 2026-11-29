@@ -1,0 +1,89 @@
+{
+  "base": "https://connectlabs.navme.space",
+  "date": "2026-11-24",
+  "status": "live",
+  "renderDeploy": "dep-dc29boflk1mc73avhbbg",
+  "renderStatus": "live",
+  "productionFixtureBrowserChecks": {
+    "passed": 3,
+    "cases": [
+      "Recorded languages and correct shares",
+      "Missing-language empty state",
+      "Property and period filtering"
+    ],
+    "scope": "Actual production assets with isolated API fixtures; no production records modified."
+  },
+  "scope": "Management insights Viewing languages presentation only.",
+  "behavior": "Show recorded supported interface languages, exclude missing or invalid language rows from the chart and percentage denominator, and show a truthful empty state when no language selections were recorded.",
+  "preservation": {
+    "productionRecordsChanged": false,
+    "languageTrackingChanged": false,
+    "missingLanguagesBackfilled": false,
+    "countryChartBehaviorChanged": false,
+    "demoAnalyticsChanged": false,
+    "permissionsChanged": false
+  },
+  "checks": {
+    "browser": 24,
+    "build": "passed",
+    "formatting": "passed",
+    "cases": [
+      "Known languages remain visible and Unknown does not appear.",
+      "Language percentages use only recorded supported selections.",
+      "Unknown-only history shows no invented default language.",
+      "Property and activity-period filters update the recorded language rows.",
+      "Country Unknown remains supported and unchanged."
+    ]
+  },
+  "verificationScope": "Browser checks use isolated API fixtures. Production assets and behavior are verified after deployment.",
+  "routes": [
+    {
+      "route": "/admin",
+      "status": 200
+    },
+    {
+      "route": "/analytics",
+      "status": 200
+    },
+    {
+      "route": "/user-management",
+      "status": 200
+    },
+    {
+      "route": "/sections?section=enquiries",
+      "status": 200
+    },
+    {
+      "route": "/experience",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-BWABfIIf.js",
+      "sha256": "9128ae1c9f2308d021390465f701b5794b311d1c8cfb37ecbfe475a153083802",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "AdminApp-ClmAP-g_.js",
+      "sha256": "48d347cbfe73d09231d6677907e13cf8d5e83fe95c141b5795605902be5a1921",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-Xl4Tm2s-.js",
+      "sha256": "447823647f6732e41bb4b71703be05bea83558e1ef652dacb7d4fd577cd862e9",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-Be9e4CFc.css",
+      "sha256": "07d2d99656e751b4a66e9d9637fa3fec7f3a0369fb6d24129568f1fbe21eaec9",
+      "matchesTestedBuild": true
+    }
+  ],
+  "anonymousBrowser": {
+    "signInRequired": true,
+    "pageErrors": []
+  },
+  "releaseCommit": "d2b11aa6cae2aaef0ca67b850ac6e923726d401c",
+  "verifiedAt": "2026-11-23T19:37:52.202Z"
+}

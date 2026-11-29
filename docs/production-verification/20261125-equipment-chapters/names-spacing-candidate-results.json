@@ -1,0 +1,91 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "sourceCommit": "648c123c1d6f2c541bbcdb79fa4e910387714bb3",
+    "verifiedAt": "2026-11-25T14:43:01.704Z",
+    "errors": [],
+    "chapters": [
+      {
+        "heading": "L-1 · Core Lab",
+        "items": [
+          "Artec 3D Scanner",
+          "Bambu 3D Printer",
+          "Epilog Edge Laser Cutter",
+          "Kobalt Air Compressor",
+          "Mayku Replicator",
+          "Tormach CNC Milling Machine"
+        ],
+        "expectedSweep": "q8ag6mhmikk7hk0qqiparxf4a",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "q8ag6mhmikk7hk0qqiparxf4a",
+            "position": {
+              "x": -10.492822647094727,
+              "y": 1.4783031940460205,
+              "z": 3.5984950065612793
+            }
+          },
+          "current": {
+            "id": "q8ag6mhmikk7hk0qqiparxf4a",
+            "sid": "q8ag6mhmikk7hk0qqiparxf4a",
+            "uuid": "ea52851d5c3043cd8d166e0310d6d927"
+          }
+        }
+      }
+    ],
+    "visibleNames": [
+      "Bambu 3D Printer",
+      "Epilog Edge Laser Cutter",
+      "Mayku Replicator"
+    ],
+    "pass": true
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "sourceCommit": "648c123c1d6f2c541bbcdb79fa4e910387714bb3",
+    "verifiedAt": "2026-11-25T14:43:17.723Z",
+    "errors": [],
+    "chapters": [
+      {
+        "heading": "L-1 · Core Lab",
+        "items": [
+          "Artec 3D Scanner",
+          "Bambu 3D Printer",
+          "Epilog Edge Laser Cutter",
+          "Kobalt Air Compressor",
+          "Mayku Replicator",
+          "Tormach CNC Milling Machine"
+        ],
+        "expectedSweep": "q8ag6mhmikk7hk0qqiparxf4a",
+        "observed": {
+          "pose": {
+            "mode": "mode.inside",
+            "sweep": "q8ag6mhmikk7hk0qqiparxf4a",
+            "position": {
+              "x": -10.492822647094727,
+              "y": 1.4783031940460205,
+              "z": 3.5984950065612793
+            }
+          },
+          "current": {
+            "id": "q8ag6mhmikk7hk0qqiparxf4a",
+            "sid": "q8ag6mhmikk7hk0qqiparxf4a",
+            "uuid": "ea52851d5c3043cd8d166e0310d6d927"
+          }
+        }
+      }
+    ],
+    "visibleNames": [
+      "Bambu 3D Printer",
+      "Epilog Edge Laser Cutter"
+    ],
+    "pass": true
+  }
+]

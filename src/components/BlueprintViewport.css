@@ -1,0 +1,46 @@
+.admin-experience .workspace-stage[data-view="blueprint"] > .spaces-navigator {
+  bottom: var(--search-panel-bottom, 120px);
+}
+
+.admin-experience
+  .blueprint-workspace
+  > :is(.blueprint-inspector, .blueprint-review-list) {
+  max-height: max(0px, calc(100% - 58px - var(--search-panel-bottom, 120px)));
+}
+
+@media (max-width: 640px) {
+  .admin-experience
+    .workspace-stage[data-view="blueprint"]
+    > .spaces-navigator {
+    bottom: auto;
+    height: min(52dvh, 440px);
+    max-height: max(
+      0px,
+      calc(
+        100% - var(--admin-header-bottom, 76px) - 64px -
+          var(--search-panel-bottom, 120px)
+      )
+    );
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .admin-experience
+    .blueprint-workspace
+    > :is(.blueprint-inspector, .blueprint-review-list) {
+    bottom: var(--search-panel-bottom, 120px);
+    max-height: max(
+      0px,
+      min(49%, calc(100% - 52px - var(--search-panel-bottom, 120px)))
+    );
+  }
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .admin-experience
+    .workspace-stage[data-view="blueprint"]
+    > .spaces-navigator {
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}

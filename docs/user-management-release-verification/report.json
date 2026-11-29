@@ -1,0 +1,48 @@
+{
+  "base": "https://connectlabs.navme.space",
+  "verifiedAt": "2026-11-23T13:58:15.078Z",
+  "routes": [
+    {
+      "route": "/admin",
+      "status": 200
+    },
+    {
+      "route": "/user-management",
+      "status": 200
+    },
+    {
+      "route": "/analytics",
+      "status": 200
+    },
+    {
+      "route": "/sections?section=spaces",
+      "status": 200
+    },
+    {
+      "route": "/experience",
+      "status": 200
+    }
+  ],
+  "assets": {
+    "main": "/assets/index-DtLe46im.js",
+    "admin": "AdminApp-CaBGz6jM.js",
+    "userModule": "UserManagement-D68asplg.js",
+    "userModuleSha256": "89051fe6c1143e788295c9488f17a7a168542ed6b4f116156461106abbfe7dee",
+    "matchesTestedBuild": true
+  },
+  "browser": {
+    "anonymousLogin": true,
+    "pageErrors": []
+  },
+  "releaseCommit": "8e49884e566516887ae0ecbe37b866b6b517bb96",
+  "renderDeploy": "dep-dc24c7bbc2fs73f27hi0",
+  "renderStatus": "live",
+  "tests": {
+    "unit": 470,
+    "accountHandler": 15,
+    "sqlSuites": 21,
+    "browserDistinct": 28
+  },
+  "recordPreservation": "Existing owner property, space, scan, company, assignment, equipment and viewpoint checksums unchanged.",
+  "authIdentityCreated": false
+}

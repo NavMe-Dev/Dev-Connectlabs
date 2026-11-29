@@ -1,0 +1,310 @@
+.narrated-tour-player {
+  z-index: 38;
+  display: grid;
+  gap: 10px;
+  padding: 14px;
+  background: var(--surface-card, #fff9f2);
+}
+.narrated-tour-chapters {
+  display: grid;
+  gap: 6px;
+  font-size: 12px;
+}
+.narrated-tour-chapters > button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  min-height: 36px;
+  padding: 7px 9px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 9px;
+  background: var(--surface-page);
+  color: var(--text-primary);
+  cursor: pointer;
+  font: inherit;
+  text-align: start;
+}
+.narrated-tour-chapters > ol {
+  display: grid;
+  gap: 8px;
+  max-height: min(38dvh, 260px);
+  margin: 0;
+  padding: 8px 12px 8px 28px;
+  overflow: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: 9px;
+  background: var(--surface-card);
+}
+.narrated-tour-chapters ul {
+  margin: 4px 0 0;
+  padding-inline-start: 14px;
+}
+.narrated-tour-chapters li {
+  margin: 3px 0;
+}
+.narrated-tour-chapters li button {
+  border: 0;
+  padding: 3px 0;
+  text-align: start;
+  background: transparent;
+  color: var(--text-primary);
+  cursor: pointer;
+  font: inherit;
+}
+.narrated-tour-chapters li button[aria-current="step"] {
+  color: var(--brand-orange-ink);
+  font-weight: 700;
+}
+.narrated-tour-chapters li button:disabled {
+  color: var(--text-secondary);
+  cursor: default;
+}
+.narrated-tour-final-actions {
+  display: grid;
+  gap: 8px;
+}
+.narrated-tour-final-actions strong {
+  font-size: 16px;
+}
+.narrated-tour-final-actions p,
+.narrated-tour-final-actions small {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.narrated-tour-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.narrated-tour-heading > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.narrated-tour-heading small,
+.narrated-tour-heading strong {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.narrated-tour-heading small {
+  color: var(--brand-orange-ink, #d94d05);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.narrated-tour-heading strong {
+  margin-top: 3px;
+  font-size: 15px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.narrated-tour-heading .icon-button {
+  flex: 0 0 36px;
+  min-width: 36px;
+  min-height: 36px;
+}
+
+.narrated-tour-welcome p,
+.narrated-tour-description {
+  margin: 0 0 10px;
+  color: var(--text-secondary, #69747c);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.narrated-tour-welcome .narrated-tour-readiness {
+  margin: 8px 0 0;
+  font-size: 11px;
+}
+
+.narrated-tour-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+  font-size: 12px;
+}
+
+.narrated-tour-options > label,
+.narrated-tour-welcome > label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.narrated-tour-options > label:first-child,
+.narrated-tour-welcome > label {
+  grid-column: 1 / -1;
+}
+
+.narrated-tour-options .narrated-tour-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+  font-weight: 500;
+}
+
+.narrated-tour-check input {
+  accent-color: #f36b21;
+}
+.narrated-tour-options .narrated-tour-check input[type="checkbox"] {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  margin: 0;
+}
+
+.narrated-tour-options input[type="range"] {
+  width: 100%;
+  accent-color: #f36b21;
+}
+
+.narrated-tour-caption {
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #252a30;
+  color: white;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.narrated-tour-error {
+  margin: 0;
+  color: #a82d0b;
+  font-size: 12px;
+}
+
+.narrated-tour-pending {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid var(--border-subtle, #ddd);
+  border-radius: 8px;
+  background: var(--surface-card, #fff9f2);
+  color: var(--text-secondary, #69747c);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.narrated-tour-progress {
+  height: 4px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--border-subtle, #ddd);
+}
+
+.narrated-tour-progress span {
+  display: block;
+  height: 100%;
+  background: #f36b21;
+}
+
+.narrated-tour-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.narrated-tour-controls > .button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  gap: 6px;
+}
+
+.narrated-tour-controls > .icon-button {
+  flex: 0 0 44px;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.narrated-tour-explore {
+  min-height: 36px;
+  border: 0;
+  background: transparent;
+  color: var(--text-primary, #252a30);
+  font-weight: 600;
+}
+
+.narrated-tour-final-actions > button {
+  flex: 1;
+  min-height: 40px;
+  border: 1px solid var(--border-subtle, #ddd);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-primary, #252a30);
+  font-weight: 600;
+}
+
+.narrated-tour-missing {
+  color: var(--text-secondary, #69747c);
+  font-size: 11px;
+}
+
+.narrated-tour-missing ul {
+  margin: 6px 0 0;
+  padding-inline-start: 18px;
+}
+
+.narrated-tour-player[data-layout="phone"][data-started="true"][data-expanded="false"] {
+  gap: 6px;
+  padding: 7px 9px 9px;
+}
+
+.narrated-tour-player[data-layout="phone"][data-started="true"][data-expanded="false"]
+  .narrated-tour-heading
+  strong {
+  font-size: 12px;
+}
+
+.narrated-tour-player[data-layout="phone"][data-started="true"][data-expanded="false"]
+  .narrated-tour-caption {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  font-size: 11px;
+}
+
+@media (max-width: 480px) {
+  .narrated-tour-player {
+    padding: 10px;
+  }
+
+  .narrated-tour-player[data-layout="phone"][data-expanded="true"] {
+    max-height: min(70dvh, 560px) !important;
+    overflow-y: auto;
+  }
+
+  .narrated-tour-player[data-layout="phone"] .narrated-tour-heading {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    background: var(--surface-card, #fff9f2);
+  }
+
+  .narrated-tour-player[data-layout="phone"] .narrated-tour-controls {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+    padding-block: 6px;
+    background: var(--surface-card, #fff9f2);
+  }
+}

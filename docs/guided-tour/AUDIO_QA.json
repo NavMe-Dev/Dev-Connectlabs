@@ -1,0 +1,112 @@
+{
+  "checkedAt": "2026-11-26T10:55:39.148Z",
+  "engine": "mlx068-chatterbox4bit-cfg0-r12-vctk225226-v1",
+  "check": "Actual cached WAV files fetched from the dev server and decoded by Chrome Web Audio. This is a codec and duration check, not native-speaker approval.",
+  "results": [
+    {
+      "language": "en-US",
+      "profile": "female",
+      "durationMs": 9640,
+      "channels": 1,
+      "rms": 0.1435
+    },
+    {
+      "language": "en-US",
+      "profile": "male",
+      "durationMs": 8040,
+      "channels": 1,
+      "rms": 0.08665
+    },
+    {
+      "language": "es-US",
+      "profile": "female",
+      "durationMs": 15720,
+      "channels": 1,
+      "rms": 0.15481
+    },
+    {
+      "language": "es-US",
+      "profile": "male",
+      "durationMs": 15640,
+      "channels": 1,
+      "rms": 0.10271
+    },
+    {
+      "language": "fr-FR",
+      "profile": "female",
+      "durationMs": 14600,
+      "channels": 1,
+      "rms": 0.14458
+    },
+    {
+      "language": "fr-FR",
+      "profile": "male",
+      "durationMs": 14800,
+      "channels": 1,
+      "rms": 0.08044
+    },
+    {
+      "language": "ar",
+      "profile": "female",
+      "durationMs": 14520,
+      "channels": 1,
+      "rms": 0.17101
+    },
+    {
+      "language": "ar",
+      "profile": "male",
+      "durationMs": 15320,
+      "channels": 1,
+      "rms": 0.10076
+    },
+    {
+      "language": "zh-CN",
+      "profile": "female",
+      "durationMs": 13120,
+      "channels": 1,
+      "rms": 0.15728
+    },
+    {
+      "language": "zh-CN",
+      "profile": "male",
+      "durationMs": 16000,
+      "channels": 1,
+      "rms": 0.09937
+    },
+    {
+      "language": "ja-JP",
+      "profile": "female",
+      "durationMs": 11520,
+      "channels": 1,
+      "rms": 0.15768
+    },
+    {
+      "language": "ja-JP",
+      "profile": "male",
+      "durationMs": 12720,
+      "channels": 1,
+      "rms": 0.09173
+    },
+    {
+      "language": "pt-BR",
+      "profile": "female",
+      "durationMs": 14600,
+      "channels": 1,
+      "rms": 0.15308
+    },
+    {
+      "language": "pt-BR",
+      "profile": "male",
+      "durationMs": 15400,
+      "channels": 1,
+      "rms": 0.09328
+    }
+  ],
+  "cacheReuse": {
+    "language": "ar",
+    "profile": "female",
+    "requests": 2,
+    "reusedExistingFile": true,
+    "requestMilliseconds": [48, 3]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "workspaceId": "tea-d9dsalurnols73d3t4cg",
+  "serviceId": "srv-dbngu5qjnfac73cbkc10",
+  "url": "https://connectlabs.navme.space/experience",
+  "commit": {
+    "createdAt": "2026-11-25T07:47:23Z",
+    "id": "66c0e0a180a74cf108f50058b63963cdf5c2583c",
+    "message": "Repair multilingual UI, analytics definitions, and reception-first startup"
+  },
+  "createdAt": "2026-11-25T07:48:01.989073Z",
+  "finishedAt": "2026-11-25T07:48:25.945738Z",
+  "id": "dep-dc395ccs728c738odvt0",
+  "startedAt": "2026-11-25T07:48:01.987304Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-25T07:48:25.945913Z"
+}

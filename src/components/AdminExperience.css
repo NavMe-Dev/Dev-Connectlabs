@@ -1,0 +1,808 @@
+/* /editor owns a separate shell from PublicExperience. Its header is chrome
+   over the scene, never a flex row that subtracts from the viewer's height. */
+.connect-workspace.admin-experience {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.admin-experience > .connect-header {
+  position: absolute;
+  top: max(6px, env(safe-area-inset-top));
+  left: max(6px, env(safe-area-inset-left));
+  right: max(6px, env(safe-area-inset-right));
+  margin: 0;
+  z-index: 30;
+}
+
+.admin-experience .connect-identity {
+  padding: 0;
+  justify-self: start;
+}
+
+.admin-experience .connect-identity:focus-visible {
+  outline: 2px solid var(--brand-orange-ink);
+  outline-offset: 4px;
+  border-radius: var(--radius-control);
+}
+
+.admin-experience > .workspace-stage,
+.admin-experience .matterport-view,
+.admin-experience .matterport-view > .viewer-workspace,
+.admin-experience .matterport-view .viewer-frame,
+.admin-experience .matterport-view .viewer-frame > iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.admin-experience .matterport-view .viewer-frame > iframe {
+  display: block;
+}
+
+.admin-experience > .workspace-stage:fullscreen {
+  --admin-header-bottom: 0px;
+}
+
+.admin-experience .workspace-stage > .workspace-view-controls {
+  top: calc(var(--admin-header-bottom, 76px) + 12px);
+  inset-inline-start: auto;
+  inset-inline-end: max(16px, env(safe-area-inset-right));
+  z-index: 20;
+}
+
+.admin-experience .workspace-view-controls {
+  background: color-mix(
+    in srgb,
+    var(--surface-card) 85%,
+    var(--brand-orange-tint)
+  );
+}
+
+.admin-experience .blueprint-tools .blueprint-title {
+  order: -1;
+  margin-inline-start: 0;
+}
+
+.admin-experience .blueprint-tools .workspace-view-controls {
+  order: 1;
+  margin-inline-start: auto;
+}
+
+@media (max-width: 640px) {
+  .admin-experience .blueprint-tools .workspace-view-controls {
+    order: -2;
+    margin-inline-start: 0;
+  }
+}
+
+.admin-experience .workspace-view-controls button:focus-visible,
+.admin-experience .admin-room-details-launcher:focus-visible {
+  outline: 2px solid var(--brand-orange-ink);
+  outline-offset: -2px;
+}
+
+.admin-experience .admin-room-details-launcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  max-width: min(220px, 70vw);
+  padding: 6px 10px;
+  border-color: var(--brand-orange);
+  background: var(--surface-card);
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-experience .admin-room-details-launcher span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.admin-experience .admin-room-details-launcher svg {
+  flex: none;
+}
+
+.admin-experience .workspace-stage > .admin-room-details-launcher {
+  position: absolute;
+  z-index: 21;
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  box-shadow: var(--shadow-float);
+}
+
+.admin-experience[data-mobile-viewer="true"] > .connect-header {
+  display: grid;
+  grid-template:
+    "connectlabs navme" auto
+    "actions actions" auto /
+    minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 0;
+  gap: 4px 8px;
+  padding: 6px 10px;
+  background: var(--surface-card);
+  box-shadow: var(--shadow-card);
+}
+
+.admin-experience[data-mobile-viewer="true"] .connect-identity {
+  grid-area: connectlabs;
+}
+
+.admin-experience[data-mobile-viewer="true"] .connect-header > .actions {
+  grid-area: actions;
+  gap: 5px;
+  min-width: 0;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+
+.admin-experience[data-mobile-viewer="true"] .connect-header .theme-switcher {
+  flex: 0 1 auto;
+  gap: 5px;
+  min-width: 0;
+}
+
+.admin-experience[data-mobile-viewer="true"]
+  .connect-header
+  .language-selector {
+  flex: 0 1 auto;
+  min-width: 0;
+  height: 44px;
+}
+
+.admin-experience[data-mobile-viewer="true"]
+  .connect-header
+  .theme-switcher-button {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+}
+
+.admin-experience .admin-mobile-edit-slot {
+  min-width: 0;
+}
+
+.admin-experience .admin-mobile-edit-slot:empty {
+  display: none;
+}
+
+.admin-experience .admin-mobile-edit-slot .button {
+  min-height: 44px;
+  padding: 6px 9px;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.admin-experience[data-mobile-viewer="true"] .connect-header-account {
+  min-height: 44px;
+  max-width: 36%;
+  gap: 6px;
+  padding: 4px 8px 4px 5px;
+  font-weight: 750;
+}
+
+.admin-experience[data-mobile-viewer="true"] .connect-header-account-icon {
+  flex: none;
+}
+
+.admin-experience[data-mobile-viewer="true"] .connect-header-account-label {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-experience[data-mobile-viewer="true"]
+  .workspace-stage
+  > .workspace-view-controls {
+  top: calc(var(--admin-header-bottom, 98px) + 10px);
+  right: max(10px, env(safe-area-inset-right));
+  left: auto;
+}
+
+.admin-experience[data-mobile-viewer="true"]
+  .workspace-stage
+  > .workspace-view-controls
+  button {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.admin-experience[data-mobile-viewer="true"][data-spaces-open="true"]
+  .viewer-contact-dock {
+  visibility: hidden;
+}
+
+.admin-experience[data-mobile-viewer="true"]:not([data-tour-focused="true"])
+  .viewer-identity {
+  visibility: hidden;
+}
+
+/* Keep the Admin shortcut clear of the native Showcase footer. */
+.admin-experience[data-mobile-viewer="true"]
+  .viewer-workspace:has(.viewer-contact-dock) {
+  --admin-contact-dock-bottom: calc(64px + env(safe-area-inset-bottom));
+}
+
+.admin-experience[data-mobile-viewer="true"] {
+  --admin-contact-dock-bottom: calc(64px + env(safe-area-inset-bottom));
+}
+.admin-experience[data-mobile-viewer="true"][data-floor-view="2d"] {
+  --admin-contact-dock-bottom: calc(12px + env(safe-area-inset-bottom));
+}
+.admin-experience .reception-home > .viewer-contact-dock {
+  bottom: max(16px, env(safe-area-inset-bottom));
+}
+.admin-experience[data-mobile-viewer="true"]
+  .reception-home
+  > .viewer-contact-dock {
+  bottom: max(16px, env(safe-area-inset-bottom));
+}
+
+.admin-experience[data-mobile-viewer="true"] .viewer-contact-dock {
+  bottom: var(--admin-contact-dock-bottom);
+}
+
+.admin-experience[data-mobile-viewer="true"] .viewer-ask-craig {
+  --interaction-accent: var(--brand-orange-ink);
+  --interaction-tint: var(--brand-orange-tint);
+}
+
+.admin-experience[data-mobile-viewer="true"]
+  .viewer-frame:has(.viewer-contact-dock)
+  .connect-bottom-floating {
+  bottom: calc(var(--admin-contact-dock-bottom) + 56px);
+}
+
+.admin-experience[data-mobile-viewer="true"]
+  .viewer-frame:has(.viewer-contact-dock)
+  .occupancy-filter-empty {
+  bottom: calc(var(--admin-contact-dock-bottom) + 114px);
+}
+
+@media (orientation: portrait) {
+  .admin-experience[data-mobile-viewer="true"]
+    .viewer-workspace:has(.viewer-contact-dock)
+    .mobile-viewer-tools {
+    bottom: calc(
+      var(--admin-contact-dock-bottom) +
+        max(44px, var(--a11y-contact-dock-height, 44px)) + 8px
+    );
+  }
+}
+
+@media (orientation: landscape) {
+  .admin-experience[data-mobile-viewer="true"] .viewer-contact-dock {
+    right: 50%;
+    transform: translateX(50%);
+  }
+}
+
+.admin-experience .connect-header > .viewer-platform-brand-header {
+  position: static;
+  grid-area: navme;
+  justify-self: end;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  padding: 0;
+  gap: 5px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.admin-experience .connect-header .viewer-platform-brand-header img {
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+}
+
+.admin-experience .connect-header .viewer-platform-brand-divider {
+  display: none;
+}
+
+.admin-experience .connect-header .viewer-platform-brand-copy {
+  min-width: 0;
+  gap: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 700px) and (orientation: landscape) {
+  .admin-experience[data-mobile-viewer="true"] > .connect-header {
+    grid-template:
+      "connectlabs actions navme" auto / minmax(0, 1fr)
+      auto minmax(0, 1fr);
+  }
+}
+
+.admin-experience .matterport-view .viewer-toolbar {
+  top: calc(var(--admin-header-bottom, 76px) + 12px);
+  right: max(12px, env(safe-area-inset-right));
+  z-index: 20;
+}
+
+.admin-experience[data-mobile-viewer="true"] .matterport-view .viewer-toolbar {
+  right: auto;
+  left: max(10px, env(safe-area-inset-left));
+}
+
+.admin-experience > :is(.connect-error, .workspace-view-notice) {
+  top: calc(var(--admin-header-bottom, 76px) + 76px);
+}
+
+/* The blueprint keeps its existing framed toolbar below the floating header. */
+.admin-experience
+  .workspace-stage[data-view="blueprint"]
+  > .workspace-view:not(.matterport-view) {
+  padding-top: calc(var(--admin-header-bottom, 76px) + 12px);
+}
+
+@media (min-width: 641px) {
+  .admin-experience .spaces-navigator {
+    top: calc(var(--admin-header-bottom, 76px) + 68px);
+  }
+  .admin-experience[data-mobile-viewer="false"]
+    .workspace-stage[data-view="3d"]
+    > .spaces-navigator {
+    bottom: var(--search-panel-bottom, 72px);
+  }
+  /* Keep the pin's details reachable alongside the desktop equipment list. */
+  .admin-experience[data-mobile-viewer="false"]
+    .workspace-stage[data-navigator-open="true"]
+    .equipment-info-card {
+    inset: calc(var(--admin-header-bottom, 76px) + 12px) 24px auto auto !important;
+    width: min(336px, calc(100% - 412px));
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-experience
+    .workspace-stage[data-view="blueprint"]
+    > .workspace-view:not(.matterport-view) {
+    padding-top: calc(var(--admin-header-bottom, 76px) + 6px);
+  }
+}
+
+/* Capture is an overlay, not a flex row behind the full-viewport iframe.
+   Leave the remaining scene uncovered so the owner can walk freely. */
+.admin-experience .room-viewpoint-capture {
+  position: absolute;
+  z-index: 22;
+  top: calc(var(--admin-header-bottom, 76px) + 68px);
+  right: max(12px, env(safe-area-inset-right));
+  width: min(380px, calc(100% - 24px));
+  max-height: min(
+    48dvh,
+    calc(100dvh - var(--admin-header-bottom, 76px) - 170px)
+  );
+  padding: 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  background: var(--surface-card);
+  color: var(--text-primary);
+  box-shadow: 0 8px 28px rgb(0 0 0 / 16%);
+  overscroll-behavior: contain;
+}
+.admin-experience .room-viewpoint-capture > :is(strong, span, p) {
+  width: 100%;
+  margin: 0;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.admin-experience .room-viewpoint-capture [role="alert"] {
+  border-inline-start: 3px solid var(--brand-orange);
+  padding-inline-start: 8px;
+}
+.admin-experience .room-viewpoint-capture button {
+  min-height: 44px;
+}
+.admin-experience .room-viewpoint-capture button:focus-visible {
+  outline: 2px solid var(--brand-orange-ink);
+  outline-offset: 2px;
+}
+.admin-experience .viewer-workspace > .notice {
+  top: calc(var(--admin-header-bottom, 76px) + 68px);
+  right: max(12px, env(safe-area-inset-right));
+  left: auto;
+  z-index: 22;
+  max-width: min(380px, calc(100% - 24px));
+}
+.admin-experience .viewer-workspace > .notice button {
+  min-height: 44px;
+}
+
+.workspace-view.matterport-view {
+  isolation: isolate;
+  z-index: 0;
+}
+.workspace-view.matterport-view[data-inactive="true"][data-background-loading="true"] {
+  visibility: visible;
+}
+.workspace-stage > .workspace-view:not(.matterport-view) {
+  z-index: 1;
+}
+
+/* Shared Experience controls live outside both retained viewing surfaces. */
+.admin-experience .admin-footer-host {
+  position: absolute;
+  inset: 0;
+  z-index: 22;
+  pointer-events: none;
+}
+.admin-experience
+  .admin-footer-host
+  :is(.viewer-control-dock, .viewer-contact-dock) {
+  pointer-events: auto;
+}
+.admin-experience .admin-footer-host .viewer-control-dock {
+  --discovery-focus: var(--brand-orange-ink);
+  --discovery-hover: var(--brand-orange-tint);
+}
+.admin-experience[data-floor-view="2d"]
+  .admin-footer-host
+  .viewer-control-dock:not([data-mobile-rail="true"]) {
+  bottom: calc(12px + env(safe-area-inset-bottom));
+}
+.admin-experience
+  .workspace-stage[data-view="blueprint"]
+  > .workspace-view:not(.matterport-view) {
+  padding-bottom: calc(84px + env(safe-area-inset-bottom));
+}
+.admin-experience[data-spaces-open="true"] .viewer-navigation-controls,
+.admin-experience[data-admin-panel-open="true"] .viewer-navigation-controls {
+  visibility: hidden;
+  pointer-events: none;
+}
+.admin-experience .viewer-navigation-controls {
+  inset-inline-start: auto;
+  inset-inline-end: max(16px, env(safe-area-inset-right));
+}
+.admin-experience[data-reception-home="true"] > .connect-header,
+.admin-experience[data-arrival="true"] > .connect-header {
+  z-index: 41;
+}
+.admin-experience[data-reception-home="true"] > .workspace-stage,
+.admin-experience[data-arrival="true"] > .workspace-stage {
+  visibility: hidden;
+}
+.admin-experience :is(.reception-home, .cinematic-arrival) {
+  --experience-header-bottom: var(--admin-header-bottom, 76px);
+}
+.admin-experience .admin-home-action {
+  min-height: 44px;
+  gap: 6px;
+}
+.admin-experience .admin-global-search {
+  min-height: 0;
+  margin: 0;
+  display: contents;
+}
+.admin-experience .admin-global-search .global-experience-search {
+  order: 0;
+  margin-block: 0;
+  min-height: 44px;
+}
+.admin-experience .admin-global-search .global-search-summary {
+  order: 2;
+}
+.admin-experience .admin-global-search .global-search-results {
+  order: 3;
+  flex: 0 1 auto;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.admin-experience
+  .spaces-navigator[data-global-search-active="true"]
+  > :not(header):not(.admin-global-search) {
+  display: none;
+}
+.admin-experience
+  .spaces-navigator[data-global-search-active="true"]
+  .admin-global-search {
+  display: contents;
+}
+
+.admin-experience
+  .spaces-navigator[data-global-search-active="true"]
+  > .admin-space-search-tabs {
+  display: grid !important;
+  flex: none;
+}
+
+/* Admin uses the same discovery console geometry as Experience. The owner
+   actions remain in each result, but the panel no longer falls back to the
+   legacy left-side navigator. */
+.admin-experience {
+  --discovery-panel-width: clamp(400px, 32vw, 480px);
+}
+
+.admin-experience .admin-experience-discovery {
+  top: calc(var(--admin-header-bottom, 76px) + 10px);
+  right: auto;
+  bottom: var(--search-panel-bottom, 88px);
+  left: auto;
+  inset-inline-start: auto;
+  inset-inline-end: 16px;
+  width: var(--discovery-panel-width);
+  max-width: calc(100% - 32px);
+  height: fit-content;
+  max-height: calc(
+    100dvh - var(--admin-header-bottom, 76px) -
+      var(--search-panel-bottom, 88px) - 20px
+  );
+  gap: 6px;
+  padding: 14px;
+  border-radius: 20px;
+  color: var(--text-primary);
+  background: var(--surface-card);
+  transform: translate3d(18px, 0, 0);
+}
+
+.admin-experience .admin-experience-discovery[data-open="true"] {
+  transform: translate3d(0, 0, 0);
+}
+
+@media (min-width: 901px) {
+  .admin-experience[data-floor-view="2d"] {
+    --admin-discovery-top: calc(var(--admin-plan-tools-bottom, 220px) + 10px);
+  }
+
+  .admin-experience[data-floor-view="2d"][data-spaces-open="true"]
+    .workspace-stage[data-view="blueprint"]
+    > .spaces-navigator.admin-experience-discovery {
+    top: var(--admin-discovery-top);
+    max-height: calc(
+      100dvh - var(--admin-discovery-top) - var(--search-panel-bottom, 88px) -
+        10px
+    );
+  }
+}
+
+.admin-experience .admin-experience-discovery > header {
+  position: static;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.admin-experience .admin-experience-discovery > header > div {
+  display: none;
+}
+
+.admin-experience
+  .admin-experience-discovery
+  > header
+  .experience-spaces-close {
+  position: absolute;
+  top: 14px;
+  inset-inline-end: 14px;
+  z-index: 2;
+}
+
+.admin-experience .admin-experience-discovery .spaces-navigator-search {
+  display: none;
+}
+
+.admin-experience
+  .admin-experience-discovery
+  .admin-space-search-tabs.spaces-navigator-filters {
+  order: 1;
+  margin-inline-end: 38px;
+  padding: 2px;
+}
+
+.admin-experience .admin-experience-discovery .visitor-space-search {
+  order: 2;
+  margin: 0;
+}
+
+.admin-experience .admin-experience-discovery .admin-space-results-toolbar {
+  order: 3;
+  min-height: 28px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text-primary);
+}
+
+.admin-experience .admin-experience-discovery .spaces-navigator-list-heading {
+  display: none;
+}
+
+.admin-experience .admin-experience-discovery .spaces-navigator-content {
+  order: 4;
+  flex: 0 1 auto;
+  min-height: 0;
+  padding-inline-end: 6px;
+}
+
+.admin-experience .admin-experience-discovery .spaces-navigator-list {
+  display: grid;
+  flex: none;
+  gap: 6px;
+  padding: 0;
+}
+
+.admin-experience .admin-experience-discovery .spaces-navigator-list > li {
+  min-width: 0;
+  margin: 0;
+}
+
+.admin-experience .admin-experience-discovery .spaces-navigator-room {
+  min-height: 56px;
+  padding: 8px 44px 8px 10px;
+}
+
+.admin-experience .admin-experience-discovery .compact-space-row-room {
+  display: block;
+  min-width: 0;
+  flex: 0 1 auto;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-experience .admin-experience-discovery .compact-space-row-trailing {
+  flex: 0 0 15px;
+  overflow: visible;
+}
+
+.admin-experience .admin-experience-discovery .spaces-navigator-actions {
+  top: 10px;
+  inset-inline-end: 6px;
+}
+
+.admin-experience[data-spaces-open="true"]
+  .workspace-stage
+  > .workspace-view-controls {
+  inset-inline-end: calc(var(--discovery-panel-width) + 28px);
+}
+
+@media (min-width: 641px) {
+  .admin-experience[data-mobile-viewer="false"][data-spaces-open="true"]
+    .workspace-stage[data-navigator-open="true"]
+    .equipment-info-card {
+    inset: calc(var(--admin-header-bottom, 76px) + 12px)
+      calc(var(--discovery-panel-width) + 28px) auto auto !important;
+    width: min(
+      336px,
+      calc(100% - var(--discovery-panel-width) - 64px)
+    ) !important;
+  }
+}
+
+@media (min-width: 1920px) and (min-height: 900px) {
+  .admin-experience {
+    --discovery-panel-width: clamp(620px, 28vw, 780px);
+  }
+
+  .admin-experience .admin-experience-discovery {
+    padding: 14px;
+  }
+
+  .admin-experience .admin-experience-discovery .spaces-navigator-list,
+  .admin-experience
+    .admin-experience-discovery
+    .spaces-navigator-equipment-results
+    .native-equipment-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .admin-experience .admin-home-action {
+    width: 44px;
+    min-width: 44px;
+    padding: 6px;
+  }
+  .admin-experience .admin-home-action > span {
+    display: none;
+  }
+  .admin-experience[data-mobile-viewer="true"] .connect-header > .actions {
+    flex-wrap: wrap;
+  }
+  .admin-experience
+    .admin-footer-host
+    .viewer-control-dock:not([data-mobile-rail="true"]) {
+    max-width: calc(100% - 24px);
+  }
+
+  .admin-experience .admin-experience-discovery {
+    top: calc(var(--admin-header-bottom, 76px) + 10px);
+    right: auto;
+    bottom: max(10px, env(safe-area-inset-bottom));
+    left: auto;
+    inset-inline-start: 10px;
+    inset-inline-end: 10px;
+    width: auto;
+    max-width: none;
+    height: auto;
+    max-height: none;
+    padding: 16px;
+  }
+
+  .admin-experience[data-spaces-open="true"]
+    .workspace-stage
+    > .workspace-view-controls {
+    visibility: hidden;
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-experience[data-mobile-viewer="true"] .admin-mobile-edit-slot .button,
+  .admin-experience[data-mobile-viewer="true"] .connect-header-account {
+    flex: 0 0 44px;
+    width: 44px;
+    min-width: 44px;
+    max-width: 44px;
+    padding: 5px;
+  }
+
+  .admin-experience[data-mobile-viewer="true"] .admin-mobile-edit-slot .button {
+    display: grid;
+    place-items: center;
+  }
+
+  .admin-experience[data-mobile-viewer="true"]
+    :is(.admin-edit-label, .connect-header-account-label) {
+    display: none;
+  }
+}
+
+@media (orientation: portrait) {
+  .admin-experience[data-mobile-viewer="true"][data-floor-view="2d"]
+    .admin-footer-host
+    .mobile-viewer-tools {
+    bottom: calc(160px + env(safe-area-inset-bottom));
+  }
+}
+
+@media (orientation: landscape) and (max-height: 599px) {
+  .admin-experience[data-mobile-viewer="true"]
+    .spaces-navigator:has(.admin-global-search) {
+    display: flex;
+    flex-direction: column;
+    width: min(440px, calc(100% - 16px));
+  }
+  .admin-experience[data-mobile-viewer="true"]
+    .spaces-navigator:has(.admin-global-search)
+    > header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .admin-experience[data-mobile-viewer="true"]
+    .spaces-navigator:has(.admin-global-search)
+    > header
+    > div {
+    display: block;
+  }
+  .admin-experience[data-mobile-viewer="true"]
+    .spaces-navigator
+    .admin-global-search {
+    flex-shrink: 0;
+  }
+  .admin-experience[data-mobile-viewer="true"]
+    .spaces-navigator[data-global-search-active="true"]
+    .admin-global-search {
+    flex: 1;
+  }
+}

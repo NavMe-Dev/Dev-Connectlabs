@@ -1,0 +1,27 @@
+{
+  "source_commit": "e51a32a3ed98804fa7941f96f19469c91cee7629",
+  "checked_at": "2026-11-25T10:35:30.572957+00:00",
+  "unit_tests": {
+    "passed": 511,
+    "files": 62
+  },
+  "browser_tests": {
+    "startTime": "2026-11-25T10:33:29.632Z",
+    "duration": 56475.959,
+    "expected": 27,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "typescript": "passed",
+  "production_build": "passed",
+  "formatting": "passed",
+  "diff_check": "passed",
+  "suites": [
+    "lazy-map-navigation",
+    "floorplan-navigation",
+    "tracker-regression",
+    "desktop-icon-controls"
+  ],
+  "candidate_real_provider": "passed on desktop, phone and phone landscape; no backend mutations"
+}

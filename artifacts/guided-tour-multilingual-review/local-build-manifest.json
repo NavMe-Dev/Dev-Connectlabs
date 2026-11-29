@@ -1,0 +1,739 @@
+{
+  "status": "local-release-branch-build-verified",
+  "baseGitCommit": "bd0093ac470823fd801993b9f1b7bebbba199622",
+  "baseCommitContainsWorkingChanges": true,
+  "deployedFiles": [
+    {
+      "path": "dist/.vite/manifest.json",
+      "sha256": "2ea8d25119e0bc9b3ca50f13656787108ec27b3c2a013c14b5c26cdf1fc0741b"
+    },
+    {
+      "path": "dist/404.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/admin/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/analytics/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/assets/AccessibilityCenter-D2ReQELQ.js",
+      "sha256": "ce79032274f5bd29d73a3e5d0004cad86742448068761dcf9b742076443357f1"
+    },
+    {
+      "path": "dist/assets/AccessibilityCenter-pZ9jJp9t.js",
+      "sha256": "ce79032274f5bd29d73a3e5d0004cad86742448068761dcf9b742076443357f1"
+    },
+    {
+      "path": "dist/assets/AccessibilityOptions-B2Td1xzY.js",
+      "sha256": "be6c8e289a659fb10badffcec414c7dea450d59172f2c2d38149797623b01df0"
+    },
+    {
+      "path": "dist/assets/AdminApp-DMxbJrTw.css",
+      "sha256": "016ab7e2dc6b36960a5042d2b18c6c34e9f58eff5bc8e27a86758befb6975bf6"
+    },
+    {
+      "path": "dist/assets/AdminApp-rw0N0krY.js",
+      "sha256": "9c57ed1d7f240d2a88b57085d5aae3afd6ab4ac13b74ba115b6bf9390e9c4130"
+    },
+    {
+      "path": "dist/assets/AnalyticsAccessPage-D2CdhBmS.css",
+      "sha256": "6108b04fb07ba0ff2c1a87bcb2b0be3d5079c08e15dddc78ccda3dc0ede3de34"
+    },
+    {
+      "path": "dist/assets/AnalyticsAccessPage-Dz12w-R3.js",
+      "sha256": "b52bacaf15f75fafdcc41e9e590376bb39a0d37568eb326816feca9aa78dcf8d"
+    },
+    {
+      "path": "dist/assets/Building3DViewer-CwbGa8Ce.js",
+      "sha256": "284edc65a390bdb3ae1071b0adf419b2bb4f9cd827335e4833014f77d8597dd3"
+    },
+    {
+      "path": "dist/assets/CharlotteFlyover-DqsO4dWm.js",
+      "sha256": "a4c951337877eee75c603efa99047fb7b0b5ef727758aa75130fbd73362ebe78"
+    },
+    {
+      "path": "dist/assets/CharlotteFlyover-qvkd0SPb.css",
+      "sha256": "280f62458bee97adaab9c817e977cc89e02cc34d07a3107ba4a545c17c41976d"
+    },
+    {
+      "path": "dist/assets/CinematicArrival-CnYYyTxi.js",
+      "sha256": "04b2ab9517bea0613f9e52db7a403b9f64ba51c569c6731c3f09d95254f67671"
+    },
+    {
+      "path": "dist/assets/CinematicArrival-lwX4L46O.css",
+      "sha256": "b1a810cb0815111c25152cf646240e025e39cdd59a56dddea40625bf4d6427ce"
+    },
+    {
+      "path": "dist/assets/ClientAnalytics-BQF0Rz0P.js",
+      "sha256": "1cc5017c247014a2d95ae03b49d24450783412c5c6641d9b873d1434a97ebc6a"
+    },
+    {
+      "path": "dist/assets/ClientAnalytics-JGLZopqr.css",
+      "sha256": "7a10ef2f4c32a5d3b99216afb62227e768e81072f86008a9fa8c162052828826"
+    },
+    {
+      "path": "dist/assets/ClientVisitorAnalytics-DP9tPi9w.js",
+      "sha256": "c150885a12a36e19ab16a7ec53da2862e59ef62d1388fcfba93456eea338f6e8"
+    },
+    {
+      "path": "dist/assets/Connect_Labs_by_Wexford_-_Orange-BQcurG4z.webp",
+      "sha256": "d334113239b0f1d67e4fcf80ffcf579756f7cf4685d5bfaa60027d864d2a4d6f"
+    },
+    {
+      "path": "dist/assets/DemoAnalytics-DQhSfkd_.js",
+      "sha256": "4c2d340c5495e6cfe43b294e99414c626ca28e94ff8d4af9898b04837758170d"
+    },
+    {
+      "path": "dist/assets/DemoAnalytics-pSrMAdpe.css",
+      "sha256": "1fc4cc5194b22b57abd78134906cd8e70e644490e95c6648b0d618a1c560ff56"
+    },
+    {
+      "path": "dist/assets/Dialog-Y1ykJhz7.js",
+      "sha256": "96a54920933390c82c315fb4f9f04e9dfd674b3fd62afd85f7f3a3bc59c16126"
+    },
+    {
+      "path": "dist/assets/DraftGuidedTourPlayer-CH31Emg6.css",
+      "sha256": "d20bfefd1e47834c38bcacc601f797530b77288db42a200cd7e04d2f30987094"
+    },
+    {
+      "path": "dist/assets/DraftGuidedTourPlayer-CqcIIHeA.js",
+      "sha256": "90873b70d85cb2ced166f3732d400c0ce401b7a1d63dc14e1ed9f97ce82cde86"
+    },
+    {
+      "path": "dist/assets/DraftGuidedTourPlayer-DNHtL-Pk.js",
+      "sha256": "d1d3a2b6df7ab4ad6dc9dd5839f0dd57a70890ed05c329421822623144aff547"
+    },
+    {
+      "path": "dist/assets/DraftGuidedTourPlayer-NWio0DLC.js",
+      "sha256": "1438cbab1fad412a134f36ab0734e526026ecffecf5186e76d54934487096080"
+    },
+    {
+      "path": "dist/assets/EarthGlobe-3YTNZXBL.js",
+      "sha256": "4d7ce7bec758a78612b34c089367cf42a0f788f44102dccdfdd659dffbc81732"
+    },
+    {
+      "path": "dist/assets/GLTFLoader-Cb5OHE5p.js",
+      "sha256": "808fed553c845ddff892474452ddbc6f3a60ed3758164c46694d3db869d223ff"
+    },
+    {
+      "path": "dist/assets/GooglePhotorealistic3DMap-CeE8saJp.js",
+      "sha256": "769a60829106a479f19727fb972c7cb8bc93f32fac99ef5510a4c911fdc246f3"
+    },
+    {
+      "path": "dist/assets/GuidedTours-BHX12qcX.js",
+      "sha256": "4c5512868f0145d0fb1c4aa80fb523e97a6d876052c4a51b4409f400e338d278"
+    },
+    {
+      "path": "dist/assets/GuidedTours-C6iHwvEB.js",
+      "sha256": "2925a1c995a014bfcfa5232acb9b959640cb7b87d114299b7b7d7fb21241f3c9"
+    },
+    {
+      "path": "dist/assets/GuidedTours-DuwWj8Mv.js",
+      "sha256": "7cb07e97f507aa7286f99af57eb06c21040d61eb54372872396138afb5c51083"
+    },
+    {
+      "path": "dist/assets/GuidedTours-VMSWDY0g.css",
+      "sha256": "5a4a5794fc899bc35f1224b95e91af7361febadaf9180f3dc240dabf14920833"
+    },
+    {
+      "path": "dist/assets/ManagedWorkspace-B2cttHuG.js",
+      "sha256": "f70081ad026640a92c8f1e4fde91d4163c1ad796b2c12b45bc388bdf2fe294a0"
+    },
+    {
+      "path": "dist/assets/ManagedWorkspace-DULfsgDP.css",
+      "sha256": "040881a1e3ba7707729592ffb88cc6c61f8f53893b62614b7b0871823442b8ea"
+    },
+    {
+      "path": "dist/assets/MasterData-DbWbdO0K.css",
+      "sha256": "e9237c1517918d9128436902426b2b6c9e5eebb82bb329a433b169c0cd13337f"
+    },
+    {
+      "path": "dist/assets/MasterData-DfZ5RjRu.js",
+      "sha256": "82ad795c2df859e0f0600e6540d054d5eb431af235d7d6e606560c35ffd266d7"
+    },
+    {
+      "path": "dist/assets/MatterportViewer-9ieQWCtj.js",
+      "sha256": "cbf5e88124e96f7c9128823c229a838111cba49e49c030849f1e7ec7ca6e21ce"
+    },
+    {
+      "path": "dist/assets/MatterportViewer-CSyPAVva.css",
+      "sha256": "01842f74c0261914b2cd9c80a4047f8e8868d219edc152e5e969fc529ce692d2"
+    },
+    {
+      "path": "dist/assets/OrbitControls-DVf70a7w.js",
+      "sha256": "16d84c5125c6e78a4f8a3e852fb18524530ee4ebbead9c3ea309a1edb743f012"
+    },
+    {
+      "path": "dist/assets/PublicExperience-COn5bbN3.js",
+      "sha256": "b2d6032f6d7a914e6251edd68293e58cb7599b93b07cb09dc6d952b606f48d17"
+    },
+    {
+      "path": "dist/assets/PublicExperience-CpDAAMdX.css",
+      "sha256": "b6d93e172fc103b4e4428f3371e354e67a5e69c80766983c96737aec96550bfe"
+    },
+    {
+      "path": "dist/assets/PublicFloorplan-B933dq8m.css",
+      "sha256": "4931ea6cb97f4859c3a8558506e928c72ed59e2b0609d4029005607c8926b74a"
+    },
+    {
+      "path": "dist/assets/PublicFloorplan-CeUoyD-h.js",
+      "sha256": "1d43a8153f939de0189ef30a1d5010faac1d39cebe9c8eee9a226f8e003b6919"
+    },
+    {
+      "path": "dist/assets/PublishedGuidedTourPlayer-0Fy1ZhCD.js",
+      "sha256": "1e5e6d4c9487cf097c3bd160f172e5616f57222d82cc8c90c7fcedbfd2b0f2c0"
+    },
+    {
+      "path": "dist/assets/PublishedGuidedTourPlayer-B8RzVaj9.css",
+      "sha256": "9ed346f3e56a76ab9035022ac304a66f92c9010c425548a88430256385d131d8"
+    },
+    {
+      "path": "dist/assets/PublishedGuidedTourPlayer-BFgImBvd.js",
+      "sha256": "cb5cb05df4a4a3e9be3ad489e7f90c3bb8b8a3559f97738204765527147eaa74"
+    },
+    {
+      "path": "dist/assets/PublishedGuidedTourPlayer-DwZ-0RK-.js",
+      "sha256": "350194b9e82853aaecb11557b9cb1c69bac8460299e9ede6d74ded7b5d22f215"
+    },
+    {
+      "path": "dist/assets/Publishing-CHYvmiqN.js",
+      "sha256": "cf144e79ccc841e1845e4b4f74bcda3a8178f10fe578b5676a2b211427faa1d4"
+    },
+    {
+      "path": "dist/assets/SpaceAnalytics-CaGun_06.js",
+      "sha256": "370cba5ff34b3cb0b64bd0040ea7d5f8d6a51345ef6a6a487f9d0ed148529d8a"
+    },
+    {
+      "path": "dist/assets/SpaceAnalytics-Dl4RFIyB.css",
+      "sha256": "fd8488246a503415e72c34aa405c28ff48dd8ca92d7108a4775f430f8310f38a"
+    },
+    {
+      "path": "dist/assets/SpaceAssistant-B5aL3AQ1.js",
+      "sha256": "f9aba49125da6866ed57088cd349b1f9281086c0be691932f744d6cf416b95d0"
+    },
+    {
+      "path": "dist/assets/TourFocus-DDDg1-wA.js",
+      "sha256": "465e547e717106952a193aa5f93ae24c2aa1849304d2ddd74e21889fa256c33e"
+    },
+    {
+      "path": "dist/assets/TourFocus-DKI7_QfU.css",
+      "sha256": "93063ddd148af64ecf575086d1cd4a78a58092cdd9d6db3ddcb17a6995b3356e"
+    },
+    {
+      "path": "dist/assets/TourPreviewPlayer-B51t3rqG.css",
+      "sha256": "b5ad80e4cfe9af28a79ff2837df1fc4ae8a41ff16b4515ec65ac7a95dbc33e91"
+    },
+    {
+      "path": "dist/assets/TourPreviewPlayer-C3xCwF3o.js",
+      "sha256": "5750c589dd110f483cf187f2cd479807a6fe1f4bf0e338dc6f69eca1f54dd376"
+    },
+    {
+      "path": "dist/assets/TourPreviewPlayer-COdUQQsY.js",
+      "sha256": "c189981fb58e9be21179eab93205c843606adaa1521516fe7fa02484270343a4"
+    },
+    {
+      "path": "dist/assets/TourPreviewPlayer-DYLu2nlm.js",
+      "sha256": "324efccb69c5a112cbdfb70f87c79ad0c45d3728e4f53d2aa4e4b189b426a3f5"
+    },
+    {
+      "path": "dist/assets/UnifiedWorkspace-B2MHPpN7.css",
+      "sha256": "b3f719efd73b2a15062d18ef63511707e6d5571f57a46dfe3fe2455025c90c18"
+    },
+    {
+      "path": "dist/assets/UnifiedWorkspace-DKK9E9oH.js",
+      "sha256": "442140b4fccd64e97b8e64f6084f2f9a845a66947a56b31c53ba694e7f3f3f59"
+    },
+    {
+      "path": "dist/assets/UserManagement-B1iTHtTn.js",
+      "sha256": "2e4f61b830e3a08388d5b7caca87723c0d0b020c6462f051621aa198ce86508c"
+    },
+    {
+      "path": "dist/assets/UserManagement-DfW9pyVi.css",
+      "sha256": "d3f52181b21445e0f28a46cdb4f6bb7536982e949f601708916f905be28f1702"
+    },
+    {
+      "path": "dist/assets/ViewerPlatformBrand-CqiCBusM.js",
+      "sha256": "0c86e19b0aef92e2da4bfa98bce63d081a01676a28c67147fb0e9d66d0433ebf"
+    },
+    {
+      "path": "dist/assets/ViewerPlatformBrand-D-cUEKPY.css",
+      "sha256": "314ca58e342447e8dcdd64143b1f65764e98e8584dd7774af7bc26c34777504c"
+    },
+    {
+      "path": "dist/assets/account-session-DDHSW_md.js",
+      "sha256": "81c2db6ede4b0cd27c54b8837299c361dd4850c854e331ca83934d344ac7cff7"
+    },
+    {
+      "path": "dist/assets/ar-BG8umy3e.js",
+      "sha256": "55ab23792b78e00329f7e6dec6e8fd95562ac1cf834aaafe3e70c908b28e5af4"
+    },
+    {
+      "path": "dist/assets/building-software-renderer-D_V3VVC3.js",
+      "sha256": "3385612a6883a74662afd1eea34ee2e9eed19226ae6c34f25a2d318cafc5a4c1"
+    },
+    {
+      "path": "dist/assets/building_exterior-V8ZzXP7R.glb",
+      "sha256": "e5c78c1aa60dfd5443ad3298a902fd897c541a37e385509af68871ca971b65f5"
+    },
+    {
+      "path": "dist/assets/business-metrics-Ca1Ones5.js",
+      "sha256": "03f0434f9e72faca04e19ef35ffa1dc1bd555f0649e3c34fd18b3396493fc268"
+    },
+    {
+      "path": "dist/assets/entry-BCqvWds2.js",
+      "sha256": "014c4c0b8dbfbd53b205f8de0c8c24034704dd428d817adffef211c52a9cba8a"
+    },
+    {
+      "path": "dist/assets/entry-F2gkzE2W.css",
+      "sha256": "c4af9c5f3c81cf35bda2f4e151522af523f7a389f562f51bb41fa0af70ee1cba"
+    },
+    {
+      "path": "dist/assets/equipment-viewpoint-B6DEWFdP.js",
+      "sha256": "78926ecf60114dcf36473d59ee9ca5a39d227402d5e6c538e4c45e7ba36938ac"
+    },
+    {
+      "path": "dist/assets/es-DTwYylGR.js",
+      "sha256": "302c20ac1a4baec58893fa37cc7382181b9627bc92b95435abf9daa52b414707"
+    },
+    {
+      "path": "dist/assets/experience-DmHtZ2c9.js",
+      "sha256": "5702465051a2e61e6130e12b10353f4700affadf7b05312199ae95183601313a"
+    },
+    {
+      "path": "dist/assets/flask-conical-DZooEkww.js",
+      "sha256": "dd4713a042f51ac7e2cee8b996c868b1015e1484c36ff97eb48c1abd185422e8"
+    },
+    {
+      "path": "dist/assets/floor-label-C0btkVeO.js",
+      "sha256": "f1541b4152b81cdecc54927e99691a067b7372c8dfc2a467ba4500323f427991"
+    },
+    {
+      "path": "dist/assets/fr-Bn5JUsis.js",
+      "sha256": "a09b4a7c282789046f49efa7c05b8707228123230cdf123095871f66a0964bf0"
+    },
+    {
+      "path": "dist/assets/guided-tour-insights-4xhYr_CX.js",
+      "sha256": "ffbac5d22592b1ed0f1352352e8d825423655192a77ca12ee5c31735a69c2cae"
+    },
+    {
+      "path": "dist/assets/index-B_biJhWV.css",
+      "sha256": "6f469a5ced81959eeec847dab87d7ecb7b21045ec86a98c6d57a4015ea3a111e"
+    },
+    {
+      "path": "dist/assets/index-CIsfnuOg.js",
+      "sha256": "6aea2e33059695ded1d814cf14afc7ac22d38162815a67a4a7d9d96efb7d496f"
+    },
+    {
+      "path": "dist/assets/index.esm-BlF7gH6y.js",
+      "sha256": "1581cffa4a028f662ef6901f338d81fbae23a21e633eafb86fc680bde0fadc88"
+    },
+    {
+      "path": "dist/assets/info-BGl6vrxL.js",
+      "sha256": "ae230efa53d4ac25cbd9ddde2518e0c95e9c43bb2cea2392b0fef28a2906d475"
+    },
+    {
+      "path": "dist/assets/ja-ZhJ5VGDP.js",
+      "sha256": "4cbfae7cffd84aba099f324b18e1737658394570cfef39bad9f19c6784e7e98b"
+    },
+    {
+      "path": "dist/assets/layers-CbNN-eAf.js",
+      "sha256": "9ec6fcc12171dd572c2dd37303041e1c918bdbc35e7d11cf6eedd3339f785676"
+    },
+    {
+      "path": "dist/assets/loader-circle-j6ecP3sG.js",
+      "sha256": "4d0e15ba59af43bb2c7cd5ae98f03fa945e5853c70d8a76001ca900766bac678"
+    },
+    {
+      "path": "dist/assets/managed-workspace-DvtNEuVs.js",
+      "sha256": "7e08f4d15575b8b7f5ec0f75dab6e6306f6f4c34ca9971c8715be1b2b6a979ba"
+    },
+    {
+      "path": "dist/assets/maplibre-gl-worker-CZtFQQIV.mjs",
+      "sha256": "73d7a024a4efe1a46e49db193e18cfe33271e3ecc652ec7542c281a4ef5f0f04"
+    },
+    {
+      "path": "dist/assets/maximize-mlBNQj3S.js",
+      "sha256": "8e5436aae3aabac2719ed5512b9d08a92e6cc4c8a305382f024afab7ce068057"
+    },
+    {
+      "path": "dist/assets/message-square-BzcDOx1d.js",
+      "sha256": "6fb452ff856107bd7b1e130632d6543f0fd0f7355347f7a752a2f09af3016f93"
+    },
+    {
+      "path": "dist/assets/navme-logo-DsXconl7.png",
+      "sha256": "e25261a6c728656fcfbc0cd21fb015d096587858961c15d280264319631bf1c0"
+    },
+    {
+      "path": "dist/assets/pause-BBsKwgky.js",
+      "sha256": "b1ff6b4a6934b5adb5b3c9281a501f03380ccae87eade3fdbdcb887450adbd80"
+    },
+    {
+      "path": "dist/assets/pearl-plan-bounds-lbV2Cnry.js",
+      "sha256": "e26dfbfb8d2159adba7e6cbdfe2e842dd26811d4eb8e2af87103bce061c45c93"
+    },
+    {
+      "path": "dist/assets/pencil-Ca9jepec.js",
+      "sha256": "adb555e298d1b1d48118e1a84aeb9ee0e06b25622ada832e103ae4cfa3f590f1"
+    },
+    {
+      "path": "dist/assets/play-TBq29wbn.js",
+      "sha256": "996ecbae9504c0a544e1db1e27325c6ae639f9aaa46912bbf19e72177bba120a"
+    },
+    {
+      "path": "dist/assets/poi-sharing-BrssdFcL.js",
+      "sha256": "2d84246cc4856438c719e823c10f4f7c343f40592fca980db2692e5bc5b34a28"
+    },
+    {
+      "path": "dist/assets/poi-sharing-CiR9TgPN.css",
+      "sha256": "e54db0438ab3d0ce68dd29a52685b461ced405c5845868a75ab727b303439669"
+    },
+    {
+      "path": "dist/assets/pt-hIbAX3Uk.js",
+      "sha256": "58ae966153e27d906fba95e3549c06a2037d201899247b9843308d0ca02ff1e4"
+    },
+    {
+      "path": "dist/assets/published-guided-tour-CUXGbDqG.js",
+      "sha256": "b15b27503009e887ba36fd3edc750e468ec5982d37332d8ce3b5b29ae2300d9e"
+    },
+    {
+      "path": "dist/assets/radio-zOACgpZ3.js",
+      "sha256": "da13f80e900122ff1d5dd89b3653fc4b51d8dec23aaef10ffea5e5b27c7ba5c3"
+    },
+    {
+      "path": "dist/assets/react-C1iE8mnY.js",
+      "sha256": "da12a137fe3f1fd2470fbf431f134ee9c9c4fad70dc30193ddd4a7195ce196cf"
+    },
+    {
+      "path": "dist/assets/reception-landing-CZhLBz3v.png",
+      "sha256": "0ae2cc393fc32b5968cecaea726b3da7c221c625245930a1b2199497d23eb56d"
+    },
+    {
+      "path": "dist/assets/recorded-tour-narrator-D7FEcL5j.js",
+      "sha256": "d42aa4a1592864ed3f4a3bc9df7e4692da5179dd993c9b1a1378d907093ad38a"
+    },
+    {
+      "path": "dist/assets/refresh-cw-BgfVibzT.js",
+      "sha256": "46ccd2284ef3415db1eae9bb5956a520501694e1bf4eb635661d51b361ce4aa8"
+    },
+    {
+      "path": "dist/assets/rolldown-runtime-XKyaHtl9.js",
+      "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7"
+    },
+    {
+      "path": "dist/assets/rotate-ccw-DgTGgq0J.js",
+      "sha256": "0d2b232418673522998f3f4c80cba694ce885047947569a96dfb61cdfdc208e4"
+    },
+    {
+      "path": "dist/assets/send-CI3xD9S0.js",
+      "sha256": "ce5249f4d0ee904cc7b3ade72afb6c05ef549cbb1afbbc0a9f9741721e2c5a9f"
+    },
+    {
+      "path": "dist/assets/sequence-C4otTRp3.js",
+      "sha256": "956012363a89f23e93e590f4ec853c6c4ef7ba0e9370a3d112f6cd33832f4d4f"
+    },
+    {
+      "path": "dist/assets/shield-check-CLwi1FzQ.js",
+      "sha256": "3806183ec67efeb08bed8e8e8d3bee316bfd30d8a2698fe2e6d82751f10c1ec5"
+    },
+    {
+      "path": "dist/assets/skip-back-CqSvjHvb.js",
+      "sha256": "92a2ba520b19f8b78572cdfe740901ff31fec1078cb87eefbb9b5114f4f5821d"
+    },
+    {
+      "path": "dist/assets/skip-forward-Ctw2u36U.js",
+      "sha256": "3527c99e8ba200d5816f805f146c22a2a1a52e5e7ac0d165e56c3ffa7c944a7d"
+    },
+    {
+      "path": "dist/assets/space-discovery-qOroAxJK.js",
+      "sha256": "40f0a4cfeb19c090630acacc2863f051a6054724e1416704ca9966bb78517cbd"
+    },
+    {
+      "path": "dist/assets/sparkles-CVzrDrWI.js",
+      "sha256": "0e68fb7e6f7b5b1f7100eeb97a27b2234712871130a9feaf185e1e01eb0ebf8e"
+    },
+    {
+      "path": "dist/assets/supabase-CE3ipEC1.js",
+      "sha256": "c3b90ebacef43fd5bd1d86ca6452a6f844eb51372cf0fe166daf57a81f83c8ee"
+    },
+    {
+      "path": "dist/assets/three.module-CeVBJVoU.js",
+      "sha256": "f6c9deda0d05b4b6308059695a787dba88a7b3d95ff561ae293ccb99d6bf57e7"
+    },
+    {
+      "path": "dist/assets/tour-preview-B5FhKYA0.js",
+      "sha256": "90e74fb9a34069550492269980356180b12a123c8af9b4d283cb0aaa9fff1672"
+    },
+    {
+      "path": "dist/assets/trash-CsuwgOXs.js",
+      "sha256": "0a914833624222c8f99bdfcd4b3813983e08ab6062137a3a406e6ed159074976"
+    },
+    {
+      "path": "dist/assets/use-floorplan-viewport-eIa7J8Ly.js",
+      "sha256": "7e7b45aeb581ebe5a52db027ec3f55ebba3a5eaac884712a82c5d5848525a45a"
+    },
+    {
+      "path": "dist/assets/use-guided-tour-ColX2YkD.js",
+      "sha256": "39cdff5b23bbf3a8b0f0da9873e1a6f55b645cdd2cb37de651ac724b5e6e89eb"
+    },
+    {
+      "path": "dist/assets/use-tour-playback-BR_tB7_n.js",
+      "sha256": "3081ab0e0a2cc1dd3568f3d382fa32036bc4499936d3d2cbdd1f8924614ef859"
+    },
+    {
+      "path": "dist/assets/viewer-viewport-BG-l35Iy.js",
+      "sha256": "eabadcf545adc20ba252aa28502eca9820681d0a8404ccf8b82f534e1bc99609"
+    },
+    {
+      "path": "dist/assets/zh-CN-Zy5f10Xx.js",
+      "sha256": "f37637e4c9b401d9ae397c05e5b378b45c946e0a36e0e9b5d612ff78c1f5f8aa"
+    },
+    {
+      "path": "dist/auth/recovery/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/blueprints/pearl-l7.webp",
+      "sha256": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2"
+    },
+    {
+      "path": "dist/buildings/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/cinematic/ATTRIBUTION.md",
+      "sha256": "a107fe15119ccd15200fa28d7f680852b1d8051cf92d8f0f497fddf52bd0c272"
+    },
+    {
+      "path": "dist/cinematic/earth.jpg",
+      "sha256": "d4dc80a6ef571939d0abe04a9bed3d3d1e6cd63e59514be1c5e43a6b069e6f1e"
+    },
+    {
+      "path": "dist/client-access/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/companies/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/connectlabs-logo.webp",
+      "sha256": "d334113239b0f1d67e4fcf80ffcf579756f7cf4685d5bfaa60027d864d2a4d6f"
+    },
+    {
+      "path": "dist/editor/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/experience/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/favicon.ico",
+      "sha256": "8640a7b0aaba483ac05e245c6467a3e6b3b357240858c52ed16446e1fec0a2d2"
+    },
+    {
+      "path": "dist/favicon.svg",
+      "sha256": "f15771cb244375d7270219e824eee3ea0a19e6ea79fd001b69216e0bd93cd4e1"
+    },
+    {
+      "path": "dist/floors/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/images/responsive/navme-192.webp",
+      "sha256": "588ed40e4fe413793b72e681e23464551110a5cd72201bfa049003189f0089bc"
+    },
+    {
+      "path": "dist/images/responsive/navme-48.webp",
+      "sha256": "69e5e5ed7265e2524c5ac345d2f61076ae1354615869dfaf31295bebfc8bfc4b"
+    },
+    {
+      "path": "dist/images/responsive/navme-96.webp",
+      "sha256": "688e8997a3a4bd1db4cf1fe52ea24720e6338cacb26cc34533b40f9472c9855a"
+    },
+    {
+      "path": "dist/images/responsive/pearl-l7-1600.webp",
+      "sha256": "9eee299292026a2882ad0ba714e1f265fe7a7f667ab3875e650f866667f70a53"
+    },
+    {
+      "path": "dist/images/responsive/pearl-l7-2560.webp",
+      "sha256": "303103e1176cc3ad5a154737a79a5dfbe45ade6eb21bdd9c4d9141bc3e7944c8"
+    },
+    {
+      "path": "dist/images/responsive/pearl-l7-4536.webp",
+      "sha256": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2"
+    },
+    {
+      "path": "dist/images/responsive/pearl-l7-960.webp",
+      "sha256": "aaf3de2b67a3f07241009e32f9e6cf16cac01f475e29973b6a45af4ca5b62b3f"
+    },
+    {
+      "path": "dist/images/responsive/reception-1440.webp",
+      "sha256": "47d1616652a90afc585596c167192a0c130bd78384ba6840c824a73be40c869d"
+    },
+    {
+      "path": "dist/images/responsive/reception-1672.webp",
+      "sha256": "7e9346b0375ff26a9dc504985a206d525c32f4a7aa788d8cbf5fcb149a5de2bf"
+    },
+    {
+      "path": "dist/images/responsive/reception-480.webp",
+      "sha256": "a8aea802ad03a6b563765c5183dc095d3d451eed5aa4866fc3ae311a8722f142"
+    },
+    {
+      "path": "dist/images/responsive/reception-960.webp",
+      "sha256": "658391120b8d9169ab0b37c880016e0785cd21dfb7258fde58fc0ca8eeccee7a"
+    },
+    {
+      "path": "dist/images/responsive/reception-crop-1520.webp",
+      "sha256": "e93ff15b0563758c5a1499a6e4a839b2cef7ce7558df6f3f0a5e7048879f8c8c"
+    },
+    {
+      "path": "dist/images/responsive/reception-crop-472.webp",
+      "sha256": "08bf9e09de64ae574779401e059c7151bbff9fb4abe3c26831900821648c9de3"
+    },
+    {
+      "path": "dist/images/responsive/reception-crop-568.webp",
+      "sha256": "6e676d0eb81ce1e40a942cf2486b8c55cc673418c3eec5c203b817000fec3256"
+    },
+    {
+      "path": "dist/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/kiosk/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/legal/guided-tour-narration-notices.txt",
+      "sha256": "235ea8c100a80072a2078433017c56fcfb40b6f2f9a97e7d798df8e9b591c2b0"
+    },
+    {
+      "path": "dist/master-data/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/navme-icon.png",
+      "sha256": "e25261a6c728656fcfbc0cd21fb015d096587858961c15d280264319631bf1c0"
+    },
+    {
+      "path": "dist/overview/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/publishing/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/scans/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/sections/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/settings/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/spaces/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    },
+    {
+      "path": "dist/user-management/index.html",
+      "sha256": "ffd9a433691835c0602ec18fb6bc39b18c505495ba45d9db3477fd7219ad1f3b"
+    }
+  ],
+  "sourceInputs": [
+    {
+      "path": "artifacts/guided-tour-multilingual-review/production-candidates.json",
+      "sha256": "0428e3139a574e8d174e28294294e9a13c548ede14033515ab547a72e2a1f7fc"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "b56b77ac0cd36afa01c088e16f48610cdfc06c6b541cedfe8ae18fd4e0e6d8ad"
+    },
+    {
+      "path": "package.json",
+      "sha256": "95bb3757ee89dab06029e59e95773703eca68bd8285dfe265c9ded6a8c683d31"
+    },
+    {
+      "path": "scripts/generate-spa-entrypoints.mjs",
+      "sha256": "52b31f438aee160d6e59b3a1d1c34f5f4358ec3bd151387e7a1ed7b07db30e2d"
+    },
+    {
+      "path": "scripts/test-multilingual-tour-migration.mjs",
+      "sha256": "ff642b276819894efcf0b2eee7f2e224f9c3f3cf6830025f2564330ffd572588"
+    },
+    {
+      "path": "src/components/GuidedTourPublishing.tsx",
+      "sha256": "41c660af768f864e9b93036bafdeb4bad3b0859c52af570c98b91e04a6a90fd5"
+    },
+    {
+      "path": "src/components/PublishedGuidedTourPlayer.tsx",
+      "sha256": "55b2deb929b986c6b2897c0523d3d3cdeacf2a018f2ad18aabebf193ad9f9efa"
+    },
+    {
+      "path": "src/components/PublishedTourSelector.tsx",
+      "sha256": "0c96ef8f27be49f83c828363797f69efd5a62fdb53c500ee3e3b0605e5eb66f7"
+    },
+    {
+      "path": "src/i18n/locales/ar.json",
+      "sha256": "560ef107346ffed16c5cd425451e65ab70cf0266abf136d19bcb68baced9a19e"
+    },
+    {
+      "path": "src/i18n/locales/en.json",
+      "sha256": "8cb7f3f898ebbb5bc3b330bb7161b570369b4aa14b0cbdf2ce0c1853b2905caa"
+    },
+    {
+      "path": "src/i18n/locales/es.json",
+      "sha256": "66f9af6b2f331214ea9071ab7e3ef9fd137a3968ad4d36019cbabb31a9cc9149"
+    },
+    {
+      "path": "src/i18n/locales/fr.json",
+      "sha256": "85a36295d279184ded64ab2814b3605c960fc21fe8456d5b5010f65ad2eb0fc7"
+    },
+    {
+      "path": "src/i18n/locales/ja.json",
+      "sha256": "d5c24c0c2950a19e5c61fd4eeabb63b27056aef2ef99181ca383e015eb1d451e"
+    },
+    {
+      "path": "src/i18n/locales/pt.json",
+      "sha256": "d2a21bd3edb8a3ee68066e76718984e75d6454fd929ccd67d2e35a8f4d86b29d"
+    },
+    {
+      "path": "src/i18n/locales/zh-CN.json",
+      "sha256": "e9599ff99dece6384dde5f5adb5b22a8088c4f21e6b376ed238e504ce2c2a732"
+    },
+    {
+      "path": "src/lib/guided-tour-publication-variants.ts",
+      "sha256": "66282cb09d6202da2511c083ac220fd3417dacd92faeb0eaaf7f172106e34bdf"
+    },
+    {
+      "path": "src/lib/guided-tour-rpc.ts",
+      "sha256": "837e2cd6ca97b22e9076da36f676dea48b9da4c794971a4585a058a8c444892e"
+    },
+    {
+      "path": "src/lib/published-guided-tour.ts",
+      "sha256": "bb3347c8efec2a17a465c2caca14cc4298c0947cbf232c59ced94d7585726812"
+    },
+    {
+      "path": "src/lib/speech-tour-narrator.ts",
+      "sha256": "6d49c4c41e7992c5b329511641492520bebcb600a3518f8ddbd3a541751c9cd2"
+    },
+    {
+      "path": "supabase/migrations/20261128051732_multilingual_browser_speech_variants.sql",
+      "sha256": "708608eeaa2b76da54873f63970ed0302704c0ea9a7f5dff448f367d1fe73b91"
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "dc49fcea54ca62b9c73b9d0566d4f07e682db2bbd05f4648a1ebb117ce488dc2"
+    }
+  ],
+  "generatedAt": "2026-11-28T07:10:56.295Z",
+  "limitation": "Local build artifact hash inventory; production staging, approved deployment configuration, and production build reproducibility remain unverified."
+}

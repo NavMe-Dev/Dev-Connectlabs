@@ -1,0 +1,95 @@
+{
+  "base": "https://connectlabs.navme.space",
+  "status": "live",
+  "renderDeploy": "dep-dc271mdg1s2s738mf350",
+  "renderStatus": "live",
+  "productionFixtureBrowserChecks": {
+    "passed": 4,
+    "cases": [
+      "Legacy Analytics-only viewer",
+      "Managed Analytics-only viewer",
+      "Managed Analytics viewer",
+      "Denied Analytics access remains blocked"
+    ],
+    "scope": "Actual production assets with isolated API fixtures; no account or production records modified."
+  },
+  "issue": "Owner-only preview condition hid the demo button from accounts with Analytics-only or managed Analytics-view access.",
+  "fix": "Show and mount the local synthetic preview when the server-verified Analytics section permission is view.",
+  "accountRolesAndGrantsChanged": false,
+  "productionDatabaseChanges": false,
+  "adminControlsStillRestricted": true,
+  "tests": {
+    "demoBrowser": 12,
+    "liveAnalyticsBrowser": 21,
+    "build": "passed",
+    "formatting": "passed"
+  },
+  "verifiedCases": [
+    "Owner, legacy Analytics-only, managed Analytics-only and managed workspace Analytics viewers can open the sample preview.",
+    "Managed accounts without Analytics view are redirected and do not load demo code, even with forged Superadmin profile metadata.",
+    "Failed access verification never exposes the button or preview.",
+    "Preview controls preserve live filters, URL, storage and backend request counts.",
+    "Client accounts do not gain admin or publishing navigation."
+  ],
+  "browserVerificationScope": "Isolated API fixtures; production assets are verified after deployment.",
+  "routes": [
+    {
+      "route": "/admin",
+      "status": 200
+    },
+    {
+      "route": "/analytics",
+      "status": 200
+    },
+    {
+      "route": "/user-management",
+      "status": 200
+    },
+    {
+      "route": "/sections?section=enquiries",
+      "status": 200
+    },
+    {
+      "route": "/experience",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-DWI1R2eK.js",
+      "sha256": "0e931a01f8d794ebff635114eb4bf440bcb53d5b5f538c7f7dc292def0325b8c",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "AdminApp-B9YTjX-s.js",
+      "sha256": "ea9718be3fe41a04a1fe038d85cb8633c6d1b61e2861b472b922aad8a6ea8503",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-BuwhFtx1.js",
+      "sha256": "5e53ef8f271cc0aebfc5d375cc2aa8417fa636780cb330946b4dfa2a70e3484d",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-Be9e4CFc.css",
+      "sha256": "07d2d99656e751b4a66e9d9637fa3fec7f3a0369fb6d24129568f1fbe21eaec9",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "DemoAnalytics-BRXwhnWJ.js",
+      "sha256": "87d0e854ba0cbe93a9353dc0626dcc09825948bbda36cc8c9601ca542e773b6d",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "DemoAnalytics-qW0C-i_8.css",
+      "sha256": "2fdc49733687173c07af51cf5b65fe52e18a833f0bc579a3b27e64799e2d4c72",
+      "matchesTestedBuild": true
+    }
+  ],
+  "anonymousBrowser": {
+    "signInRequired": true,
+    "pageErrors": []
+  },
+  "releaseCommit": "6b8880907fcc3233be3a5c72d3c9b1817d536d9e",
+  "verifiedAt": "2026-11-23T17:00:03.335Z"
+}

@@ -1,0 +1,30 @@
+{
+  "sourceCommit": "799714976e249fe6fae36e8d1e8d22a7e26044f0",
+  "images": [
+    {
+      "file": "desktop-l2-after10s-app.png",
+      "localPath": "/tmp/connectlabs-default-production/desktop-l2-after10s-app.png",
+      "sha256": "8a8cdfef84fd4cc54fb087a463b280ea2df1ad38f3b17e2dd6883770e1bd49aa",
+      "bytes": 1121350
+    },
+    {
+      "file": "desktop-l2-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-default-production/desktop-l2-after10s-raw-scene.jpg",
+      "sha256": "ad8ec76c6edb5bf1acccc5d6ce8fd777192bb9219256cd9191b556596570582d",
+      "bytes": 215245
+    },
+    {
+      "file": "mobile-l2-after10s-app.png",
+      "localPath": "/tmp/connectlabs-default-production/mobile-l2-after10s-app.png",
+      "sha256": "79b847c28f628ebcfe424e3415b3c57dc19d4f8c6aa26a7f75205b2cd4028a53",
+      "bytes": 392891
+    },
+    {
+      "file": "mobile-l2-after10s-raw-scene.jpg",
+      "localPath": "/tmp/connectlabs-default-production/mobile-l2-after10s-raw-scene.jpg",
+      "sha256": "32aee352bc983789684654c292d42da4b6eb75f7df60cb40502396201c093060",
+      "bytes": 129824
+    }
+  ],
+  "qualification": "Local production images; metadata only is committed."
+}

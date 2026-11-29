@@ -1,0 +1,49 @@
+.guided-tour-automated-narration {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 1px solid var(--border, #dce3e5);
+  border-radius: 12px;
+  background: var(--surface, #fff);
+  min-width: 0;
+}
+.guided-tour-automated-narration h3,
+.guided-tour-automated-narration p {
+  margin: 0;
+}
+.guided-tour-automated-narration label,
+.guided-tour-generation-progress {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.guided-tour-automated-narration textarea,
+.guided-tour-automated-narration select,
+.guided-tour-generation-progress progress {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.guided-tour-automated-narration textarea {
+  resize: vertical;
+}
+.guided-tour-automated-narration .button {
+  white-space: normal;
+}
+.guided-tour-worker-status {
+  padding: 10px;
+  border-radius: 8px;
+  background: var(--surface-secondary, #f3f6f5);
+  overflow-wrap: anywhere;
+}
+.guided-tour-worker-status small {
+  display: block;
+  margin-top: 4px;
+}
+.guided-tour-generation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

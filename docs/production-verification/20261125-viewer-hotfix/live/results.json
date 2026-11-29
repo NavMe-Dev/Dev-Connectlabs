@@ -1,0 +1,57 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "candidateProxy": false,
+  "checkedAt": "2026-11-25T11:56:56.330Z",
+  "results": [
+    {
+      "width": 1440,
+      "checks": [
+        "Reception is usable before viewer code, SDK or model request",
+        "Native 2D plan, seven footer actions and separate pan/zoom work without 3D",
+        "Search and footer floor-plan action stay usable during real model loading",
+        "One provider frame retained after connection and repeated view switches",
+        "Live Accessibility Center opens and closes"
+      ],
+      "errors": [],
+      "blockedWrites": [],
+      "timings": {
+        "homeMs": 3939,
+        "planMs": 916,
+        "searchDuringLoadMs": 476,
+        "remainingSdkMs": 7968
+      },
+      "providerDocuments": 1,
+      "topLevelLongTasks": {
+        "count": 0,
+        "maxMs": 0
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "checks": [
+        "Reception is usable before viewer code, SDK or model request",
+        "Mobile navigation collapses to a floating 44px control",
+        "Native 2D plan, seven footer actions and separate pan/zoom work without 3D",
+        "Search and footer floor-plan action stay usable during real model loading",
+        "One provider frame retained after connection and repeated view switches",
+        "Landscape navigation and tools remain reachable",
+        "Live Accessibility Center opens and closes"
+      ],
+      "errors": [],
+      "blockedWrites": [],
+      "timings": {
+        "homeMs": 2600,
+        "planMs": 539,
+        "searchDuringLoadMs": 472,
+        "remainingSdkMs": 7985
+      },
+      "providerDocuments": 1,
+      "topLevelLongTasks": {
+        "count": 0,
+        "maxMs": 0
+      },
+      "pass": true
+    }
+  ]
+}

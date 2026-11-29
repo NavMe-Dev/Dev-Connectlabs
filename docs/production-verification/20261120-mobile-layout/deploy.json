@@ -1,0 +1,14 @@
+{
+  "commit": {
+    "createdAt": "2026-11-20T07:30:31Z",
+    "id": "bbc09d5ca6239564aa3115542cc1c319b9668b1c",
+    "message": "Fix mobile floorplan rotation and fullscreen header coverage"
+  },
+  "createdAt": "2026-11-20T07:34:38.717828Z",
+  "finishedAt": "2026-11-20T07:34:57.293051Z",
+  "id": "dep-dbvvg3g473hc73817f90",
+  "startedAt": "2026-11-20T07:34:38.716753Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-20T07:34:57.293266Z"
+}

@@ -1,0 +1,39 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "sourceCommit": "66c0e0a180a74cf108f50058b63963cdf5c2583c",
+  "timestamp": "2026-11-25T07:53:57.973Z",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "runtimeErrors": [],
+      "checks": [
+        "Direct reception entry with no automatic intro or percentage",
+        "Real published model and SDK connected; reception handed over"
+      ],
+      "backendWrites": [],
+      "model": "msie3zFeryv",
+      "sdkConnectedMs": 9755,
+      "pass": false,
+      "error": "expect(locator).toHaveAttribute(expected) failed\n\nLocator:  getByRole('button', { name: 'Walkthrough', exact: true })\nExpected: \"true\"\nReceived: \"false\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" getByRole('button', { name: 'Walkthrough', exact: true }) with timeout 5000ms\n  - waiting for getByRole('button', { name: 'Walkthrough', exact: true })\n    14 × locator resolved to <button aria-busy=\"false\" aria-pressed=\"false\" aria-label=\"Walkthrough\" class=\"button secondary small\" data-control-help=\"Walkthrough\">…</button>\n       - unexpected value \"false\"\n"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "runtimeErrors": [],
+      "checks": [
+        "Direct reception entry with no automatic intro or percentage",
+        "Real published model and SDK connected; reception handed over"
+      ],
+      "backendWrites": [],
+      "model": "msie3zFeryv",
+      "sdkConnectedMs": 9594,
+      "pass": false,
+      "error": "locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('button', { name: 'Dollhouse', exact: true })\u001b[22m\n"
+    }
+  ]
+}

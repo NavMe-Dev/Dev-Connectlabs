@@ -1,0 +1,4 @@
+-- SUPERSEDED: do not apply the earlier drop-only validation draft.
+-- Applied replacement: supabase/migrations/20261111190620_inventory_space_type_check.sql.
+-- That replacement retains a CHECK, includes all approved inventory and legacy
+-- values, and changes neither Category validation nor any room records.

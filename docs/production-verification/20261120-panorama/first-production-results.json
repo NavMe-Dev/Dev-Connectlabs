@@ -1,0 +1,488 @@
+{
+  "date": "2026-11-20T05:26:34.437Z",
+  "run": {
+    "id": "2026-11-20T05-26-34-437Z",
+    "startedAt": "2026-11-20T05:26:34.437Z",
+    "baseUrl": "https://connectlabs.navme.space/",
+    "sourceCommit": "9d861593181ea34d8b913323cf9d5500f0340e9c",
+    "sourceDirty": false,
+    "expectedDeploymentCommit": "9d861593181ea34d8b913323cf9d5500f0340e9c",
+    "output": "/tmp/connectlabs-final-production-verification",
+    "physicalDevice": false,
+    "navigationCoverage": "One saved room and one equipment item per viewport"
+  },
+  "verdict": "failed",
+  "expectedBuilding": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+  "expectedPublishedModel": "msie3zFeryv",
+  "publicationMetadataSubstituted": false,
+  "sdkStubbed": false,
+  "backendMutations": [],
+  "checks": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "scenes": [
+        {
+          "scene": "globe",
+          "observedMilliseconds": 1
+        },
+        {
+          "scene": "charlotte",
+          "observedMilliseconds": 3287
+        },
+        {
+          "scene": "city",
+          "observedMilliseconds": 6365
+        },
+        {
+          "scene": "building",
+          "observedMilliseconds": 9138
+        },
+        {
+          "scene": "floorplan",
+          "observedMilliseconds": 10548
+        },
+        {
+          "scene": "matterport",
+          "observedMilliseconds": 13372
+        },
+        {
+          "scene": "complete",
+          "observedMilliseconds": 15205
+        }
+      ],
+      "errors": [],
+      "assertions": [
+        "fresh profile shows cinematic from real publication",
+        "reception image and landing enquiry retain viewer",
+        "Ask Craig and Accessibility open/close"
+      ],
+      "liveNavigation": {
+        "room": {
+          "room": "L-19",
+          "expectedSweep": "3cpk30tr9w52mgr7yeg0brn6c",
+          "detailsPreserveCamera": true,
+          "verified": false
+        }
+      },
+      "publication": {
+        "httpStatus": 200,
+        "buildings": [
+          {
+            "id": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "name": "905 Pearl Park"
+          }
+        ],
+        "scans": [
+          {
+            "id": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+            "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "modelId": "msie3zFeryv"
+          }
+        ],
+        "floorIds": [
+          {
+            "id": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+            "number": 7
+          }
+        ],
+        "rooms": 74,
+        "markers": 54,
+        "viewpoints": 52,
+        "viewpointModels": ["msie3zFeryv"],
+        "responseHash": "15b99ebf496781819e9b29486cf4cf088258688c5131633deca7548e1ca72079"
+      },
+      "equipment": {
+        "count": 22,
+        "models": ["msie3zFeryv"]
+      },
+      "expectedPublishedModel": "msie3zFeryv",
+      "selectedPublication": {
+        "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+        "floorId": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+        "scanId": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+        "modelId": "msie3zFeryv"
+      },
+      "iframeModel": "msie3zFeryv",
+      "pearlMapApproach": true,
+      "uploadedExteriorUsed": false,
+      "floorplanHandoff": {
+        "asset": "/blueprints/pearl-l7.webp",
+        "fitsAbovePanel": true
+      },
+      "reception": {
+        "source": "https://connectlabs.navme.space/images/responsive/reception-1672.webp",
+        "width": 1672,
+        "height": 941
+      },
+      "viewerRetainedAtCompletion": true,
+      "landingHasNoHorizontalOverflow": true,
+      "sdk": "SDK connected",
+      "liveSdkObserved": true,
+      "liveSdkAtArrival": {
+        "phase": "appphase.playing",
+        "pose": {
+          "position": {
+            "x": -10.639009475708008,
+            "y": 1.0703413486480713,
+            "z": -12.115377426147461
+          },
+          "rotation": {
+            "x": 0.7135985530584485,
+            "y": -148.9171381979403
+          },
+          "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+          "mode": "mode.inside"
+        },
+        "sweep": {
+          "id": "5c7umhx893rutgm9f6x8u5x3d",
+          "sid": "5c7umhx893rutgm9f6x8u5x3d",
+          "uuid": "8bb3ff4cea8f445bbccf71f4f85fa8d0"
+        },
+        "tags": 51
+      },
+      "walkthroughVerified": true,
+      "providerHumanVerification": false,
+      "providerModelUnavailable": false,
+      "failure": "page.waitForFunction: Timeout 20000ms exceeded.",
+      "failureStack": "page.waitForFunction: Timeout 20000ms exceeded.\n    at /private/tmp/connectlabs-transition-release/scripts/verify-cinematic-release.mjs:552:18",
+      "passed": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scenes": [
+        {
+          "scene": "globe",
+          "observedMilliseconds": 1
+        },
+        {
+          "scene": "charlotte",
+          "observedMilliseconds": 2880
+        },
+        {
+          "scene": "city",
+          "observedMilliseconds": 5787
+        },
+        {
+          "scene": "building",
+          "observedMilliseconds": 8895
+        },
+        {
+          "scene": "floorplan",
+          "observedMilliseconds": 10299
+        },
+        {
+          "scene": "matterport",
+          "observedMilliseconds": 13099
+        },
+        {
+          "scene": "complete",
+          "observedMilliseconds": 15000
+        }
+      ],
+      "errors": [],
+      "assertions": [
+        "fresh profile shows cinematic from real publication",
+        "reception image and landing enquiry retain viewer",
+        "Ask Craig and Accessibility open/close",
+        "Replay, Pause/Resume, Skip and Escape work"
+      ],
+      "liveNavigation": {
+        "room": {
+          "room": "L-19",
+          "expectedSweep": "3cpk30tr9w52mgr7yeg0brn6c",
+          "detailsPreserveCamera": true,
+          "verified": true,
+          "observed": {
+            "phase": "appphase.playing",
+            "pose": {
+              "position": {
+                "x": -62.965850830078125,
+                "y": 1.0422674417495728,
+                "z": -8.617568969726562
+              },
+              "rotation": {
+                "x": 3.617305641231019,
+                "y": 78.0747224791601
+              },
+              "sweep": "3cpk30tr9w52mgr7yeg0brn6c",
+              "mode": "mode.inside"
+            },
+            "sweep": {
+              "id": "3cpk30tr9w52mgr7yeg0brn6c",
+              "sid": "3cpk30tr9w52mgr7yeg0brn6c",
+              "uuid": "c6e5f742d94b4059ae2dc1b1894eb8ca"
+            },
+            "tags": 23
+          }
+        },
+        "equipment": {
+          "equipmentId": "d5ec7407-dc5d-4fcd-b497-a8aea11ba56b",
+          "tagId": "6fH8iqyenKc",
+          "label": "Bambu 3D Printer\nCreates Three-Dimensional Objects From Digital Designs. Supports Rapid Prototyping And Product Development.",
+          "expectedSweep": {
+            "id": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.829408645629883,
+              "y": 1.083944320678711,
+              "z": 4.304071426391602
+            }
+          },
+          "verified": true,
+          "observed": {
+            "phase": "appphase.playing",
+            "pose": {
+              "position": {
+                "x": -9.829408645629883,
+                "y": 1.083944320678711,
+                "z": 4.304071426391602
+              },
+              "rotation": {
+                "x": 9.798318605397721,
+                "y": -54.97044768094808
+              },
+              "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+              "mode": "mode.inside"
+            },
+            "sweep": {
+              "id": "m5arrkr6ut51isyw8k0pxz6cd",
+              "sid": "m5arrkr6ut51isyw8k0pxz6cd",
+              "uuid": "bee11e392e70436ab172b36593e951e8"
+            },
+            "tags": 76
+          }
+        }
+      },
+      "publication": {
+        "httpStatus": 200,
+        "buildings": [
+          {
+            "id": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "name": "905 Pearl Park"
+          }
+        ],
+        "scans": [
+          {
+            "id": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+            "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "modelId": "msie3zFeryv"
+          }
+        ],
+        "floorIds": [
+          {
+            "id": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+            "number": 7
+          }
+        ],
+        "rooms": 74,
+        "markers": 54,
+        "viewpoints": 52,
+        "viewpointModels": ["msie3zFeryv"],
+        "responseHash": "15b99ebf496781819e9b29486cf4cf088258688c5131633deca7548e1ca72079"
+      },
+      "equipment": {
+        "count": 22,
+        "models": ["msie3zFeryv"]
+      },
+      "expectedPublishedModel": "msie3zFeryv",
+      "selectedPublication": {
+        "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+        "floorId": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+        "scanId": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+        "modelId": "msie3zFeryv"
+      },
+      "iframeModel": "msie3zFeryv",
+      "pearlMapApproach": true,
+      "uploadedExteriorUsed": false,
+      "floorplanHandoff": {
+        "asset": "/blueprints/pearl-l7.webp",
+        "fitsAbovePanel": true
+      },
+      "reception": {
+        "source": "https://connectlabs.navme.space/images/responsive/reception-480.webp",
+        "width": 480,
+        "height": 270
+      },
+      "viewerRetainedAtCompletion": true,
+      "landingHasNoHorizontalOverflow": true,
+      "sdk": "SDK connected",
+      "liveSdkObserved": true,
+      "liveSdkAtArrival": {
+        "phase": "appphase.playing",
+        "pose": {
+          "position": {
+            "x": -10.639009475708008,
+            "y": 1.0703413486480713,
+            "z": -12.115377426147461
+          },
+          "rotation": {
+            "x": 0.7135985530584485,
+            "y": -148.9171381979403
+          },
+          "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+          "mode": "mode.inside"
+        },
+        "sweep": {
+          "id": "5c7umhx893rutgm9f6x8u5x3d",
+          "sid": "5c7umhx893rutgm9f6x8u5x3d",
+          "uuid": "8bb3ff4cea8f445bbccf71f4f85fa8d0"
+        },
+        "tags": 61
+      },
+      "walkthroughVerified": true,
+      "providerHumanVerification": false,
+      "providerModelUnavailable": false,
+      "equipmentListCount": 22,
+      "equipmentSample": {
+        "displayedRows": [
+          {
+            "index": 0,
+            "id": "3c09925b-349b-4238-8abc-a607b2fb49cb",
+            "tagId": "ualLH0Gw0dS",
+            "label": "Artec 3D Scanner"
+          },
+          {
+            "index": 1,
+            "id": "d5ec7407-dc5d-4fcd-b497-a8aea11ba56b",
+            "tagId": "6fH8iqyenKc",
+            "label": "Bambu 3D Printer"
+          },
+          {
+            "index": 2,
+            "id": "5997b7a0-5452-441c-987b-e8f82961bf70",
+            "tagId": "MXUoERby6F5",
+            "label": "Basic Vortex Mixer"
+          },
+          {
+            "index": 3,
+            "id": "20503143-a65d-4282-b21e-b4f133c3a06f",
+            "tagId": "uJlHnDs6Qap",
+            "label": "Biological Safety Cabinet"
+          },
+          {
+            "index": 4,
+            "id": "1d4773a2-a533-4d7c-958e-9be6708012c4",
+            "tagId": "hW4dmOSnxxO",
+            "label": "CO2 Incubator"
+          },
+          {
+            "index": 5,
+            "id": "e1daae76-c851-4274-bb01-e4fe8d733f19",
+            "tagId": "2OzywGw0chx",
+            "label": "Epilog Edge Laser Cutter"
+          },
+          {
+            "index": 6,
+            "id": "f50f0d18-140f-498e-809a-bd403f771c77",
+            "tagId": "a7ddF9nuNab",
+            "label": "FormLabs 4B Medical Package"
+          },
+          {
+            "index": 7,
+            "id": "d98d4a0d-be05-4dab-8b00-aa29b4ab318c",
+            "tagId": "IeEaovnCO7e",
+            "label": "FormLabs Cure"
+          },
+          {
+            "index": 8,
+            "id": "c2c18901-c0ce-44e2-b892-790ba68f9a4f",
+            "tagId": "1rishngQceO",
+            "label": "FormLabs Washer"
+          },
+          {
+            "index": 9,
+            "id": "b9491089-ba18-4f89-80d2-e510e48b6ccc",
+            "tagId": "1xKKvW4nJ4g",
+            "label": "Isotemp 5L Water Bath"
+          },
+          {
+            "index": 10,
+            "id": "7b80ff5d-5162-4897-9c34-b326142cb4e8",
+            "tagId": "adrEiI466gW",
+            "label": "Kobalt Air Compressor"
+          },
+          {
+            "index": 11,
+            "id": "1ee0817f-dbb7-4415-9953-582d280976c8",
+            "tagId": "BPKhgvhVUVH",
+            "label": "Labconco Glasswasher"
+          },
+          {
+            "index": 12,
+            "id": "ef37676f-df55-4248-9841-7ce3cd71e8e7",
+            "tagId": "qJA5FmV2MOX",
+            "label": "Mayku Replicator"
+          },
+          {
+            "index": 13,
+            "id": "1f70c81b-2dcc-4b61-8e7d-52d99aa89836",
+            "tagId": "qliCJVIp3gI",
+            "label": "Milli-Q IQ 7015 Water System"
+          },
+          {
+            "index": 14,
+            "id": "dddfc5c8-4b26-43d9-9630-2f79940a6b67",
+            "tagId": "5AEVRuBfyth",
+            "label": "Scotsman Ice Maker"
+          },
+          {
+            "index": 15,
+            "id": "358800b0-3bed-496a-bf00-6acde4f5179d",
+            "tagId": "StssMA5tDO7",
+            "label": "Sorvall ST8FR Centrifuge"
+          },
+          {
+            "index": 16,
+            "id": "7f8df758-97c0-4c19-b173-0f332636f47c",
+            "tagId": "ll10BlGjtoI",
+            "label": "Tormach CNC Milling Machine"
+          },
+          {
+            "index": 17,
+            "id": "41da22e7-8ac6-441b-8dce-ebd856e2387c",
+            "tagId": "2cQLWJtfsAu",
+            "label": "Tri Inverted Microscope"
+          },
+          {
+            "index": 18,
+            "id": "10939c52-4bf0-4a5c-ba3a-4261dedcd07a",
+            "tagId": "BijaiAoNZX9",
+            "label": "TSX -30 C Freezer"
+          },
+          {
+            "index": 19,
+            "id": "03f0d10e-507e-456f-ba91-65bbc45c5327",
+            "tagId": "mqxBCdbyGvK",
+            "label": "TSX -80 C ULT Freezer"
+          },
+          {
+            "index": 20,
+            "id": "144788b5-d57b-4f89-920d-9b5b86a664ae",
+            "tagId": "wOl4StvvIMs",
+            "label": "TSX Lab Refrigerator"
+          },
+          {
+            "index": 21,
+            "id": "6ee4357e-3d7e-4ce8-a1a1-cf03250f6fd6",
+            "tagId": "r8M5nNQU9i0",
+            "label": "Tuttnauer Autoclave 5075HSG"
+          }
+        ],
+        "selectedId": "d5ec7407-dc5d-4fcd-b497-a8aea11ba56b"
+      },
+      "replaySkipAndOverlaysRetainViewer": true,
+      "noHorizontalOverflow": true,
+      "headerControlsFit": true,
+      "backToBuildingAvailable": false,
+      "repeatVisitBypassesIntro": true,
+      "repeatIframeModel": "msie3zFeryv",
+      "explicitReplayHonorsPlaybackRequest": true,
+      "reducedMotionBypassesAnimation": true,
+      "complete": true,
+      "passed": true
+    }
+  ],
+  "browser": "124.0.6367.119",
+  "finishedAt": "2026-11-20T05:28:03.144Z"
+}

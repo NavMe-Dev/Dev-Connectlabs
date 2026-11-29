@@ -1,0 +1,134 @@
+{
+  "base": "https://connectlabs.navme.space",
+  "date": "2026-11-23",
+  "status": "live",
+  "supabaseProject": "mrlljcfrybwwhdcbouqr",
+  "migration": "20261123142730_management_insights",
+  "databaseVerified": true,
+  "renderDeploy": "dep-dc24uph42hec738mjegg",
+  "renderStatus": "live",
+  "productionFixtureBrowserChecks": {
+    "passed": 2,
+    "cases": ["Management overview", "Scoped CSV export"],
+    "scope": "Actual deployed assets with isolated API fixtures, separate from live database RPC checks."
+  },
+  "screenshots": {
+    "data": "Isolated fixtures, not production client records.",
+    "desktop": "connectlabs-management-insights-1440.png",
+    "tablet": "connectlabs-management-insights-1024.png",
+    "mobile": "connectlabs-management-insights-390.png"
+  },
+  "liveRpcChecks": {
+    "ownerScope": true,
+    "clientScope": true,
+    "anonymousExecuteDenied": true,
+    "currentSpaces": 76,
+    "occupied": 27,
+    "available": 13,
+    "reserved": 9,
+    "common": 27,
+    "assignableOccupancy": "27 / 49 = 55.1%",
+    "availableDesks": 29,
+    "last7daySubmissions": 0,
+    "allTimeNewBacklog": 2,
+    "newOlderThan7days": 2
+  },
+  "tests": {
+    "unit": 476,
+    "databaseSuites": 22,
+    "browser": 21,
+    "build": "passed",
+    "formatting": "passed",
+    "lightAndDarkAccessibility": "No serious or critical violations",
+    "responsive": "1440px desktop, 1024x600 tablet, 390px mobile and 200% text size"
+  },
+  "preservation": {
+    "result": "Before and after checksums match for all listed canonical records.",
+    "buildings": {
+      "records": 1,
+      "md5": "11429e445ff510c44d9d06a2465fde96"
+    },
+    "floors": {
+      "records": 1,
+      "md5": "2d8441c25de30147feffbedcf9d80aed"
+    },
+    "spaces": {
+      "records": 76,
+      "md5": "5c4265fad6468acbea426ebc7f5b7621"
+    },
+    "occupancies": {
+      "records": 9,
+      "md5": "d4f9f72cc018594c6db1699b2e665141"
+    },
+    "scans": {
+      "records": 1,
+      "md5": "46559d9a9f31c5674abe65b1e78c6637"
+    },
+    "viewpoints": {
+      "records": 55,
+      "md5": "6115e8bce9d36806473af0c30560da1a"
+    },
+    "enquiries": {
+      "records": 2,
+      "md5": "53c0baf2ab8931a3382949d9c1e6576d"
+    }
+  },
+  "securityAdvisors": "Unchanged existing findings; new endpoint adds no advisor findings.",
+  "authIdentityCreatedOrModified": false,
+  "limitations": [
+    "Local browser verification uses isolated API fixtures; real owner/client RPC scopes are checked separately.",
+    "Current inventory and enquiry backlog are snapshots; the activity period applies to events and submissions.",
+    "Inspections and arrivals are event totals, not unique people or conversion.",
+    "First observed events do not prove continuous tracking coverage."
+  ],
+  "routes": [
+    {
+      "route": "/admin",
+      "status": 200
+    },
+    {
+      "route": "/analytics",
+      "status": 200
+    },
+    {
+      "route": "/user-management",
+      "status": 200
+    },
+    {
+      "route": "/sections?section=enquiries",
+      "status": 200
+    },
+    {
+      "route": "/experience",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-2S5qvreM.js",
+      "sha256": "66ab53518acb72ac0aa04e30b9bebf36318d728c45cdaea55cd0004476cebdc2",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "AdminApp-DU05Ru26.js",
+      "sha256": "a9aa74e8f029e23a19a6e1a5ca79d57af1334430ddb790156b38319b2afbdc9e",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-CjTvtCkj.js",
+      "sha256": "b20c8aa08254d6c816e6eb2e34122240609cdf9afc36bc3356f6c094521e0873",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-C8d2Lyrp.css",
+      "sha256": "95944dc009ce0f252854ab27ebbcf6daa8a78d756600f7af73e1cb75073535c3",
+      "matchesTestedBuild": true
+    }
+  ],
+  "anonymousBrowser": {
+    "signInRequired": true,
+    "pageErrors": []
+  },
+  "releaseCommit": "3f00eeaf235a6744e6d09b0105499e2600a5d106",
+  "verifiedAt": "2026-11-23T14:37:47.748Z"
+}

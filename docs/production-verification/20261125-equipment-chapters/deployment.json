@@ -1,0 +1,14 @@
+{
+  "commit": {
+    "createdAt": "2026-11-25T14:18:53Z",
+    "id": "f888252d9a97ba2ebb9e6a58a0d77512de66926b",
+    "message": "Add Admin equipment camera viewpoints and room-based equipment tours"
+  },
+  "createdAt": "2026-11-25T14:18:57.407243Z",
+  "finishedAt": "2026-11-25T14:19:21.765812Z",
+  "id": "dep-dc3esk8473hc73fn6m30",
+  "startedAt": "2026-11-25T14:18:57.405797Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-25T14:19:21.766029Z"
+}

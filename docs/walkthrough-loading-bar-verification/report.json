@@ -1,0 +1,97 @@
+{
+  "base": "https://connectlabs.navme.space",
+  "date": "2026-11-24",
+  "status": "live",
+  "renderDeploy": "dep-dc29i3vlk1mc73avrqt0",
+  "renderStatus": "live",
+  "productionVerification": {
+    "experienceRouteStatus": 200,
+    "viewerJavaScriptAndCssMatchTestedBuild": true,
+    "scope": "Served assets verified on the custom domain; loading, ready and error behavior checked with isolated provider fixtures."
+  },
+  "scope": "Add a loading bar to the existing Preparing your 3D walkthrough surface.",
+  "behavior": "Indeterminate animated orange bar while preparing; omitted on failure and removed with the existing ready state. Reduced motion retains a visible static segment.",
+  "accessibility": "Progressbar named by the existing translated status message; no invented percentage or aria-valuenow.",
+  "preservation": {
+    "sdkStartupChanged": false,
+    "readinessConditionsChanged": false,
+    "cameraOrIframeGeometryChanged": false,
+    "recoveryOrNavigationChanged": false,
+    "productionDataChanged": false,
+    "analyticsChanged": false
+  },
+  "checks": {
+    "viewerBrowser": 12,
+    "build": "passed",
+    "formatting": "passed",
+    "cases": [
+      "Loading animation",
+      "Removal on readiness",
+      "No bar on failure",
+      "Reduced-motion static indicator",
+      "Retained camera layout across five viewports",
+      "Native travel and Full View"
+    ]
+  },
+  "verificationScope": "Browser checks use isolated provider and API fixtures. Production asset checks follow deployment.",
+  "routes": [
+    {
+      "route": "/admin",
+      "status": 200
+    },
+    {
+      "route": "/analytics",
+      "status": 200
+    },
+    {
+      "route": "/user-management",
+      "status": 200
+    },
+    {
+      "route": "/sections?section=enquiries",
+      "status": 200
+    },
+    {
+      "route": "/experience",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-DxtbhFIx.js",
+      "sha256": "9a46f039c7af5608fb4eb316d52b3e808e87ea908f03ff69d3df695900427443",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "AdminApp-Qej0j_so.js",
+      "sha256": "56c7c678189d1516bd82fcf95f6a410e717c5abc2429a162da2857904131ca68",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-BbKTIvaa.js",
+      "sha256": "5efae2da07a2b31e3f3dbb8d0957f9f5d9ebac855415de78f68f601e0a50aad5",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-Be9e4CFc.css",
+      "sha256": "07d2d99656e751b4a66e9d9637fa3fec7f3a0369fb6d24129568f1fbe21eaec9",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "MatterportViewer-C7lbxnST.css",
+      "sha256": "939cb2e86e57af601adbb53da4ae779e5fb03f25b8deedfe24f6208746686592",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "MatterportViewer-C9-ZjS-9.js",
+      "sha256": "14d940a2ca2bb89bf993b86f6e975a0881164d6242579f83d36e63dfe3177359",
+      "matchesTestedBuild": true
+    }
+  ],
+  "anonymousBrowser": {
+    "signInRequired": true,
+    "pageErrors": []
+  },
+  "releaseCommit": "29f2a96a8cd876ba831923dfc70b27da38b28698",
+  "verifiedAt": "2026-11-23T19:51:26.671Z"
+}

@@ -1,0 +1,203 @@
+.equipment-marker-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 4;
+}
+.equipment-map-marker {
+  position: relative;
+  transform: none;
+  inline-size: 36px;
+  block-size: 36px;
+  min-height: 36px;
+  display: grid;
+  place-items: center;
+  border: 2px solid white;
+  border-radius: 50%;
+  color: white;
+  box-shadow: 0 2px 8px #0005;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+.equipment-marker-anchor {
+  position: absolute;
+  z-index: 4;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.equipment-marker-anchor .equipment-map-marker {
+  pointer-events: auto;
+}
+.equipment-map-marker-connectlabs {
+  overflow: visible;
+}
+.equipment-map-marker-connectlabs::after {
+  content: "";
+  position: absolute;
+  left: 34%;
+  top: 73%;
+  z-index: -1;
+  width: 30px;
+  height: 1px;
+  background: white;
+  transform: rotate(130deg);
+  transform-origin: left center;
+}
+.equipment-map-marker-point {
+  inline-size: 11px;
+  block-size: 11px;
+  border-radius: 50%;
+  background: white;
+}
+.equipment-marker-card {
+  position: absolute;
+  z-index: 5;
+  bottom: calc(100% + 12px);
+  width: min(280px, calc(100% - 16px));
+  max-width: calc(100vw - 32px);
+  max-height: min(220px, calc(100% - 20px));
+  overflow: auto;
+  padding: 12px 14px;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  background: #222;
+  color: #fff;
+  box-shadow: 0 4px 16px #0006;
+  font-size: 13px;
+  line-height: 1.45;
+  pointer-events: auto;
+}
+.equipment-marker-card::after {
+  content: "";
+  position: absolute;
+  left: 18px;
+  bottom: -7px;
+  width: 12px;
+  height: 12px;
+  border-right: 1px solid white;
+  border-bottom: 1px solid white;
+  background: #222;
+  transform: rotate(45deg);
+}
+.equipment-marker-card strong {
+  display: block;
+  margin-bottom: 5px;
+}
+.equipment-marker-card p {
+  margin: 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.equipment-marker-card-center {
+  left: 50%;
+  transform: translateX(-50%);
+}
+.equipment-marker-card-left {
+  left: 0;
+}
+.equipment-marker-card-right {
+  right: 0;
+}
+.equipment-marker-card-below {
+  top: calc(100% + 12px);
+  bottom: auto;
+}
+.equipment-marker-card-below::after {
+  top: -7px;
+  bottom: auto;
+  transform: rotate(225deg);
+}
+.equipment-map-marker[aria-pressed="true"] {
+  outline: 3px solid #18c6c8;
+  outline-offset: 3px;
+}
+.equipment-map-marker:focus-visible {
+  outline: none;
+}
+.equipment-location-indicator {
+  border-radius: 10px;
+  border-style: dashed;
+}
+.equipment-placement-actions {
+  position: absolute;
+  z-index: 35;
+  inset-inline-start: 16px;
+  inset-block-start: 90px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-inline-size: min(480px, calc(100% - 32px));
+  padding: 12px;
+  background: var(--surface-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+}
+.equipment-placement-actions p {
+  margin: 0;
+  font-size: 13px;
+}
+.equipment-import-preview {
+  max-block-size: 34dvh;
+  overflow-y: auto;
+  padding-inline-start: 22px;
+}
+.equipment-import-preview li {
+  padding-block: 3px;
+}
+.equipment-map-marker[aria-pressed="true"] {
+  color: #252a30;
+  outline: none;
+  border-style: solid;
+}
+.equipment-selection-label {
+  position: absolute;
+  bottom: calc(100% + 8px);
+  width: max-content;
+  max-width: min(240px, calc(100vw - 48px));
+  padding: 6px 9px;
+  border-radius: 8px;
+  color: var(--text-primary);
+  background: var(--surface-card);
+  box-shadow: 0 3px 14px rgb(0 0 0 / 16%);
+  pointer-events: none;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.equipment-selection-label > span {
+  display: block;
+  font-size: 10px;
+  color: var(--text-secondary);
+  line-height: 1.4;
+}
+.equipment-selection-label > strong {
+  display: block;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.equipment-selection-label-below {
+  bottom: auto;
+  top: calc(100% + 8px);
+}
+.equipment-info-heading {
+  flex: 1;
+  min-width: 0;
+}
+.equipment-selection-status {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 3px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 500;
+}
+.equipment-selection-connector {
+  position: absolute;
+  top: 100%;
+  left: calc(50% - 1px);
+  width: 2px;
+  background: #f2c765;
+  pointer-events: none;
+}

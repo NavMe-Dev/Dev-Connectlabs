@@ -1,0 +1,219 @@
+.dialog.drawer.equipment-management-drawer {
+  width: min(560px, 100%);
+  max-width: 100%;
+  padding: 0;
+  color: var(--text-primary);
+  background: var(--surface-card);
+  overscroll-behavior: contain;
+}
+.equipment-management-drawer .dialog-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 16px 20px;
+  margin: 0;
+  background: var(--surface-card);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.equipment-management {
+  padding: 20px 20px max(24px, env(safe-area-inset-bottom));
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.equipment-management p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.equipment-management-heading,
+.equipment-management-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.equipment-management-heading {
+  justify-content: space-between;
+}
+.equipment-management-heading p {
+  flex: 1 1 180px;
+}
+.equipment-management .button,
+.equipment-management-drawer .icon-button {
+  min-height: 44px;
+}
+.equipment-management-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.equipment-management-summary > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-subtle);
+  border-radius: 12px;
+  min-width: 0;
+}
+.equipment-management-summary span {
+  font-size: 12px;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+.equipment-management-summary strong {
+  font-size: 24px;
+}
+.equipment-management-search {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 0 12px;
+}
+.equipment-management-search input {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  min-width: 0;
+  width: 100%;
+  min-height: 44px;
+  color: var(--text-primary);
+}
+.equipment-management-filter {
+  display: grid;
+  gap: 8px;
+  font-size: 12px;
+}
+.equipment-management-filter select {
+  min-height: 44px;
+  width: 100%;
+  min-width: 0;
+  background: var(--surface-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+}
+.equipment-management-list {
+  display: grid;
+  gap: 12px;
+}
+.equipment-management-item {
+  min-width: 0;
+  border: 1px solid var(--border-subtle);
+  border-radius: 13px;
+  padding: 14px;
+  display: grid;
+  gap: 12px;
+}
+.equipment-management-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+  color: var(--text-primary);
+  border: 0;
+  text-align: start;
+  font-size: 13px;
+  cursor: pointer;
+}
+.equipment-management-card > span {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.equipment-management-card-title {
+  display: flex;
+  gap: 8px;
+  align-items: start;
+}
+.equipment-management svg {
+  flex-shrink: 0;
+}
+.equipment-management-description {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.equipment-management-card .equipment-management-description {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: var(--text-secondary);
+}
+.equipment-management-status {
+  align-self: start;
+  justify-self: start;
+  display: inline-block;
+  padding: 4px 8px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  background: var(--surface-subtle);
+  font-size: 12px;
+}
+.equipment-management-details {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+.equipment-management-details > .button {
+  justify-self: start;
+}
+.equipment-management-details h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.equipment-management-details dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+}
+.equipment-management-details dt {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.equipment-management-details dd {
+  margin: 6px 0 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.equipment-management-publication {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 16px;
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+}
+.equipment-management :is(button, input, select):focus-visible {
+  outline: 2px solid var(--brand-orange-ink);
+  outline-offset: 3px;
+}
+@media (max-width: 767px) {
+  .dialog.drawer.equipment-management-drawer,
+  body:has(.connect-workspace) .dialog.drawer.equipment-management-drawer {
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+    padding-top: env(safe-area-inset-top);
+  }
+  .equipment-management {
+    padding-inline: max(16px, env(safe-area-inset-left))
+      max(16px, env(safe-area-inset-right));
+  }
+  .equipment-management :is(input, select) {
+    font-size: 16px;
+  }
+  .equipment-management-actions > .button {
+    flex: 1;
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "workspaceId": "tea-d9dsalurnols73d3t4cg",
+  "serviceId": "srv-dbngu5qjnfac73cbkc10",
+  "verificationSource": "Render MCP list_deploys",
+  "url": "https://connectlabs.navme.space/experience",
+  "commit": {
+    "createdAt": "2026-11-20T11:37:10Z",
+    "id": "240819c3ac8e82e3d805a991a905c9fa1f8d54af",
+    "message": "Trace runtime failures in panorama release verification"
+  },
+  "createdAt": "2026-11-20T11:40:09.723424Z",
+  "finishedAt": "2026-11-20T11:40:39.456499Z",
+  "id": "dep-dc03368ae00c73ar3vtg",
+  "startedAt": "2026-11-20T11:40:09.721934Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-20T11:40:39.456775Z"
+}

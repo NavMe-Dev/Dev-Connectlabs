@@ -1,0 +1,468 @@
+.viewer-ask-craig {
+  position: absolute;
+  right: calc(100% + 8px);
+  top: 50%;
+  transform: translateY(-50%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  min-width: 112px;
+  padding: 10px 12px;
+  border: 1px solid #f36b21;
+  border-radius: 12px;
+  background: #f36b21;
+  color: #252a30;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  line-height: 1.25;
+  white-space: nowrap;
+  box-shadow: 0 4px 18px rgb(0 0 0 / 16%);
+  cursor: pointer;
+}
+
+.viewer-ask-craig:hover {
+  background: #ff833e;
+}
+
+.viewer-ask-craig:focus-visible {
+  outline: 3px solid var(--text-primary);
+  outline-offset: 3px;
+}
+
+.viewer-ask-craig svg {
+  flex: 0 0 16px;
+}
+
+.experience-space-enquiry {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  margin: 0 10px 7px;
+  text-align: start;
+}
+
+/* Stack the enquiry action above its platform credit in one measured dock. */
+.viewer-contact-dock {
+  position: absolute;
+  right: max(16px, env(safe-area-inset-right));
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  z-index: 6;
+  max-width: calc(100% - 32px);
+}
+.viewer-contact-dock .viewer-ask-craig-detached {
+  position: static;
+  transform: none;
+}
+.viewer-contact-dock[data-tag-anchored="true"] {
+  right: auto;
+  bottom: auto;
+  width: max-content;
+}
+.viewer-contact-dock .viewer-platform-brand-detached {
+  position: static;
+  min-height: 54px;
+  max-width: 100%;
+  padding: 8px 11px;
+  gap: 8px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 10%);
+}
+.viewer-platform-brand-detached img {
+  width: 36px;
+  height: 36px;
+  flex-basis: 36px;
+}
+.viewer-platform-brand-detached .viewer-platform-brand-divider {
+  height: 24px;
+}
+
+.viewer-platform-brand-detached .viewer-platform-brand-copy strong {
+  font-size: 11px;
+  letter-spacing: 0.015em;
+}
+.viewer-platform-brand-detached .viewer-platform-brand-copy > span {
+  font-size: 10px;
+}
+
+@media (max-width: 900px) {
+  .experience-immersive .viewer-control-dock {
+    bottom: calc(132px + env(safe-area-inset-bottom));
+  }
+  .experience-immersive .viewer-frame .connect-bottom-floating {
+    bottom: calc(194px + env(safe-area-inset-bottom));
+  }
+  .experience-immersive .viewer-frame .occupancy-filter-empty {
+    bottom: calc(252px + env(safe-area-inset-bottom));
+  }
+}
+
+/* Clip only native bottom chrome, never resize/translate the SDK canvas: world
+   projections and pointer coordinates continue to use the full viewport. */
+.viewer-frame-custom-footer {
+  --viewer-footer-height: calc(56px + env(safe-area-inset-bottom));
+  background: #202020;
+}
+.viewer-frame-custom-footer > iframe {
+  clip-path: inset(0 0 var(--viewer-footer-height) 0);
+  /* Feather the scene into its neutral backdrop, with no solid footer panel. */
+  mask-image: linear-gradient(
+    to bottom,
+    #000 0,
+    #000 calc(100% - var(--viewer-footer-height) - 16px),
+    transparent calc(100% - var(--viewer-footer-height))
+  );
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    #000 0,
+    #000 calc(100% - var(--viewer-footer-height) - 16px),
+    transparent calc(100% - var(--viewer-footer-height))
+  );
+}
+.viewer-footer-surface {
+  position: absolute;
+  inset: auto 0 0;
+  height: var(--viewer-footer-height);
+  z-index: 4;
+  background: transparent;
+  border: 0;
+}
+.experience[data-arrival="true"] .experience-explorer .viewer-footer-surface {
+  visibility: hidden;
+}
+
+/* The viewer controls share the warm palette in both visitor and admin modes. */
+.experience-immersive .experience-view-controls,
+.admin-experience .workspace-view-controls,
+:is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  :is(.room-navigation-label, .viewer-control-dock, .mobile-viewer-tools) {
+  --discovery-focus: var(--brand-orange-ink);
+  --discovery-highlight: var(--brand-orange-tint);
+  --discovery-selection: color-mix(
+    in srgb,
+    var(--brand-orange) 70%,
+    var(--brand-orange-ink)
+  );
+  --discovery-hover: color-mix(
+    in srgb,
+    var(--surface-page) 76%,
+    var(--brand-orange-tint)
+  );
+  --interaction-accent: var(--discovery-focus);
+  --interaction-tint: var(--discovery-highlight);
+}
+:root[data-a11y-contrast="true"]
+  :is(
+    .experience-immersive .experience-view-controls,
+    .admin-experience .workspace-view-controls,
+    :is(
+        .experience-immersive,
+        .viewer-workspace[data-admin-preview="true"],
+        .admin-experience .admin-footer-host
+      )
+      :is(.room-navigation-label, .viewer-control-dock, .mobile-viewer-tools)
+  ) {
+  --discovery-focus: #fff;
+}
+
+/* The floating cards, rather than a full-width strip, provide text contrast. */
+:is(
+    .experience-immersive .experience-stage,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .viewer-control-dock,
+:is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .mobile-viewer-tools-panel[data-expanded="true"],
+:is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .mobile-viewer-tools-handle {
+  background: var(--surface-page);
+  border-color: var(--border-subtle);
+}
+:is(
+    .experience-immersive .experience-stage,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .viewer-control-dock {
+  box-shadow: 0 4px 20px #0003;
+}
+:is(
+    .experience-immersive .experience-stage,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .viewer-control-dock
+  .button {
+  background: var(--surface-card);
+  color: var(--text-primary);
+  border-color: var(--border-subtle);
+}
+:is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .viewer-control-dock
+  .button:not(:disabled):hover,
+:is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .mobile-viewer-tools-handle:hover {
+  background: var(--discovery-hover);
+  color: var(--text-primary);
+}
+:is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .viewer-control-dock
+  .button:is([aria-pressed="true"], [aria-expanded="true"]),
+:is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .mobile-viewer-tools-handle[aria-expanded="true"] {
+  --interaction-indicator: var(--discovery-selection);
+  background: var(--discovery-highlight);
+  color: var(--text-primary);
+  box-shadow: inset 0 -3px var(--interaction-indicator);
+}
+:is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .viewer-control-dock
+  .button:focus-visible,
+:is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .mobile-viewer-tools-handle:focus-visible {
+  --interaction-indicator: var(--discovery-focus);
+}
+
+.workspace-stage:fullscreen
+  .viewer-workspace[data-admin-preview="true"]:has(.mobile-viewer-tools)
+  .viewer-platform-brand,
+.admin-experience:fullscreen[data-mobile-viewer="true"]
+  .admin-footer-host
+  .viewer-platform-brand {
+  inset-inline-start: max(8px, env(safe-area-inset-left));
+  inset-inline-end: auto;
+}
+
+/* Occupancy is shown by the existing dot and status label. */
+:root
+  :is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .room-label-layer
+  .room-navigation-label {
+  border-color: var(--border-subtle) !important;
+  background: var(--surface-card);
+  color: var(--text-primary);
+}
+:root
+  :is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .room-label-layer
+  .room-navigation-label:hover {
+  background: var(--discovery-hover);
+}
+:root
+  :is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .room-label-layer
+  .room-navigation-label[aria-pressed="true"] {
+  --interaction-indicator: var(--discovery-selection);
+  background: var(--discovery-highlight);
+  box-shadow: inset 0 -3px var(--interaction-indicator);
+}
+:root
+  :is(
+    .experience-immersive,
+    .viewer-workspace[data-admin-preview="true"],
+    .admin-experience .admin-footer-host
+  )
+  .room-label-layer
+  .room-navigation-label:focus-visible {
+  --interaction-indicator: var(--discovery-focus);
+}
+
+.room-navigation-label-pinned {
+  border-radius: 999px;
+}
+
+@keyframes ask-craig-idle {
+  0%,
+  100% {
+    translate: 0 0;
+    box-shadow: 0 4px 18px rgb(0 0 0 / 16%);
+  }
+  50% {
+    translate: 0 -4px;
+    box-shadow: 0 6px 22px rgb(243 107 33 / 35%);
+  }
+}
+.viewer-ask-craig[data-idle="true"] {
+  animation: ask-craig-idle 3.5s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .viewer-ask-craig[data-idle="true"] {
+    animation: none;
+  }
+}
+
+.experience[data-mobile-viewer="true"] > .experience-header {
+  display: grid;
+  grid-template:
+    "connectlabs navme" auto
+    "actions actions" auto / minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: 8px;
+  row-gap: 4px;
+  padding-block: 6px;
+}
+
+:root[dir="rtl"] .experience[data-mobile-viewer="true"] > .experience-header {
+  grid-template-areas: "navme connectlabs" "actions actions";
+}
+
+.experience[data-mobile-viewer="true"]
+  > .experience-header
+  > .experience-brand {
+  grid-area: connectlabs;
+  justify-self: left;
+  min-width: 0;
+  position: relative;
+}
+
+@media (max-width: 900px) {
+  .experience[data-mobile-viewer="true"]
+    > .experience-header
+    > button.experience-brand::before {
+    content: "";
+    position: absolute;
+    inset-block: -8px;
+    inset-inline: 0;
+  }
+}
+
+.experience[data-mobile-viewer="true"]
+  > .experience-header
+  > .experience-brand
+  .connectlabs-logo {
+  display: block;
+  max-width: 100%;
+}
+
+.experience[data-mobile-viewer="true"] > .experience-header > nav {
+  grid-area: actions;
+  gap: 4px 6px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  min-width: 0;
+}
+
+.experience-header > .viewer-platform-brand-header {
+  position: static;
+  grid-area: navme;
+  justify-self: right;
+  max-width: 100%;
+  min-height: 0;
+  min-width: 0;
+  padding: 0;
+  gap: 5px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.experience-header > .viewer-platform-brand-header img {
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+}
+
+.experience-header
+  > .viewer-platform-brand-header
+  .viewer-platform-brand-divider {
+  display: none;
+}
+
+.experience-header > .viewer-platform-brand-header .viewer-platform-brand-copy {
+  min-width: 0;
+  gap: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 700px) and (orientation: landscape) {
+  .experience[data-mobile-viewer="true"] > .experience-header {
+    grid-template:
+      "connectlabs actions navme" auto /
+      minmax(0, 1fr) minmax(0, auto) minmax(0, 1fr);
+    column-gap: 12px;
+  }
+
+  :root[dir="rtl"] .experience[data-mobile-viewer="true"] > .experience-header {
+    grid-template-areas: "navme actions connectlabs";
+  }
+}
+
+@media (min-width: 600px) and (max-width: 699px) and (max-height: 500px) and (orientation: landscape) {
+  .experience[data-mobile-viewer="true"] > .experience-header {
+    grid-template:
+      "connectlabs actions navme" auto /
+      minmax(0, 1fr) auto minmax(0, 1fr);
+    column-gap: 6px;
+  }
+
+  :root[dir="rtl"] .experience[data-mobile-viewer="true"] > .experience-header {
+    grid-template-areas: "navme actions connectlabs";
+  }
+
+  .experience[data-mobile-viewer="true"]
+    > .experience-header
+    > .experience-brand
+    .connectlabs-logo {
+    max-width: 145px;
+  }
+
+  .experience[data-mobile-viewer="true"] > .experience-header > nav {
+    flex-wrap: nowrap;
+  }
+}

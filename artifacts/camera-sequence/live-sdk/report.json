@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-11-27T06:07:56.429Z",
+  "origin": "http://127.0.0.1:5173",
+  "mocked": false,
+  "connected": false,
+  "checks": [],
+  "limitation": "Matterport requires human verification. Live checks stopped without interaction or bypass."
+}

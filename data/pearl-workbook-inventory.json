@@ -1,0 +1,1594 @@
+{
+  "report": {
+    "source_file": "Pearl_L7_Connect_Labs_Space_Inventory_Updated.xlsx",
+    "sha256": "ca10df4e1c7dc69884602a6b05014db003a4e2d5ac8f41c3523a23cedade001e",
+    "sheets": [
+      "All Spaces",
+      "equipment",
+      "Summary",
+      "Source & Notes",
+      "Member logo link"
+    ],
+    "source_space_rows": 85,
+    "unique_spaces": 74,
+    "categories": {
+      "Equipment": 4,
+      "Lab": 28,
+      "Office": 12,
+      "Amenities": 11,
+      "Support / Circulation": 17,
+      "Shared Work Space": 2
+    },
+    "occupancy": {
+      "Occupied": 26,
+      "Reserved": 8,
+      "Available": 13,
+      "Common": 27
+    },
+    "equipment": 22,
+    "desks": 44,
+    "assigned_desks": 15,
+    "unassigned_desks": 29,
+    "missing_area": [
+      "L-2",
+      "L-22",
+      "R731",
+      "R732",
+      "R734",
+      "R736"
+    ],
+    "conflicts": [
+      {
+        "source_row": 62,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 63,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 64,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 69,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 70,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 71,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 72,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 73,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 74,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 75,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      },
+      {
+        "source_row": 76,
+        "issue": "Parent Available status repeated on a company-assigned desk; assigned desks treated as Occupied."
+      }
+    ],
+    "summary": "Cached Summary totals are stale; unique All Spaces records are authoritative.",
+    "available_desks": 29
+  },
+  "spaces": [
+    {
+      "number": "L-1",
+      "type": "Core Lab",
+      "category": "Equipment",
+      "status": "Occupied",
+      "member": "Shared Lab",
+      "area_sf": 445.0,
+      "source_row": 2,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-2",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Reserved",
+      "member": null,
+      "area_sf": null,
+      "source_row": 3,
+      "verification": "Owner corrected",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07",
+      "owner_correction": "L-2 is Reserved, has no company label, and its size is unavailable"
+    },
+    {
+      "number": "L-3",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Available",
+      "member": null,
+      "area_sf": 429.0,
+      "source_row": 4,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-4",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Available",
+      "member": null,
+      "area_sf": 207.0,
+      "source_row": 5,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-5",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Available",
+      "member": null,
+      "area_sf": 429.0,
+      "source_row": 6,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-6",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Reserved",
+      "member": null,
+      "area_sf": 212.0,
+      "source_row": 7,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-7",
+      "type": "Flex Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 426.0,
+      "source_row": 8,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-8",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Available",
+      "member": null,
+      "area_sf": 207.0,
+      "source_row": 9,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-9",
+      "type": "Flex Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 429.0,
+      "source_row": 10,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-10",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 206.0,
+      "source_row": 11,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-11",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 423.0,
+      "source_row": 12,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-12",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Available",
+      "member": null,
+      "area_sf": 205.0,
+      "source_row": 13,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-13",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Reserved",
+      "member": null,
+      "area_sf": 369.0,
+      "source_row": 14,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-14",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Reserved",
+      "member": null,
+      "area_sf": 420.0,
+      "source_row": 15,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-15",
+      "type": "Shared Support Lab",
+      "category": "Equipment",
+      "status": "Available",
+      "member": null,
+      "area_sf": 369.0,
+      "source_row": 16,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-16",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Reserved",
+      "member": null,
+      "area_sf": 198.0,
+      "source_row": 17,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-17",
+      "type": "Large Lab",
+      "category": "Lab",
+      "status": "Available",
+      "member": null,
+      "area_sf": 597.0,
+      "source_row": 18,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-18",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Available",
+      "member": null,
+      "area_sf": 220.0,
+      "source_row": 19,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-19",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Pentax Medical",
+      "area_sf": 440.0,
+      "source_row": 20,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-20",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Available",
+      "member": null,
+      "area_sf": 460.0,
+      "source_row": 21,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-21",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Available",
+      "member": null,
+      "area_sf": 395.0,
+      "source_row": 22,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-22",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Reserved",
+      "member": null,
+      "area_sf": null,
+      "source_row": 23,
+      "verification": "Area not labeled / verify",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-23",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Reserved",
+      "member": null,
+      "area_sf": 462.0,
+      "source_row": 24,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-24",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Sonovivo",
+      "area_sf": 149.0,
+      "source_row": 25,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-26",
+      "type": "Large Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 937.0,
+      "source_row": 26,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-27",
+      "type": "Large Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 796.0,
+      "source_row": 27,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-28",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "HealthTech Partner Global",
+      "area_sf": 815.0,
+      "source_row": 28,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-29",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Reserved",
+      "member": null,
+      "area_sf": 210.0,
+      "source_row": 29,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-30",
+      "type": "Small Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 485.0,
+      "source_row": 30,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-33",
+      "type": "Medium Lab",
+      "category": "Lab",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 670.0,
+      "source_row": 31,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-35",
+      "type": "Glass Wash / AutoClave",
+      "category": "Equipment",
+      "status": "Occupied",
+      "member": "Shared Lab",
+      "area_sf": 120.0,
+      "source_row": 32,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "L-36",
+      "type": "Equipment",
+      "category": "Equipment",
+      "status": "Occupied",
+      "member": null,
+      "area_sf": 247.0,
+      "source_row": 33,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-1",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Clarametyx Biosciences",
+      "area_sf": 111.0,
+      "source_row": 34,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-2",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 111.0,
+      "source_row": 35,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-3",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 112.0,
+      "source_row": 36,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-4",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 112.0,
+      "source_row": 37,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-5",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Continuum Care Services",
+      "area_sf": 112.0,
+      "source_row": 38,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-6",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Cushman & Wakefield",
+      "area_sf": 112.0,
+      "source_row": 39,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-7",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Pentax Medical",
+      "area_sf": 122.0,
+      "source_row": 40,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-8",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Investor Corner",
+      "area_sf": 121.0,
+      "source_row": 41,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-9",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Mindmaze therapeutics",
+      "area_sf": 124.0,
+      "source_row": 42,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-10",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Economic Development",
+      "area_sf": 124.0,
+      "source_row": 43,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-11",
+      "type": "Office",
+      "category": "Office",
+      "status": "Available",
+      "member": null,
+      "area_sf": 160.0,
+      "source_row": 44,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "O-12",
+      "type": "Office",
+      "category": "Office",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 94.0,
+      "source_row": 45,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "C-1",
+      "type": "Lobby / Management",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 444.0,
+      "source_row": 46,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "C-2",
+      "type": "Conference",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 414.0,
+      "source_row": 47,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "C-3",
+      "type": "Cafe",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 648.0,
+      "source_row": 48,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "C-4",
+      "type": "Wellness",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 232.0,
+      "source_row": 49,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "C-5",
+      "type": "Phone",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 57.0,
+      "source_row": 50,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "C-6",
+      "type": "Phone",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 52.0,
+      "source_row": 51,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "C-7",
+      "type": "Wellness",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 72.0,
+      "source_row": 52,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R701",
+      "type": "Women",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 96.0,
+      "source_row": 53,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R702",
+      "type": "Men",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 78.0,
+      "source_row": 54,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R703",
+      "type": "AV / IT",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 132.0,
+      "source_row": 55,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R704",
+      "type": "Electrical",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 137.0,
+      "source_row": 56,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R705EL",
+      "type": "Elevator Lobby",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 317.0,
+      "source_row": 57,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R705C",
+      "type": "Corridor",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 132.0,
+      "source_row": 58,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R713",
+      "type": "Mail",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 62.0,
+      "source_row": 59,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R715",
+      "type": "Gas",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 69.0,
+      "source_row": 60,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R717",
+      "type": "Shared Work Space",
+      "category": "Shared Work Space",
+      "status": "Available",
+      "member": null,
+      "area_sf": 715.0,
+      "source_row": 61,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07",
+      "desk_range": [
+        19,
+        44
+      ]
+    },
+    {
+      "number": "R718",
+      "type": "Copy",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 51.0,
+      "source_row": 65,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R719",
+      "type": "IT",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 48.0,
+      "source_row": 66,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R720",
+      "type": "Collaboration Space",
+      "category": "Amenities",
+      "status": "Common",
+      "member": null,
+      "area_sf": 362.0,
+      "source_row": 67,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R721",
+      "type": "Shared Work Space",
+      "category": "Shared Work Space",
+      "status": "Available",
+      "member": null,
+      "area_sf": 622.0,
+      "source_row": 68,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07",
+      "desk_range": [
+        1,
+        18
+      ]
+    },
+    {
+      "number": "R722",
+      "type": "Closet",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 19.0,
+      "source_row": 77,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R727",
+      "type": "Office",
+      "category": "Support / Circulation",
+      "status": "Occupied",
+      "member": "Trac Bio",
+      "area_sf": 775.0,
+      "source_row": 78,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R730",
+      "type": "Corridor",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 270.0,
+      "source_row": 79,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R731",
+      "type": "Corridor",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": null,
+      "source_row": 80,
+      "verification": "Area not labeled / verify",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R732",
+      "type": "Corridor",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": null,
+      "source_row": 81,
+      "verification": "Area not labeled / verify",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R734",
+      "type": "Corridor",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": null,
+      "source_row": 82,
+      "verification": "Area not labeled / verify",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R735",
+      "type": "Corridor",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 407.0,
+      "source_row": 83,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R736",
+      "type": "Corridor",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": null,
+      "source_row": 84,
+      "verification": "Area not labeled / verify",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R737",
+      "type": "Corridor",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 195.0,
+      "source_row": 85,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    },
+    {
+      "number": "R738",
+      "type": "Corridor",
+      "category": "Support / Circulation",
+      "status": "Common",
+      "member": null,
+      "area_sf": 193.0,
+      "source_row": 86,
+      "verification": "Listed",
+      "source": "Floor plan, page 1",
+      "plan_date": "2025-02-07"
+    }
+  ],
+  "desks": [
+    {
+      "space": "R717",
+      "number": 19,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 20,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 21,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 22,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 23,
+      "member": "Lind",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 63
+    },
+    {
+      "space": "R717",
+      "number": 24,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 25,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 26,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 27,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 28,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 29,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 30,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 31,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 32,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 33,
+      "member": "Portheas",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 64
+    },
+    {
+      "space": "R717",
+      "number": 34,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 35,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 36,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 37,
+      "member": "Hippocratic AI",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 62
+    },
+    {
+      "space": "R717",
+      "number": 38,
+      "member": "Hippocratic AI",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 62
+    },
+    {
+      "space": "R717",
+      "number": 39,
+      "member": "Hippocratic AI",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 62
+    },
+    {
+      "space": "R717",
+      "number": 40,
+      "member": "Hippocratic AI",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 62
+    },
+    {
+      "space": "R717",
+      "number": 41,
+      "member": "Hippocratic AI",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 62
+    },
+    {
+      "space": "R717",
+      "number": 42,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 43,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R717",
+      "number": 44,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 61,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 1,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 2,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 3,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 4,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 5,
+      "member": "5 Stones Growth Systems",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 74
+    },
+    {
+      "space": "R721",
+      "number": 6,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 7,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 8,
+      "member": "global ridge Pharmaceutical",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 73
+    },
+    {
+      "space": "R721",
+      "number": 9,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 10,
+      "member": "Telemedicine",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 75
+    },
+    {
+      "space": "R721",
+      "number": 11,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 12,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 13,
+      "member": null,
+      "status": "Available",
+      "availability_verified": true,
+      "source_row": 68,
+      "availability_basis": "Workbook shared space is Available and desk has no company assignment"
+    },
+    {
+      "space": "R721",
+      "number": 14,
+      "member": "Predoc",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 69
+    },
+    {
+      "space": "R721",
+      "number": 15,
+      "member": "Advisory 5",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 72
+    },
+    {
+      "space": "R721",
+      "number": 16,
+      "member": "Gravity Cruch",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 76
+    },
+    {
+      "space": "R721",
+      "number": 17,
+      "member": "ibeam",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 71
+    },
+    {
+      "space": "R721",
+      "number": 18,
+      "member": "Eshelman  innovation",
+      "status": "Occupied",
+      "availability_verified": true,
+      "source_row": 70
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Biological Safety Cabinet",
+      "space": "L-15",
+      "manufacturer": "Thermo Scientific",
+      "model": "1500 Series II Class A2",
+      "source_row": 1
+    },
+    {
+      "name": "CO2 Incubator",
+      "space": "L-15",
+      "manufacturer": "Thermo Scientific",
+      "model": "Vios iDX 165",
+      "source_row": 2
+    },
+    {
+      "name": "Sorvall ST8FR Centrifuge",
+      "space": "L-15",
+      "manufacturer": "Thermo Scientific",
+      "model": "ST8FR",
+      "source_row": 3
+    },
+    {
+      "name": "Isotemp 5L Water Bath",
+      "space": "L-15",
+      "manufacturer": "Fisherbrand",
+      "model": "",
+      "source_row": 4
+    },
+    {
+      "name": "Basic Vortex Mixer",
+      "space": "L-15",
+      "manufacturer": "Thermo Scientific",
+      "model": "88882011",
+      "source_row": 5
+    },
+    {
+      "name": "Tri Inverted Microscope",
+      "space": "L-15",
+      "manufacturer": "Fisherbrand",
+      "model": "3000013",
+      "source_row": 6
+    },
+    {
+      "name": "Tuttnauer Autoclave 5075HSG",
+      "space": "L-35",
+      "manufacturer": "Heidolph",
+      "model": "5075-EL-PV-G-WS",
+      "source_row": 7
+    },
+    {
+      "name": "Labconco Glasswasher",
+      "space": "L-35",
+      "manufacturer": "Labconco",
+      "model": "FlaskScrubber",
+      "source_row": 8
+    },
+    {
+      "name": "Scotsman Ice Maker",
+      "space": "L-35",
+      "manufacturer": "Scotsman",
+      "model": "UF424A",
+      "source_row": 9
+    },
+    {
+      "name": "Milli-Q IQ 7015 Water System",
+      "space": "L-35",
+      "manufacturer": "Millipore",
+      "model": "ZIQ7015T0",
+      "source_row": 10
+    },
+    {
+      "name": "TSX -30 C Freezer",
+      "space": "L-36",
+      "manufacturer": "Thermo Fisher",
+      "model": "TSX2330FA",
+      "source_row": 11
+    },
+    {
+      "name": "TSX Lab Refrigerator",
+      "space": "L-36",
+      "manufacturer": "Thermo Fisher",
+      "model": "TSX2305GA",
+      "source_row": 12
+    },
+    {
+      "name": "TSX -80 C ULT Freezer",
+      "space": "L-36",
+      "manufacturer": "Thermo Fisher",
+      "model": "TSX60086FA",
+      "source_row": 13
+    },
+    {
+      "name": "FormLabs 4B Medical Package",
+      "space": "L-36",
+      "manufacturer": "FormLabs",
+      "model": "Form 4",
+      "source_row": 14
+    },
+    {
+      "name": "FormLabs Washer",
+      "space": "L-36",
+      "manufacturer": "FormLabs",
+      "model": "Form Wash",
+      "source_row": 15
+    },
+    {
+      "name": "FormLabs Cure",
+      "space": "L-36",
+      "manufacturer": "FormLabs",
+      "model": "Form Cure",
+      "source_row": 16
+    },
+    {
+      "name": "Bambu 3D Printer",
+      "space": "L-1",
+      "manufacturer": "Bambu",
+      "model": "H2D",
+      "source_row": 17
+    },
+    {
+      "name": "Mayku Replicator",
+      "space": "L-1",
+      "manufacturer": "Mayku",
+      "model": "Replicator",
+      "source_row": 18
+    },
+    {
+      "name": "Epilog Edge Laser Cutter",
+      "space": "L-1",
+      "manufacturer": "Epilog",
+      "model": "17000 Laser System",
+      "source_row": 19
+    },
+    {
+      "name": "Tormach CNC Milling Machine",
+      "space": "L-1",
+      "manufacturer": "Tormach",
+      "model": "1100MX",
+      "source_row": 20
+    },
+    {
+      "name": "Artec 3D Scanner",
+      "space": "L-1",
+      "manufacturer": "Artec",
+      "model": "Artec Spider II",
+      "source_row": 21
+    },
+    {
+      "name": "Kobalt Air Compressor",
+      "space": "L-1",
+      "manufacturer": "Kobalt",
+      "model": "2106414",
+      "source_row": 22
+    }
+  ],
+  "source_notes": [
+    {
+      "row": 1,
+      "A": "Field",
+      "B": "Value"
+    },
+    {
+      "row": 2,
+      "A": "Source file",
+      "B": "B&W The Pearl L7 Connect Labs_02072025.pdf"
+    },
+    {
+      "row": 3,
+      "A": "Pages",
+      "B": "1"
+    },
+    {
+      "row": 4,
+      "A": "Drawing title",
+      "B": "L7 CONNECT LABS"
+    },
+    {
+      "row": 5,
+      "A": "Building",
+      "B": "RESEARCH BUILDING 1"
+    },
+    {
+      "row": 6,
+      "A": "District",
+      "B": "THE PEARL INNOVATION DISTRICT"
+    },
+    {
+      "row": 7,
+      "A": "Drawing date",
+      "B": "02/07/2025"
+    },
+    {
+      "row": 8,
+      "A": "Area units",
+      "B": "Square feet (SF)"
+    },
+    {
+      "row": 9,
+      "A": "Method",
+      "B": "Transcribed room labels and areas from plan; no estimated values"
+    },
+    {
+      "row": 11,
+      "A": "Caveat",
+      "B": "Some corridors and L-22 have no legible area on the supplied drawing."
+    },
+    {
+      "row": 12,
+      "A": "Caveat",
+      "B": "Only labeled spaces are included. Unnumbered areas and geometric footprints are not estimated."
+    },
+    {
+      "row": 13,
+      "A": "Caveat",
+      "B": "Room classification follows drawing labels; R727 is marked OFFICE and included under Support / circulation based on room ID prefix."
+    },
+    {
+      "row": 14,
+      "A": "Caveat",
+      "B": "Validate against architectural schedule before contractual or leasing use."
+    }
+  ]
+}

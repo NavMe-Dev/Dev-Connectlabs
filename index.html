@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#fff9f2" />
+    <link rel="preconnect" href="https://my.matterport.com" />
+    <style>
+      #experience-boot {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        background: #252422;
+        pointer-events: none;
+      }
+      #experience-boot img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+      }
+      #experience-boot picture {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+    </style>
+    <script>
+      (() => {
+        let preference = "light";
+        try {
+          const saved = localStorage.getItem("connectlabs-theme");
+          if (saved === "light" || saved === "dark") preference = saved;
+          if (saved === "system")
+            preference = matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+        } catch (_) {}
+        const dark = preference === "dark";
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        document.querySelector('meta[name="theme-color"]').content = dark
+          ? "#181c20"
+          : "#fff9f2";
+        const publicEntry = ["/", "/experience"].includes(
+          location.pathname.replace(/\/+$/, "") || "/",
+        );
+        if (publicEntry) {
+          document.documentElement.dataset.receptionEntry = "true";
+          const preload = document.createElement("link");
+          preload.rel = "preload";
+          preload.as = "image";
+          preload.href =
+            "/images/responsive/reception-1672.webp?v=lossless-20261120";
+          const crop = [
+            ["(max-aspect-ratio: 1/2)", 472],
+            ["(max-aspect-ratio: 3/5)", 568],
+            ["(max-aspect-ratio: 8/5)", 1520],
+          ].find(([media]) => matchMedia(media).matches);
+          if (crop) {
+            preload.href = `/images/responsive/reception-crop-${crop[1]}.webp?v=lossless-20261125`;
+          } else {
+            preload.setAttribute(
+              "imagesrcset",
+              [480, 960, 1440, 1672]
+                .map(
+                  (width) =>
+                    `/images/responsive/reception-${width}.webp?v=lossless-20261120 ${width}w`,
+                )
+                .join(", "),
+            );
+            preload.setAttribute(
+              "imagesizes",
+              "(max-aspect-ratio: 16/9) 178vh, 100vw",
+            );
+          }
+          preload.setAttribute("fetchpriority", "high");
+          document.head.append(preload);
+        }
+      })();
+    </script>
+    <meta
+      name="description"
+      content="ConnectLabs — your buildings, connected in three dimensions."
+    />
+    <link rel="icon" href="/navme-icon.png?v=1" type="image/png" />
+    <link rel="alternate icon" href="/favicon.ico?v=navme1" />
+    <link rel="apple-touch-icon" href="/navme-icon.png?v=1" />
+    <title>ConnectLabs | Property workspace</title>
+  </head>
+  <body>
+    <template id="experience-boot-template">
+      <div id="experience-boot" aria-hidden="true">
+        <picture>
+          <source
+            media="(max-aspect-ratio: 1/2)"
+            srcset="
+              /images/responsive/reception-crop-472.webp?v=lossless-20261125
+            "
+          />
+          <source
+            media="(max-aspect-ratio: 3/5)"
+            srcset="
+              /images/responsive/reception-crop-568.webp?v=lossless-20261125
+            "
+          />
+          <source
+            media="(max-aspect-ratio: 8/5)"
+            srcset="
+              /images/responsive/reception-crop-1520.webp?v=lossless-20261125
+            "
+          />
+          <img
+            src="/images/responsive/reception-1672.webp?v=lossless-20261120"
+            srcset="
+              /images/responsive/reception-480.webp?v=lossless-20261120   480w,
+              /images/responsive/reception-960.webp?v=lossless-20261120   960w,
+              /images/responsive/reception-1440.webp?v=lossless-20261120 1440w,
+              /images/responsive/reception-1672.webp?v=lossless-20261120 1672w
+            "
+            sizes="(max-aspect-ratio: 16/9) 178vh, 100vw"
+            width="1672"
+            height="941"
+            alt=""
+            fetchpriority="high"
+            decoding="sync"
+          />
+        </picture>
+      </div>
+    </template>
+    <script>
+      const receptionTemplate = document.getElementById(
+        "experience-boot-template",
+      );
+      if (document.documentElement.dataset.receptionEntry === "true") {
+        document.body.append(receptionTemplate.content.cloneNode(true));
+      }
+      receptionTemplate.remove();
+    </script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

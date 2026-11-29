@@ -1,0 +1,1918 @@
+{
+  "date": "2026-11-20T09:56:51.202Z",
+  "modelId": "msie3zFeryv",
+  "sourceCommit": "f451c8ffa3b313fcb9cf532b6cb548bd9c377e5f",
+  "plannerSourceSha256": "055b6dd5de86fcb2cc2a47884a1e5f3e9a5b3de3d23ea6a1aca466e7cf2545a3",
+  "publicPolicy": {
+    "avoidMeshTravel": true,
+    "translatedLocationChange": "One650ms native fade to the final real photographic capture",
+    "samePoint": "Native rotation/reframing allowed without translating"
+  },
+  "plannerAvailable": true,
+  "qualification": "Offline metadata, eligibility and planner invariants only. No scene was visually certified and no navigation was executed.",
+  "capturedGraphMetadata": {
+    "floorRecords": 219,
+    "alignmentRecords": 0,
+    "limitation": "Alignment metadata absent from the capture is not inferred; source mesh completeness and texture fidelity are not certified."
+  },
+  "coverage": {
+    "publishedRooms": 74,
+    "mappedRooms": 52,
+    "publishedEquipment": 22,
+    "mappedEquipment": 21,
+    "missingRooms": 22,
+    "missingEquipment": 1,
+    "enabledSweeps": 219,
+    "uniqueDestinationSweeps": 56,
+    "expectedOrderedSweepPairs": 3080,
+    "guidedAmenities": 5,
+    "guidedEquipment": 21
+  },
+  "mapped": [
+    {
+      "kind": "room",
+      "id": "6e8a2340-b2c8-4893-b0e6-bc7df6435198",
+      "label": "L-2",
+      "sweepId": "6nprfa8es6nyapdqntd334tqb",
+      "heading": {
+        "x": 4.45994372470337,
+        "y": -178.96821751969503
+      },
+      "savedPositionDelta": 0.29887746294969075
+    },
+    {
+      "kind": "room",
+      "id": "4214f154-eec1-4985-a0e0-4404e62e6426",
+      "label": "L-3",
+      "sweepId": "ekuk869w2e5wa9czmtndgwtbd",
+      "heading": {
+        "x": -3.3853936165931,
+        "y": -56.428177587718665
+      },
+      "savedPositionDelta": 0.3005719842217625
+    },
+    {
+      "kind": "room",
+      "id": "68162a1a-94c6-4448-b8b2-3c55452a363b",
+      "label": "L-4",
+      "sweepId": "qqi117rz2z7rf36x3tnqb1uhb",
+      "heading": {
+        "x": -1.06199229153066,
+        "y": -23.1906427226495
+      },
+      "savedPositionDelta": 0.2975765931217929
+    },
+    {
+      "kind": "room",
+      "id": "f09a00d0-4939-43e9-99d3-134d900a091b",
+      "label": "L-5",
+      "sweepId": "x2nazsbsu09u5khkps2sm1kyd",
+      "heading": {
+        "x": -1.98494037553812,
+        "y": -173.086495597475
+      },
+      "savedPositionDelta": 0.29993417624296226
+    },
+    {
+      "kind": "room",
+      "id": "8005d38b-5038-49bd-9b13-c57d669022f8",
+      "label": "L-7",
+      "sweepId": "x2nazsbsu09u5khkps2sm1kyd",
+      "heading": {
+        "x": -2.24444775350862,
+        "y": -6.792007352246287
+      },
+      "savedPositionDelta": 0.29993417624296226
+    },
+    {
+      "kind": "room",
+      "id": "950ecf1c-0fdf-45b7-84ba-b0d3b7a5d67d",
+      "label": "L-1 · Core Lab",
+      "sweepId": "q8ag6mhmikk7hk0qqiparxf4a",
+      "heading": {
+        "x": -1.66304331035356,
+        "y": -88.75264751501828
+      },
+      "savedPositionDelta": 0.2955299301255462
+    },
+    {
+      "kind": "room",
+      "id": "6a31680a-f0f1-4f73-8ff7-48fa922a2f93",
+      "label": "L-6",
+      "sweepId": "1p0swxqsxrf3hr6zdxi9q9amd",
+      "heading": {
+        "x": 3.52138315368951,
+        "y": -1.139061386086155
+      },
+      "savedPositionDelta": 0.2982974428627358
+    },
+    {
+      "kind": "room",
+      "id": "476983ac-f458-49c3-86e0-af2137349759",
+      "label": "L-8",
+      "sweepId": "iny325h420b9nx5zhpnm02zuc",
+      "heading": {
+        "x": -2.82904677435111,
+        "y": 179.96262399739896
+      },
+      "savedPositionDelta": 0.29862213223241574
+    },
+    {
+      "kind": "room",
+      "id": "3ab8b775-8da0-471d-8f6f-99ec1c83a996",
+      "label": "L-9",
+      "sweepId": "qdrf9ap6x67x2nie4sfqcr7qc",
+      "heading": {
+        "x": 2.05519747146542,
+        "y": -176.519904176475
+      },
+      "savedPositionDelta": 0.30065113890549877
+    },
+    {
+      "kind": "room",
+      "id": "fd58ef0c-1720-4a35-8f98-58e54d119495",
+      "label": "L-10",
+      "sweepId": "tqt53uq4zyth5t7h2w29ew7hd",
+      "heading": {
+        "x": 1.26005011896003,
+        "y": 176.50172762900002
+      },
+      "savedPositionDelta": 0.29858450615373067
+    },
+    {
+      "kind": "room",
+      "id": "953c31ab-2abc-48e2-99fa-91d0d489a702",
+      "label": "L-11",
+      "sweepId": "eydhzhixurcbd27k4xa32xyyd",
+      "heading": {
+        "x": 3.39363493961026,
+        "y": 171.99203040792202
+      },
+      "savedPositionDelta": 0.3042793797995411
+    },
+    {
+      "kind": "room",
+      "id": "229837d5-6cd1-4f1d-9781-92dd30dd1077",
+      "label": "L-12",
+      "sweepId": "1mmp5mftwbxmag3rn0e6nkw1b",
+      "heading": {
+        "x": -4.0587528922714,
+        "y": -38.02429874667553
+      },
+      "savedPositionDelta": 0.3045802791397389
+    },
+    {
+      "kind": "room",
+      "id": "8dc7ff78-17af-4c41-b95a-3328e769eed5",
+      "label": "L-13",
+      "sweepId": "u1me4bmer6fdarigp8iikkk6c",
+      "heading": {
+        "x": 4.89666460100105,
+        "y": -8.415254726250168
+      },
+      "savedPositionDelta": 0.302984208368025
+    },
+    {
+      "kind": "room",
+      "id": "ebc3e45c-6a1c-41ab-a541-8036f02d4c28",
+      "label": "L-14",
+      "sweepId": "3mninwqc2sbthnnn7mtgt49rb",
+      "heading": {
+        "x": -7.87116783038673,
+        "y": 152.018137289602
+      },
+      "savedPositionDelta": 0.29891366964869165
+    },
+    {
+      "kind": "room",
+      "id": "a1b5b297-987a-4f56-a6f2-9bd801e43fc6",
+      "label": "L-15",
+      "sweepId": "w2ssnx5xs6dxmzpxcw29wp5sd",
+      "heading": {
+        "x": -1.14654355128604,
+        "y": -47.07626447584158
+      },
+      "savedPositionDelta": 0.30411366246349775
+    },
+    {
+      "kind": "room",
+      "id": "94a0263f-db66-4355-ac00-e67cd14e7e3e",
+      "label": "L-16",
+      "sweepId": "9gt3fizfxnkd3s75y6q6t22md",
+      "heading": {
+        "x": 2.83425220734374,
+        "y": 170.63915423170306
+      },
+      "savedPositionDelta": 0.30609468522300926
+    },
+    {
+      "kind": "room",
+      "id": "b6288717-24eb-45d6-b1b4-50a2fe1f703f",
+      "label": "L-17",
+      "sweepId": "3g5prqkhhzpn55bxu4mw24gxd",
+      "heading": {
+        "x": 1.96250579397939,
+        "y": 132.61530770983995
+      },
+      "savedPositionDelta": 0.30843642275311334
+    },
+    {
+      "kind": "room",
+      "id": "7e4c5b7a-bc2d-4aa4-960d-e2c5882f225c",
+      "label": "L-18",
+      "sweepId": "uuziq86hhgdbw35f9b81hqkyd",
+      "heading": {
+        "x": -0.478812901889233,
+        "y": 84.9053419783919
+      },
+      "savedPositionDelta": 0.30962286213506457
+    },
+    {
+      "kind": "room",
+      "id": "5ce14451-af33-4956-9068-890f306deb84",
+      "label": "L-19",
+      "sweepId": "3cpk30tr9w52mgr7yeg0brn6c",
+      "heading": {
+        "x": 3.61730564123102,
+        "y": 78.07472247916007
+      },
+      "savedPositionDelta": 0.30729873058191526
+    },
+    {
+      "kind": "room",
+      "id": "d108fef7-bc75-4841-8aa7-31334e846cfe",
+      "label": "L-20",
+      "sweepId": "1k8frfp1gubtg2w91iqm0tf6c",
+      "heading": {
+        "x": -0.374339439228828,
+        "y": 37.95406694971132
+      },
+      "savedPositionDelta": 0.3060332935703641
+    },
+    {
+      "kind": "room",
+      "id": "d346ac0d-b974-4606-874f-391cddb76317",
+      "label": "L-21",
+      "sweepId": "be1y425idkcuzfe5w8dm07xdd",
+      "heading": {
+        "x": 4.08014205914587,
+        "y": -64.2163341573883
+      },
+      "savedPositionDelta": 0.30310681318806126
+    },
+    {
+      "kind": "room",
+      "id": "8146a31a-ddb0-4ee5-8729-194eb65f3877",
+      "label": "L-23",
+      "sweepId": "8nfwcpq1hwm37dmb128u176qc",
+      "heading": {
+        "x": -2.84620756486584,
+        "y": -41.10067277188227
+      },
+      "savedPositionDelta": 0.3013231701791284
+    },
+    {
+      "kind": "room",
+      "id": "e436e204-0af6-40c4-8860-f98aa34d6545",
+      "label": "L-24",
+      "sweepId": "cse9geduapzq24agpbd6qrg9c",
+      "heading": {
+        "x": 4.92495008705865,
+        "y": -90.62454766178388
+      },
+      "savedPositionDelta": 0.3004558028133486
+    },
+    {
+      "kind": "room",
+      "id": "c1c64a86-212a-4313-b00a-476eaa7e5a0a",
+      "label": "L-27 · Tract Bio",
+      "sweepId": "z2wi7hdd1arsaei4mu0hsf7yb",
+      "heading": {
+        "x": 3.59332671806688,
+        "y": -86.8947772877064
+      },
+      "savedPositionDelta": 0.30041444328256645
+    },
+    {
+      "kind": "room",
+      "id": "c5dd40fb-7520-43e7-ba96-230b78f8f735",
+      "label": "L-28 · HealthTech",
+      "sweepId": "kdxgu18xh84gspbapm8awxpha",
+      "heading": {
+        "x": -0.511137597391004,
+        "y": -110.45319119267003
+      },
+      "savedPositionDelta": 0.299941167558565
+    },
+    {
+      "kind": "room",
+      "id": "5f1c9278-b153-48a5-89ad-73da7c21a5c8",
+      "label": "L-29",
+      "sweepId": "0caz45gbgttu2ekuti59429ac",
+      "heading": {
+        "x": -2.59906179461117,
+        "y": -159.05040481313
+      },
+      "savedPositionDelta": 0.2979772760171172
+    },
+    {
+      "kind": "room",
+      "id": "93ca75ef-4a8b-4a99-874b-a4bc1c6cda8f",
+      "label": "L-30 · Tract Bio",
+      "sweepId": "wpngty2753rzs4mcpgw78t6cd",
+      "heading": {
+        "x": 2.27014931324905,
+        "y": -89.92361284196369
+      },
+      "savedPositionDelta": 0.3026123692296172
+    },
+    {
+      "kind": "room",
+      "id": "7775443f-971b-44b0-977f-aa87adc6b9a8",
+      "label": "L-33",
+      "sweepId": "rg23b6i6decxn5dzfgths1axd",
+      "heading": {
+        "x": 1.16876704288818,
+        "y": -28.22629879352928
+      },
+      "savedPositionDelta": 0.30512866587833515
+    },
+    {
+      "kind": "room",
+      "id": "7f68b622-39fc-4efe-a37d-001a2ed1234f",
+      "label": "L-35",
+      "sweepId": "zse2bm0g7ab4x66r4705argud",
+      "heading": {
+        "x": -2.73986301005703,
+        "y": 84.79344756189073
+      },
+      "savedPositionDelta": 0.2997865663146447
+    },
+    {
+      "kind": "room",
+      "id": "db2979de-30c9-41cc-81b3-fc2d3e2b88b9",
+      "label": "L-36",
+      "sweepId": "si78erf6i4pachpuc5s803z3d",
+      "heading": {
+        "x": -4.23274138994497,
+        "y": -54.35751472706579
+      },
+      "savedPositionDelta": 0.29597291354953137
+    },
+    {
+      "kind": "room",
+      "id": "8218a7b0-480f-482c-a426-d3de01767fc3",
+      "label": "O-1 · Clarametyx",
+      "sweepId": "60gmh0wfrc6dsk44ur778m3pb",
+      "heading": {
+        "x": -1.62246264652302,
+        "y": -0.27412513283024964
+      },
+      "savedPositionDelta": 0.2952542829150676
+    },
+    {
+      "kind": "room",
+      "id": "dda4375d-ec44-4b91-8c3a-cd3947649fd1",
+      "label": "O-2",
+      "sweepId": "qymxdcf9rgkcmbh6tc7qx2ibc",
+      "heading": {
+        "x": -0.773142946178915,
+        "y": -3.0586293631118906
+      },
+      "savedPositionDelta": 0.30236058233733326
+    },
+    {
+      "kind": "room",
+      "id": "07e82f12-19bc-467a-8968-461a76708bae",
+      "label": "O-3",
+      "sweepId": "crb061saxaf8c9rg3h56z13ic",
+      "heading": {
+        "x": 2.87650407186635,
+        "y": 179.14316440668097
+      },
+      "savedPositionDelta": 0.2949490267287262
+    },
+    {
+      "kind": "room",
+      "id": "5ef41f9a-bcc0-40b5-aecf-42c3e0aae229",
+      "label": "O-4",
+      "sweepId": "t3b20k4x75iikira4q47cczuc",
+      "heading": {
+        "x": 1.23772237430375,
+        "y": 175.45532829563797
+      },
+      "savedPositionDelta": 0.30009874874453313
+    },
+    {
+      "kind": "room",
+      "id": "68f6ce01-d682-4ca0-9199-9e0c8b855360",
+      "label": "O-5",
+      "sweepId": "gxa7me5283fkuuki4f720d10c",
+      "heading": {
+        "x": 1.49153989758837,
+        "y": 178.71875719636
+      },
+      "savedPositionDelta": 0.2978177043736518
+    },
+    {
+      "kind": "room",
+      "id": "5a7479f1-32d4-4a45-8d96-92d3294a71bb",
+      "label": "O-6",
+      "sweepId": "it50wa3rgc6e0533kh6gwcnxc",
+      "heading": {
+        "x": -0.0535258542039892,
+        "y": -177.02284918437203
+      },
+      "savedPositionDelta": 0.29857048085332166
+    },
+    {
+      "kind": "room",
+      "id": "727a0559-6a32-47cf-b7ba-39497a8fcd7f",
+      "label": "O-7",
+      "sweepId": "3cpk30tr9w52mgr7yeg0brn6c",
+      "heading": {
+        "x": 1.02678649898952,
+        "y": -98.61057109892431
+      },
+      "savedPositionDelta": 0.30729873058191526
+    },
+    {
+      "kind": "room",
+      "id": "e3dcfbdb-0307-42c2-b270-430530808034",
+      "label": "O-8",
+      "sweepId": "h0dkpt409k6k30q1epmyupmtb",
+      "heading": {
+        "x": 2.62986188358369,
+        "y": 160.90742499279804
+      },
+      "savedPositionDelta": 0.3072169848798016
+    },
+    {
+      "kind": "room",
+      "id": "bed4327b-39a5-4a45-a168-340f7cfa3b86",
+      "label": "O-9",
+      "sweepId": "pppusfuafmx7chf3h8d1dr1aa",
+      "heading": {
+        "x": 3.12521752670941,
+        "y": 168.270445092297
+      },
+      "savedPositionDelta": 0.3044251014790499
+    },
+    {
+      "kind": "room",
+      "id": "08ceec74-053c-4b9e-9d8e-0a74b739f196",
+      "label": "O-10 · Economic Development",
+      "sweepId": "ezzgpctyqaczddw3sbnqpc7qa",
+      "heading": {
+        "x": 3.41795800221258,
+        "y": 171.83044743157507
+      },
+      "savedPositionDelta": 0.3030327606594745
+    },
+    {
+      "kind": "room",
+      "id": "1a65a58c-c43b-429a-a022-a7225bd18392",
+      "label": "O-11",
+      "sweepId": "ff4qw2q00k378wrg9yibkz3sb",
+      "heading": {
+        "x": 4.00018993910671,
+        "y": 172.90743698540302
+      },
+      "savedPositionDelta": 0.2996648941574318
+    },
+    {
+      "kind": "room",
+      "id": "d050cc98-1b17-4738-9f53-08d8142aad63",
+      "label": "C-1",
+      "sweepId": "z72m7umi199i9ucc5xxkyb2td",
+      "heading": {
+        "x": 0.202912252211284,
+        "y": -43.84416170519029
+      },
+      "savedPositionDelta": 0.2955480723162238
+    },
+    {
+      "kind": "room",
+      "id": "7aa12fcc-ac94-4f60-9abc-2b61dab5c869",
+      "label": "C-2",
+      "sweepId": "k5m528r3tdxi6asss4880pp8b",
+      "heading": {
+        "x": -3.11719154392681,
+        "y": -125.78024303900202
+      },
+      "savedPositionDelta": 0.29853036446637055
+    },
+    {
+      "kind": "room",
+      "id": "28e96a60-8c4d-4d81-9207-6da6fa6245c8",
+      "label": "C-4",
+      "sweepId": "b4eg3xg2z8f5r776fb422uaya",
+      "heading": {
+        "x": -0.718015648028668,
+        "y": -1.677536437344088
+      },
+      "savedPositionDelta": 0.30009499916101867
+    },
+    {
+      "kind": "room",
+      "id": "0714f82a-a379-404a-b0a5-82d25751efbe",
+      "label": "C-5 · PHONE",
+      "sweepId": "tfq2sbktfu6bnd263izwbz79b",
+      "heading": {
+        "x": 8.00399913051993,
+        "y": -3.15736170581647
+      },
+      "savedPositionDelta": 0.2995530812191412
+    },
+    {
+      "kind": "room",
+      "id": "6daeaf44-31a5-42f5-af18-4ce5e3a3f38c",
+      "label": "C-6",
+      "sweepId": "77sd23yk18yzyrfe8xfbmc9gd",
+      "heading": {
+        "x": -1.39840305188912,
+        "y": -110.652684567091
+      },
+      "savedPositionDelta": 0.3093844082588585
+    },
+    {
+      "kind": "room",
+      "id": "c53b8083-33b3-4f3f-be4e-34f4cc724762",
+      "label": "R703",
+      "sweepId": "eed9nnsh1td1ptspmd4f7b04c",
+      "heading": {
+        "x": 0.803194003470092,
+        "y": -1.5313388200999043
+      },
+      "savedPositionDelta": 0.2980388140283782
+    },
+    {
+      "kind": "room",
+      "id": "9cd8caf1-cd2d-41c1-a873-15556cb531a0",
+      "label": "R704",
+      "sweepId": "t3b20k4x75iikira4q47cczuc",
+      "heading": {
+        "x": 1.2863580112043,
+        "y": -0.5709805519942392
+      },
+      "savedPositionDelta": 0.30009874874453313
+    },
+    {
+      "kind": "room",
+      "id": "bba424cc-9f79-4ec5-8457-54947d1ea8b7",
+      "label": "R713",
+      "sweepId": "6nprfa8es6nyapdqntd334tqb",
+      "heading": {
+        "x": -0.609300152355926,
+        "y": -1.1059194422423388
+      },
+      "savedPositionDelta": 0.29887746294969075
+    },
+    {
+      "kind": "room",
+      "id": "88b0f153-4521-4fcc-8183-12dc8d2152ba",
+      "label": "R717",
+      "sweepId": "dtf07zficeu6s0gz0cs7fh6ba",
+      "heading": {
+        "x": 1.35513415706966,
+        "y": 46.040445425777534
+      },
+      "savedPositionDelta": 0.2981910301257987
+    },
+    {
+      "kind": "room",
+      "id": "9d341bd7-d8d4-45d9-a5d8-e52f7d8e559c",
+      "label": "R727",
+      "sweepId": "rg23b6i6decxn5dzfgths1axd",
+      "heading": {
+        "x": -0.543291479252694,
+        "y": -104.47421640189998
+      },
+      "savedPositionDelta": 0.30512866587833515
+    },
+    {
+      "kind": "room",
+      "id": "c671b2f4-5f21-486b-90f1-fa3df4e5b04c",
+      "label": "R721",
+      "sweepId": "1y5hdhqg0c5psmxu1b7u1dapa",
+      "heading": {
+        "x": -7.52506073586279,
+        "y": -66.60253160538139
+      },
+      "savedPositionDelta": 0.3075200314760729
+    },
+    {
+      "kind": "equipment",
+      "id": "d5ec7407-dc5d-4fcd-b497-a8aea11ba56b",
+      "label": "Bambu 3D Printer",
+      "sweepId": "m5arrkr6ut51isyw8k0pxz6cd",
+      "heading": {
+        "x": 9.798318605397721,
+        "y": -54.97044768094808
+      },
+      "anchorDistance": 1.0472579283326562
+    },
+    {
+      "kind": "equipment",
+      "id": "5997b7a0-5452-441c-987b-e8f82961bf70",
+      "label": "Basic Vortex Mixer",
+      "sweepId": "47cseqdmduceix2x2nn5740xc",
+      "heading": {
+        "x": -19.65126862084127,
+        "y": -102.34486635501439
+      },
+      "anchorDistance": 1.6365069510807575
+    },
+    {
+      "kind": "equipment",
+      "id": "20503143-a65d-4282-b21e-b4f133c3a06f",
+      "label": "Biological Safety Cabinet",
+      "sweepId": "87esfmhbrt09nw3qwmbz8y1kc",
+      "heading": {
+        "x": 18.197537746825226,
+        "y": -63.47629338434564
+      },
+      "anchorDistance": 1.263279433980932
+    },
+    {
+      "kind": "equipment",
+      "id": "1d4773a2-a533-4d7c-958e-9be6708012c4",
+      "label": "CO2 Incubator",
+      "sweepId": "87esfmhbrt09nw3qwmbz8y1kc",
+      "heading": {
+        "x": -19.268785529276045,
+        "y": -137.30405002731908
+      },
+      "anchorDistance": 1.0370325917856555
+    },
+    {
+      "kind": "equipment",
+      "id": "e1daae76-c851-4274-bb01-e4fe8d733f19",
+      "label": "Epilog Edge Laser Cutter",
+      "sweepId": "q9x7ewequs1r4erry2p2sppkb",
+      "heading": {
+        "x": -41.12285238192632,
+        "y": -110.76527794504766
+      },
+      "anchorDistance": 0.889915722522189
+    },
+    {
+      "kind": "equipment",
+      "id": "f50f0d18-140f-498e-809a-bd403f771c77",
+      "label": "FormLabs 4B Medical Package",
+      "sweepId": "si78erf6i4pachpuc5s803z3d",
+      "heading": {
+        "x": -12.595378274992768,
+        "y": 12.95825553070694
+      },
+      "anchorDistance": 0.8960350444571575
+    },
+    {
+      "kind": "equipment",
+      "id": "d98d4a0d-be05-4dab-8b00-aa29b4ab318c",
+      "label": "FormLabs Cure",
+      "sweepId": "fmz9n66idtd30wy2izyrhaidc",
+      "heading": {
+        "x": -26.770597057223174,
+        "y": 8.035625780346482
+      },
+      "anchorDistance": 0.9645580102440402
+    },
+    {
+      "kind": "equipment",
+      "id": "c2c18901-c0ce-44e2-b892-790ba68f9a4f",
+      "label": "FormLabs Washer",
+      "sweepId": "fmz9n66idtd30wy2izyrhaidc",
+      "heading": {
+        "x": -19.230443854113638,
+        "y": 42.8803554602667
+      },
+      "anchorDistance": 1.269438014549355
+    },
+    {
+      "kind": "equipment",
+      "id": "b9491089-ba18-4f89-80d2-e510e48b6ccc",
+      "label": "Isotemp 5L Water Bath",
+      "sweepId": "47cseqdmduceix2x2nn5740xc",
+      "heading": {
+        "x": -16.362842347907367,
+        "y": -126.12192853815681
+      },
+      "anchorDistance": 1.304669857229168
+    },
+    {
+      "kind": "equipment",
+      "id": "7b80ff5d-5162-4897-9c34-b326142cb4e8",
+      "label": "Kobalt Air Compressor",
+      "sweepId": "00hpxw0a2tikte5c93mnfrdzd",
+      "heading": {
+        "x": -38.54682791212632,
+        "y": 85.46879588323512
+      },
+      "anchorDistance": 0.986216349876131
+    },
+    {
+      "kind": "equipment",
+      "id": "1ee0817f-dbb7-4415-9953-582d280976c8",
+      "label": "Labconco Glasswasher",
+      "sweepId": "zse2bm0g7ab4x66r4705argud",
+      "heading": {
+        "x": -13.717225228896671,
+        "y": 55.363214021178564
+      },
+      "anchorDistance": 1.3777020775159867
+    },
+    {
+      "kind": "equipment",
+      "id": "ef37676f-df55-4248-9841-7ce3cd71e8e7",
+      "label": "Mayku Replicator",
+      "sweepId": "64f3nzg93zak3w1i8w46b4aad",
+      "heading": {
+        "x": 8.159210717259656,
+        "y": -75.86990765848093
+      },
+      "anchorDistance": 0.803732476910321
+    },
+    {
+      "kind": "equipment",
+      "id": "1f70c81b-2dcc-4b61-8e7d-52d99aa89836",
+      "label": "Milli-Q IQ 7015 Water System",
+      "sweepId": "dtf07zficeu6s0gz0cs7fh6ba",
+      "heading": {
+        "x": 29.133286984759113,
+        "y": -107.66059638224672
+      },
+      "anchorDistance": 1.5256553392133876
+    },
+    {
+      "kind": "equipment",
+      "id": "dddfc5c8-4b26-43d9-9630-2f79940a6b67",
+      "label": "Scotsman Ice Maker",
+      "sweepId": "zse2bm0g7ab4x66r4705argud",
+      "heading": {
+        "x": -7.8789171999620615,
+        "y": -111.2101400451054
+      },
+      "anchorDistance": 1.5094316275695006
+    },
+    {
+      "kind": "equipment",
+      "id": "358800b0-3bed-496a-bf00-6acde4f5179d",
+      "label": "Sorvall ST8FR Centrifuge",
+      "sweepId": "47cseqdmduceix2x2nn5740xc",
+      "heading": {
+        "x": -33.108286627394094,
+        "y": -175.2528791030289
+      },
+      "anchorDistance": 1.2601296874256578
+    },
+    {
+      "kind": "equipment",
+      "id": "7f8df758-97c0-4c19-b173-0f332636f47c",
+      "label": "Tormach CNC Milling Machine",
+      "sweepId": "8z1msc09gwmuz6xfm21t48tdb",
+      "heading": {
+        "x": 2.2386246862271366,
+        "y": 108.2534095278892
+      },
+      "anchorDistance": 1.4659592993823354
+    },
+    {
+      "kind": "equipment",
+      "id": "41da22e7-8ac6-441b-8dce-ebd856e2387c",
+      "label": "Tri Inverted Microscope",
+      "sweepId": "47cseqdmduceix2x2nn5740xc",
+      "heading": {
+        "x": -15.002826118941238,
+        "y": -75.80891459816398
+      },
+      "anchorDistance": 1.7341409124912497
+    },
+    {
+      "kind": "equipment",
+      "id": "10939c52-4bf0-4a5c-ba3a-4261dedcd07a",
+      "label": "TSX -30 C Freezer",
+      "sweepId": "fmz9n66idtd30wy2izyrhaidc",
+      "heading": {
+        "x": -2.6883009825906456,
+        "y": -140.2084432285891
+      },
+      "anchorDistance": 1.4743504242416043
+    },
+    {
+      "kind": "equipment",
+      "id": "03f0d10e-507e-456f-ba91-65bbc45c5327",
+      "label": "TSX -80 C ULT Freezer",
+      "sweepId": "na4nsz3f3ek9s2akqaz0mu4qc",
+      "heading": {
+        "x": -1.2315412560661203,
+        "y": -175.6950098777596
+      },
+      "anchorDistance": 1.9155865781029129
+    },
+    {
+      "kind": "equipment",
+      "id": "144788b5-d57b-4f89-920d-9b5b86a664ae",
+      "label": "TSX Lab Refrigerator",
+      "sweepId": "fmz9n66idtd30wy2izyrhaidc",
+      "heading": {
+        "x": 9.572022236423036,
+        "y": -179.47529518666357
+      },
+      "anchorDistance": 1.2088177037737997
+    },
+    {
+      "kind": "equipment",
+      "id": "6ee4357e-3d7e-4ce8-a1a1-cf03250f6fd6",
+      "label": "Tuttnauer Autoclave 5075HSG",
+      "sweepId": "zse2bm0g7ab4x66r4705argud",
+      "heading": {
+        "x": 15.890034540625125,
+        "y": -29.575301726879207
+      },
+      "anchorDistance": 0.5995131485172658
+    }
+  ],
+  "missing": [
+    {
+      "kind": "room",
+      "id": "215ef13f-4d32-4840-ab09-abfae37beda1",
+      "label": "L-22",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "3f84640d-7089-414b-bf54-0a1378aa0c5b",
+      "label": "L-26",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "e7a709d7-c9d0-4ea0-a151-a9a71d058914",
+      "label": "O-12",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "8f2f030a-63fa-4287-91ed-a8b212b585e7",
+      "label": "C-3",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "b22caf18-9886-4177-af2b-ee111c24e205",
+      "label": "C-7 · Wellness",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "c0075dc7-fd90-498a-af5b-db6459511bf5",
+      "label": "R701 · Women",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "0049535e-6f46-4855-92c2-6704c28e550c",
+      "label": "R702 · Men",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "4d257e48-55cc-4aaf-bee5-67b63d447082",
+      "label": "R705EL",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "bb5b2ed7-109f-407e-ad2f-1f112d307df0",
+      "label": "R705C",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "0ee379c4-8937-41a5-a8ce-b4ef64da5e62",
+      "label": "R715",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "29b11bb0-3500-4d42-b661-600b83aa491b",
+      "label": "R718",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "5aa463fa-1dfa-4bf1-9339-6269162717f7",
+      "label": "R719",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "f9df5d0b-caaf-49e7-8f4c-33c2537790d4",
+      "label": "R720",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "ccf0a9ab-0bc2-4b5a-a98f-9a68c175a615",
+      "label": "R722",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "deb82e3f-55ee-4574-8313-e6342c3198ec",
+      "label": "R730",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "7ad4036e-c82b-4e3c-b598-920b2abef33b",
+      "label": "R731",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "668cef76-0b98-4236-87ea-0dec570e72b5",
+      "label": "R732",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "6b7ec741-883d-42fa-8fd6-3e5fab1b8838",
+      "label": "R734",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "1c1e6304-5932-4899-b8d5-fa515fe15e23",
+      "label": "R735",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "1810f84c-4124-481c-98fb-ec03ae4a6e67",
+      "label": "R736",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "068e8ffb-ad21-4c64-9236-928b3735fc38",
+      "label": "R737",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "room",
+      "id": "314f2d11-ca7c-4875-9a34-fa1b19b94c0b",
+      "label": "R738",
+      "reason": "No valid saved viewpoint"
+    },
+    {
+      "kind": "equipment",
+      "id": "3c09925b-349b-4238-8abc-a607b2fb49cb",
+      "label": "Artec 3D Scanner",
+      "reason": "No finite published anchor/enabled sweep"
+    }
+  ],
+  "guidedStops": {
+    "amenities": [
+      {
+        "id": "amenity:d050cc98-1b17-4738-9f53-08d8142aad63",
+        "label": "C-1",
+        "mapped": true
+      },
+      {
+        "id": "amenity:7aa12fcc-ac94-4f60-9abc-2b61dab5c869",
+        "label": "C-2",
+        "mapped": true
+      },
+      {
+        "id": "amenity:28e96a60-8c4d-4d81-9207-6da6fa6245c8",
+        "label": "C-4",
+        "mapped": true
+      },
+      {
+        "id": "amenity:0714f82a-a379-404a-b0a5-82d25751efbe",
+        "label": "C-5 · PHONE",
+        "mapped": true
+      },
+      {
+        "id": "amenity:6daeaf44-31a5-42f5-af18-4ce5e3a3f38c",
+        "label": "C-6",
+        "mapped": true
+      }
+    ],
+    "equipment": [
+      {
+        "id": "equipment:d5ec7407-dc5d-4fcd-b497-a8aea11ba56b",
+        "label": "Bambu 3D Printer",
+        "mapped": true
+      },
+      {
+        "id": "equipment:5997b7a0-5452-441c-987b-e8f82961bf70",
+        "label": "Basic Vortex Mixer",
+        "mapped": true
+      },
+      {
+        "id": "equipment:20503143-a65d-4282-b21e-b4f133c3a06f",
+        "label": "Biological Safety Cabinet",
+        "mapped": true
+      },
+      {
+        "id": "equipment:1d4773a2-a533-4d7c-958e-9be6708012c4",
+        "label": "CO2 Incubator",
+        "mapped": true
+      },
+      {
+        "id": "equipment:e1daae76-c851-4274-bb01-e4fe8d733f19",
+        "label": "Epilog Edge Laser Cutter",
+        "mapped": true
+      },
+      {
+        "id": "equipment:f50f0d18-140f-498e-809a-bd403f771c77",
+        "label": "FormLabs 4B Medical Package",
+        "mapped": true
+      },
+      {
+        "id": "equipment:d98d4a0d-be05-4dab-8b00-aa29b4ab318c",
+        "label": "FormLabs Cure",
+        "mapped": true
+      },
+      {
+        "id": "equipment:c2c18901-c0ce-44e2-b892-790ba68f9a4f",
+        "label": "FormLabs Washer",
+        "mapped": true
+      },
+      {
+        "id": "equipment:b9491089-ba18-4f89-80d2-e510e48b6ccc",
+        "label": "Isotemp 5L Water Bath",
+        "mapped": true
+      },
+      {
+        "id": "equipment:7b80ff5d-5162-4897-9c34-b326142cb4e8",
+        "label": "Kobalt Air Compressor",
+        "mapped": true
+      },
+      {
+        "id": "equipment:1ee0817f-dbb7-4415-9953-582d280976c8",
+        "label": "Labconco Glasswasher",
+        "mapped": true
+      },
+      {
+        "id": "equipment:ef37676f-df55-4248-9841-7ce3cd71e8e7",
+        "label": "Mayku Replicator",
+        "mapped": true
+      },
+      {
+        "id": "equipment:1f70c81b-2dcc-4b61-8e7d-52d99aa89836",
+        "label": "Milli-Q IQ 7015 Water System",
+        "mapped": true
+      },
+      {
+        "id": "equipment:dddfc5c8-4b26-43d9-9630-2f79940a6b67",
+        "label": "Scotsman Ice Maker",
+        "mapped": true
+      },
+      {
+        "id": "equipment:358800b0-3bed-496a-bf00-6acde4f5179d",
+        "label": "Sorvall ST8FR Centrifuge",
+        "mapped": true
+      },
+      {
+        "id": "equipment:7f8df758-97c0-4c19-b173-0f332636f47c",
+        "label": "Tormach CNC Milling Machine",
+        "mapped": true
+      },
+      {
+        "id": "equipment:41da22e7-8ac6-441b-8dce-ebd856e2387c",
+        "label": "Tri Inverted Microscope",
+        "mapped": true
+      },
+      {
+        "id": "equipment:10939c52-4bf0-4a5c-ba3a-4261dedcd07a",
+        "label": "TSX -30 C Freezer",
+        "mapped": true
+      },
+      {
+        "id": "equipment:03f0d10e-507e-456f-ba91-65bbc45c5327",
+        "label": "TSX -80 C ULT Freezer",
+        "mapped": true
+      },
+      {
+        "id": "equipment:144788b5-d57b-4f89-920d-9b5b86a664ae",
+        "label": "TSX Lab Refrigerator",
+        "mapped": true
+      },
+      {
+        "id": "equipment:6ee4357e-3d7e-4ce8-a1a1-cf03250f6fd6",
+        "label": "Tuttnauer Autoclave 5075HSG",
+        "mapped": true
+      }
+    ]
+  },
+  "destinations": [
+    {
+      "sweepId": "6nprfa8es6nyapdqntd334tqb",
+      "labels": ["L-2", "R713"]
+    },
+    {
+      "sweepId": "ekuk869w2e5wa9czmtndgwtbd",
+      "labels": ["L-3"]
+    },
+    {
+      "sweepId": "qqi117rz2z7rf36x3tnqb1uhb",
+      "labels": ["L-4"]
+    },
+    {
+      "sweepId": "x2nazsbsu09u5khkps2sm1kyd",
+      "labels": ["L-5", "L-7"]
+    },
+    {
+      "sweepId": "q8ag6mhmikk7hk0qqiparxf4a",
+      "labels": ["L-1 · Core Lab"]
+    },
+    {
+      "sweepId": "1p0swxqsxrf3hr6zdxi9q9amd",
+      "labels": ["L-6"]
+    },
+    {
+      "sweepId": "iny325h420b9nx5zhpnm02zuc",
+      "labels": ["L-8"]
+    },
+    {
+      "sweepId": "qdrf9ap6x67x2nie4sfqcr7qc",
+      "labels": ["L-9"]
+    },
+    {
+      "sweepId": "tqt53uq4zyth5t7h2w29ew7hd",
+      "labels": ["L-10"]
+    },
+    {
+      "sweepId": "eydhzhixurcbd27k4xa32xyyd",
+      "labels": ["L-11"]
+    },
+    {
+      "sweepId": "1mmp5mftwbxmag3rn0e6nkw1b",
+      "labels": ["L-12"]
+    },
+    {
+      "sweepId": "u1me4bmer6fdarigp8iikkk6c",
+      "labels": ["L-13"]
+    },
+    {
+      "sweepId": "3mninwqc2sbthnnn7mtgt49rb",
+      "labels": ["L-14"]
+    },
+    {
+      "sweepId": "w2ssnx5xs6dxmzpxcw29wp5sd",
+      "labels": ["L-15"]
+    },
+    {
+      "sweepId": "9gt3fizfxnkd3s75y6q6t22md",
+      "labels": ["L-16"]
+    },
+    {
+      "sweepId": "3g5prqkhhzpn55bxu4mw24gxd",
+      "labels": ["L-17"]
+    },
+    {
+      "sweepId": "uuziq86hhgdbw35f9b81hqkyd",
+      "labels": ["L-18"]
+    },
+    {
+      "sweepId": "3cpk30tr9w52mgr7yeg0brn6c",
+      "labels": ["L-19", "O-7"]
+    },
+    {
+      "sweepId": "1k8frfp1gubtg2w91iqm0tf6c",
+      "labels": ["L-20"]
+    },
+    {
+      "sweepId": "be1y425idkcuzfe5w8dm07xdd",
+      "labels": ["L-21"]
+    },
+    {
+      "sweepId": "8nfwcpq1hwm37dmb128u176qc",
+      "labels": ["L-23"]
+    },
+    {
+      "sweepId": "cse9geduapzq24agpbd6qrg9c",
+      "labels": ["L-24"]
+    },
+    {
+      "sweepId": "z2wi7hdd1arsaei4mu0hsf7yb",
+      "labels": ["L-27 · Tract Bio"]
+    },
+    {
+      "sweepId": "kdxgu18xh84gspbapm8awxpha",
+      "labels": ["L-28 · HealthTech"]
+    },
+    {
+      "sweepId": "0caz45gbgttu2ekuti59429ac",
+      "labels": ["L-29"]
+    },
+    {
+      "sweepId": "wpngty2753rzs4mcpgw78t6cd",
+      "labels": ["L-30 · Tract Bio"]
+    },
+    {
+      "sweepId": "rg23b6i6decxn5dzfgths1axd",
+      "labels": ["L-33", "R727"]
+    },
+    {
+      "sweepId": "zse2bm0g7ab4x66r4705argud",
+      "labels": [
+        "L-35",
+        "Labconco Glasswasher",
+        "Scotsman Ice Maker",
+        "Tuttnauer Autoclave 5075HSG"
+      ]
+    },
+    {
+      "sweepId": "si78erf6i4pachpuc5s803z3d",
+      "labels": ["L-36", "FormLabs 4B Medical Package"]
+    },
+    {
+      "sweepId": "60gmh0wfrc6dsk44ur778m3pb",
+      "labels": ["O-1 · Clarametyx"]
+    },
+    {
+      "sweepId": "qymxdcf9rgkcmbh6tc7qx2ibc",
+      "labels": ["O-2"]
+    },
+    {
+      "sweepId": "crb061saxaf8c9rg3h56z13ic",
+      "labels": ["O-3"]
+    },
+    {
+      "sweepId": "t3b20k4x75iikira4q47cczuc",
+      "labels": ["O-4", "R704"]
+    },
+    {
+      "sweepId": "gxa7me5283fkuuki4f720d10c",
+      "labels": ["O-5"]
+    },
+    {
+      "sweepId": "it50wa3rgc6e0533kh6gwcnxc",
+      "labels": ["O-6"]
+    },
+    {
+      "sweepId": "h0dkpt409k6k30q1epmyupmtb",
+      "labels": ["O-8"]
+    },
+    {
+      "sweepId": "pppusfuafmx7chf3h8d1dr1aa",
+      "labels": ["O-9"]
+    },
+    {
+      "sweepId": "ezzgpctyqaczddw3sbnqpc7qa",
+      "labels": ["O-10 · Economic Development"]
+    },
+    {
+      "sweepId": "ff4qw2q00k378wrg9yibkz3sb",
+      "labels": ["O-11"]
+    },
+    {
+      "sweepId": "z72m7umi199i9ucc5xxkyb2td",
+      "labels": ["C-1"]
+    },
+    {
+      "sweepId": "k5m528r3tdxi6asss4880pp8b",
+      "labels": ["C-2"]
+    },
+    {
+      "sweepId": "b4eg3xg2z8f5r776fb422uaya",
+      "labels": ["C-4"]
+    },
+    {
+      "sweepId": "tfq2sbktfu6bnd263izwbz79b",
+      "labels": ["C-5 · PHONE"]
+    },
+    {
+      "sweepId": "77sd23yk18yzyrfe8xfbmc9gd",
+      "labels": ["C-6"]
+    },
+    {
+      "sweepId": "eed9nnsh1td1ptspmd4f7b04c",
+      "labels": ["R703"]
+    },
+    {
+      "sweepId": "dtf07zficeu6s0gz0cs7fh6ba",
+      "labels": ["R717", "Milli-Q IQ 7015 Water System"]
+    },
+    {
+      "sweepId": "1y5hdhqg0c5psmxu1b7u1dapa",
+      "labels": ["R721"]
+    },
+    {
+      "sweepId": "m5arrkr6ut51isyw8k0pxz6cd",
+      "labels": ["Bambu 3D Printer"]
+    },
+    {
+      "sweepId": "47cseqdmduceix2x2nn5740xc",
+      "labels": [
+        "Basic Vortex Mixer",
+        "Isotemp 5L Water Bath",
+        "Sorvall ST8FR Centrifuge",
+        "Tri Inverted Microscope"
+      ]
+    },
+    {
+      "sweepId": "87esfmhbrt09nw3qwmbz8y1kc",
+      "labels": ["Biological Safety Cabinet", "CO2 Incubator"]
+    },
+    {
+      "sweepId": "q9x7ewequs1r4erry2p2sppkb",
+      "labels": ["Epilog Edge Laser Cutter"]
+    },
+    {
+      "sweepId": "fmz9n66idtd30wy2izyrhaidc",
+      "labels": [
+        "FormLabs Cure",
+        "FormLabs Washer",
+        "TSX -30 C Freezer",
+        "TSX Lab Refrigerator"
+      ]
+    },
+    {
+      "sweepId": "00hpxw0a2tikte5c93mnfrdzd",
+      "labels": ["Kobalt Air Compressor"]
+    },
+    {
+      "sweepId": "64f3nzg93zak3w1i8w46b4aad",
+      "labels": ["Mayku Replicator"]
+    },
+    {
+      "sweepId": "8z1msc09gwmuz6xfm21t48tdb",
+      "labels": ["Tormach CNC Milling Machine"]
+    },
+    {
+      "sweepId": "na4nsz3f3ek9s2akqaz0mu4qc",
+      "labels": ["TSX -80 C ULT Freezer"]
+    }
+  ],
+  "plannerSummary": {
+    "poi": {
+      "poiPairs": 5256,
+      "sameSweepPairs": 52,
+      "uniqueSweepPairs": 3080,
+      "reducedMotionChecks": 5256,
+      "maxDurationMs": 2079,
+      "fadePairs": 3080,
+      "medianDurationMs": 650,
+      "transitions": {
+        "fade": 5228,
+        "fly": 28
+      },
+      "fadeReasons": {
+        "panorama-dissolve": 5204,
+        "sharp-turn": 24
+      },
+      "journeysWithNativeFlight": 28,
+      "directFadeOnly": 5228
+    },
+    "tour": {
+      "poiPairs": 5256,
+      "sameSweepPairs": 52,
+      "uniqueSweepPairs": 3080,
+      "reducedMotionChecks": 5256,
+      "maxDurationMs": 2079,
+      "fadePairs": 3080,
+      "medianDurationMs": 650,
+      "transitions": {
+        "fade": 5228,
+        "fly": 28
+      },
+      "fadeReasons": {
+        "panorama-dissolve": 5204,
+        "sharp-turn": 24
+      },
+      "journeysWithNativeFlight": 28,
+      "directFadeOnly": 5228
+    }
+  },
+  "violations": [],
+  "guidedJourneys": {
+    "amenities": {
+      "stops": [
+        {
+          "label": "C-1",
+          "sweepId": "z72m7umi199i9ucc5xxkyb2td",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "z72m7umi199i9ucc5xxkyb2td",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "C-2",
+          "sweepId": "k5m528r3tdxi6asss4880pp8b",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "k5m528r3tdxi6asss4880pp8b",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "C-4",
+          "sweepId": "b4eg3xg2z8f5r776fb422uaya",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "b4eg3xg2z8f5r776fb422uaya",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "C-5 · PHONE",
+          "sweepId": "tfq2sbktfu6bnd263izwbz79b",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "tfq2sbktfu6bnd263izwbz79b",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "C-6",
+          "sweepId": "77sd23yk18yzyrfe8xfbmc9gd",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "77sd23yk18yzyrfe8xfbmc9gd",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        }
+      ],
+      "totalTravelMs": 3250,
+      "stopsWithNativeFlight": 0
+    },
+    "equipment": {
+      "stops": [
+        {
+          "label": "Bambu 3D Printer",
+          "sweepId": "m5arrkr6ut51isyw8k0pxz6cd",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "m5arrkr6ut51isyw8k0pxz6cd",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Basic Vortex Mixer",
+          "sweepId": "47cseqdmduceix2x2nn5740xc",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "47cseqdmduceix2x2nn5740xc",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Biological Safety Cabinet",
+          "sweepId": "87esfmhbrt09nw3qwmbz8y1kc",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "87esfmhbrt09nw3qwmbz8y1kc",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "CO2 Incubator",
+          "sweepId": "87esfmhbrt09nw3qwmbz8y1kc",
+          "durationMs": 1544,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "87esfmhbrt09nw3qwmbz8y1kc",
+              "transition": "fly",
+              "durationMs": 1544,
+              "reason": "connected"
+            }
+          ]
+        },
+        {
+          "label": "Epilog Edge Laser Cutter",
+          "sweepId": "q9x7ewequs1r4erry2p2sppkb",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "q9x7ewequs1r4erry2p2sppkb",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "FormLabs 4B Medical Package",
+          "sweepId": "si78erf6i4pachpuc5s803z3d",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "si78erf6i4pachpuc5s803z3d",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "FormLabs Cure",
+          "sweepId": "fmz9n66idtd30wy2izyrhaidc",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "fmz9n66idtd30wy2izyrhaidc",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "FormLabs Washer",
+          "sweepId": "fmz9n66idtd30wy2izyrhaidc",
+          "durationMs": 1265,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "fmz9n66idtd30wy2izyrhaidc",
+              "transition": "fly",
+              "durationMs": 1265,
+              "reason": "connected"
+            }
+          ]
+        },
+        {
+          "label": "Isotemp 5L Water Bath",
+          "sweepId": "47cseqdmduceix2x2nn5740xc",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "47cseqdmduceix2x2nn5740xc",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Kobalt Air Compressor",
+          "sweepId": "00hpxw0a2tikte5c93mnfrdzd",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "00hpxw0a2tikte5c93mnfrdzd",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Labconco Glasswasher",
+          "sweepId": "zse2bm0g7ab4x66r4705argud",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "zse2bm0g7ab4x66r4705argud",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Mayku Replicator",
+          "sweepId": "64f3nzg93zak3w1i8w46b4aad",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "64f3nzg93zak3w1i8w46b4aad",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Milli-Q IQ 7015 Water System",
+          "sweepId": "dtf07zficeu6s0gz0cs7fh6ba",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "dtf07zficeu6s0gz0cs7fh6ba",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Scotsman Ice Maker",
+          "sweepId": "zse2bm0g7ab4x66r4705argud",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "zse2bm0g7ab4x66r4705argud",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Sorvall ST8FR Centrifuge",
+          "sweepId": "47cseqdmduceix2x2nn5740xc",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "47cseqdmduceix2x2nn5740xc",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Tormach CNC Milling Machine",
+          "sweepId": "8z1msc09gwmuz6xfm21t48tdb",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "8z1msc09gwmuz6xfm21t48tdb",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Tri Inverted Microscope",
+          "sweepId": "47cseqdmduceix2x2nn5740xc",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "47cseqdmduceix2x2nn5740xc",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "TSX -30 C Freezer",
+          "sweepId": "fmz9n66idtd30wy2izyrhaidc",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "fmz9n66idtd30wy2izyrhaidc",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "TSX -80 C ULT Freezer",
+          "sweepId": "na4nsz3f3ek9s2akqaz0mu4qc",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "na4nsz3f3ek9s2akqaz0mu4qc",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "TSX Lab Refrigerator",
+          "sweepId": "fmz9n66idtd30wy2izyrhaidc",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "fmz9n66idtd30wy2izyrhaidc",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        },
+        {
+          "label": "Tuttnauer Autoclave 5075HSG",
+          "sweepId": "zse2bm0g7ab4x66r4705argud",
+          "durationMs": 650,
+          "budgetMs": 18000,
+          "shots": [
+            {
+              "point": "zse2bm0g7ab4x66r4705argud",
+              "transition": "fade",
+              "durationMs": 650,
+              "reason": "panorama-dissolve"
+            }
+          ]
+        }
+      ],
+      "totalTravelMs": 15159,
+      "stopsWithNativeFlight": 2
+    }
+  },
+  "riskyAngles": [
+    {
+      "label": "L-2",
+      "heading": {
+        "x": 4.45994372470337,
+        "y": -178.96821751969503
+      }
+    },
+    {
+      "label": "L-5",
+      "heading": {
+        "x": -1.98494037553812,
+        "y": -173.086495597475
+      }
+    },
+    {
+      "label": "L-8",
+      "heading": {
+        "x": -2.82904677435111,
+        "y": 179.96262399739896
+      }
+    },
+    {
+      "label": "L-9",
+      "heading": {
+        "x": 2.05519747146542,
+        "y": -176.519904176475
+      }
+    },
+    {
+      "label": "L-10",
+      "heading": {
+        "x": 1.26005011896003,
+        "y": 176.50172762900002
+      }
+    },
+    {
+      "label": "L-11",
+      "heading": {
+        "x": 3.39363493961026,
+        "y": 171.99203040792202
+      }
+    },
+    {
+      "label": "L-16",
+      "heading": {
+        "x": 2.83425220734374,
+        "y": 170.63915423170306
+      }
+    },
+    {
+      "label": "O-3",
+      "heading": {
+        "x": 2.87650407186635,
+        "y": 179.14316440668097
+      }
+    },
+    {
+      "label": "O-4",
+      "heading": {
+        "x": 1.23772237430375,
+        "y": 175.45532829563797
+      }
+    },
+    {
+      "label": "O-5",
+      "heading": {
+        "x": 1.49153989758837,
+        "y": 178.71875719636
+      }
+    },
+    {
+      "label": "O-6",
+      "heading": {
+        "x": -0.0535258542039892,
+        "y": -177.02284918437203
+      }
+    },
+    {
+      "label": "O-9",
+      "heading": {
+        "x": 3.12521752670941,
+        "y": 168.270445092297
+      }
+    },
+    {
+      "label": "O-10 · Economic Development",
+      "heading": {
+        "x": 3.41795800221258,
+        "y": 171.83044743157507
+      }
+    },
+    {
+      "label": "O-11",
+      "heading": {
+        "x": 4.00018993910671,
+        "y": 172.90743698540302
+      }
+    },
+    {
+      "label": "Epilog Edge Laser Cutter",
+      "heading": {
+        "x": -41.12285238192632,
+        "y": -110.76527794504766
+      },
+      "anchorDistance": 0.889915722522189
+    },
+    {
+      "label": "Kobalt Air Compressor",
+      "heading": {
+        "x": -38.54682791212632,
+        "y": 85.46879588323512
+      },
+      "anchorDistance": 0.986216349876131
+    },
+    {
+      "label": "Sorvall ST8FR Centrifuge",
+      "heading": {
+        "x": -33.108286627394094,
+        "y": -175.2528791030289
+      },
+      "anchorDistance": 1.2601296874256578
+    },
+    {
+      "label": "TSX -80 C ULT Freezer",
+      "heading": {
+        "x": -1.2315412560661203,
+        "y": -175.6950098777596
+      },
+      "anchorDistance": 1.9155865781029129
+    },
+    {
+      "label": "TSX Lab Refrigerator",
+      "heading": {
+        "x": 9.572022236423036,
+        "y": -179.47529518666357
+      },
+      "anchorDistance": 1.2088177037737997
+    }
+  ],
+  "plannerUnchanged": true,
+  "passed": true,
+  "omittedPairDetails": {
+    "sha256": "562a20772e066d0ddb1a924b1ab73190761dde330c59f84f340fd83bcb2b1085",
+    "reason": "Compact evidence; reproduce full pair rows using audit-cinematic-catalog.mjs and captured catalog."
+  }
+}

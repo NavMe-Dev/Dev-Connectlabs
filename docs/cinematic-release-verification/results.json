@@ -1,0 +1,131 @@
+{
+  "requestedModel": "3fQTGVuERsL",
+  "browser": "124.0.6367.119",
+  "date": "2026-11-12",
+  "timezone": "Asia/Calcutta",
+  "publication": {
+    "status": 200,
+    "models": [
+      "dAEG5d4UhFo"
+    ],
+    "spaces": 45,
+    "markers": 45,
+    "savedViewpointModels": [
+      "dAEG5d4UhFo"
+    ],
+    "savedViewpoints": 45,
+    "introShown": false,
+    "overlays": "Ask Craig, Accessibility and Search opened/closed without form submissions",
+    "viewerRetained": true
+  },
+  "checks": [
+    {
+      "width": 1440,
+      "height": 900,
+      "publicationMetadata": "isolated fixture; target SDK, map and GLB are live",
+      "scenes": [
+        {
+          "scene": "globe",
+          "observedMilliseconds": 2
+        },
+        {
+          "scene": "charlotte",
+          "observedMilliseconds": 2996
+        },
+        {
+          "scene": "city",
+          "observedMilliseconds": 6090
+        },
+        {
+          "scene": "building",
+          "observedMilliseconds": 9227
+        },
+        {
+          "scene": "matterport",
+          "observedMilliseconds": 11935
+        },
+        {
+          "scene": "complete",
+          "observedMilliseconds": 15363
+        }
+      ],
+      "errors": [
+        "NotFound",
+        "NotFound",
+        "NotFound",
+        "NotFound",
+        "NotFound",
+        "NotFound",
+        "NotFound",
+        "NotFound",
+        "NotFound"
+      ],
+      "viewerRetainedAtCompletion": true,
+      "viewerRetainedOnEntry": true,
+      "replayAndSkipRetainViewer": true,
+      "overlaysRetainViewer": true,
+      "sdk": "Connecting SDK…",
+      "dollhouseVerified": false,
+      "providerHumanVerification": false,
+      "providerModelUnavailable": true,
+      "singleViewer": true,
+      "noHorizontalOverflow": true,
+      "headerControlsFit": true,
+      "repeatVisitBypassesIntro": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "publicationMetadata": "isolated fixture; target SDK, map and GLB are live",
+      "scenes": [
+        {
+          "scene": "globe",
+          "observedMilliseconds": 2
+        },
+        {
+          "scene": "charlotte",
+          "observedMilliseconds": 2904
+        },
+        {
+          "scene": "city",
+          "observedMilliseconds": 5870
+        },
+        {
+          "scene": "building",
+          "observedMilliseconds": 8962
+        },
+        {
+          "scene": "matterport",
+          "observedMilliseconds": 12113
+        },
+        {
+          "scene": "complete",
+          "observedMilliseconds": 14981
+        }
+      ],
+      "errors": [
+        "NotFound",
+        "NotFound",
+        "NotFound"
+      ],
+      "viewerRetainedAtCompletion": true,
+      "viewerRetainedOnEntry": true,
+      "replayAndSkipRetainViewer": true,
+      "overlaysRetainViewer": true,
+      "sdk": "SDK unavailable",
+      "dollhouseVerified": false,
+      "providerHumanVerification": false,
+      "providerModelUnavailable": true,
+      "singleViewer": true,
+      "noHorizontalOverflow": true,
+      "headerControlsFit": true,
+      "repeatVisitBypassesIntro": true
+    }
+  ],
+  "equipment": {
+    "publicRecords": 5,
+    "models": [
+      "dAEG5d4UhFo"
+    ]
+  }
+}

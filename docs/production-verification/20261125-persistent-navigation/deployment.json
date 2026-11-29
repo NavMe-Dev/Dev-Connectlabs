@@ -1,0 +1,8 @@
+{
+  "serviceId": "srv-dbngu5qjnfac73cbkc10",
+  "deployId": "dep-dc3ao65bedkc73dfuki0",
+  "sourceCommit": "ff47464e820caafe7c3db9d0aa9f9b8d4d4e1f1e",
+  "status": "live",
+  "finishedAt": "2026-11-25T09:36:46.600723Z",
+  "url": "https://connectlabs.navme.space/experience"
+}

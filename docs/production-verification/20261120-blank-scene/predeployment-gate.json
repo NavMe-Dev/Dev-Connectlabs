@@ -1,0 +1,9 @@
+{
+  "sourceCommit": "240819c3ac8e82e3d805a991a905c9fa1f8d54af",
+  "applicationBuildCommit": "164f1d2e499f9423db96ac24f232440f93b6ce45",
+  "applicationAndBuildInputsByteIdentical": true,
+  "desktopRenderedEndpoints": 8,
+  "mobileCleanTraceRenderedEndpoints": 9,
+  "combinedPredeploymentGate": true,
+  "originalMobileRunQualification": "All image/recovery checks passed, but a failed Matterport telemetry request and untraced generic runtime rejection made the first run incomplete. That report remains unchanged. A fresh mobile trace completed with zero runtime or telemetry errors. No cause attribution is claimed."
+}

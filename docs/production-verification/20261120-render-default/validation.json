@@ -1,0 +1,24 @@
+{
+  "sourceCommit": "799714976e249fe6fae36e8d1e8d22a7e26044f0",
+  "baseCommit": "e9964d866ca32dd9b8b29f5e283a939f0ba2e137",
+  "change": "Default ScanSetup tour URL now offers the current hosted Pearl Park model msie3zFeryv.",
+  "unit": {
+    "passed": 434,
+    "files": 52
+  },
+  "typescript": "passed",
+  "productionBuild": "passed",
+  "workspaceBrowserChecksPassed": 3,
+  "defaultFieldObserved": "https://my.matterport.com/show/?m=msie3zFeryv",
+  "blankRecoveryAndCameraCodeUnchanged": true,
+  "unchangedFilesVerified": [
+    "src/components/MatterportViewer.tsx",
+    "src/components/ViewerRecovery.css",
+    "src/lib/panorama-render-health.ts",
+    "src/lib/cinematic-camera.ts",
+    "src/lib/guided-tour-navigation.ts",
+    "src/lib/panorama-readiness.ts"
+  ],
+  "databaseSqlExecuted": false,
+  "baseCheckoutPreserved": true
+}

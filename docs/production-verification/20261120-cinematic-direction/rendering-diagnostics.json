@@ -1,0 +1,28 @@
+{
+  "predecessorCommit": "20d58015e01446f1ab6519aef1d0d07333a1e534",
+  "qualification": "Historical failure evidence and browser comparisons; not final-release signoff.",
+  "findings": [
+    {
+      "finding": "Native positional camera flight exposed reconstruction warping around conference-room table/chairs.",
+      "evidence": "diagnostics/source-mesh-flight-tearing.png",
+      "result": "Final release uses native destination panorama dissolves for all changed capture positions."
+    },
+    {
+      "finding": "Chrome124 sometimes rendered blank even before navigation, despite valid SDK poses. Mask/clip and public transition comparisons did not establish a cause.",
+      "evidence": "diagnostics/chrome124-blank-render.png",
+      "result": "Preserved as failed visual evidence. Chrome158 rendered the same published scene with unchanged app CSS/DPR/quality options. No claim of a confirmed Chrome124 defect."
+    },
+    {
+      "finding": "L30 retains a localized blurred interior in rendered native photography.",
+      "result": "Source-side appearance remains; no privacy attribution and no source unblurring/stitching is claimed."
+    }
+  ],
+  "details": [
+    "diagnostics/initial-chrome124.json",
+    "diagnostics/mobile-render-comparison.json",
+    "diagnostics/mobile-transition-probes.json",
+    "diagnostics/chrome158-predecessor.json"
+  ],
+  "physicalDeviceCertification": false,
+  "localEvidenceRoot": "/tmp/connectlabs-panorama-screenshots"
+}

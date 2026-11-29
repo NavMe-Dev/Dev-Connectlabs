@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-20T10:59:53.440Z",
+  "sourceCommit": "515c84813c48b9e37d51b1af1bbf4af841a085b5",
+  "isolatedWorktree": true,
+  "unrelatedUserEditsExcluded": true,
+  "trackedWorktreeClean": true,
+  "unit": {
+    "files": 51,
+    "passed": 421
+  },
+  "typescript": "passed",
+  "productionBuild": "passed",
+  "dependencies": "Existing node_modules linked into isolated worktree; no tracked source modifications."
+}

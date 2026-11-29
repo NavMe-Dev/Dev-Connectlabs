@@ -1,0 +1,14 @@
+{
+  "commit": {
+    "createdAt": "2026-11-20T08:52:56Z",
+    "id": "8f5b7a5a38a08f1b8b6dcfab7009959bc0a40b0e",
+    "message": "Open the published 2D map from public Floor Plan controls"
+  },
+  "createdAt": "2026-11-20T08:53:41.226897Z",
+  "finishedAt": "2026-11-20T08:53:57.681902Z",
+  "id": "dep-dc00l5e0tbcc73ag8oa0",
+  "startedAt": "2026-11-20T08:53:41.225096Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-20T08:53:57.682051Z"
+}

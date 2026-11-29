@@ -1,0 +1,41 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "sourceCommit": "66c0e0a180a74cf108f50058b63963cdf5c2583c",
+  "timestamp": "2026-11-25T07:53:14.135Z",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "runtimeErrors": [
+        "BaseException",
+        "BaseException",
+        "BaseException",
+        "BaseException",
+        "BaseException"
+      ],
+      "checks": [
+        "Direct reception entry with no automatic intro or percentage"
+      ],
+      "backendWrites": [],
+      "model": "msie3zFeryv",
+      "pass": false,
+      "error": "expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('matterport-connection')\nExpected: \"SDK connected\"\nReceived: \"SDK unavailable\"\nTimeout:  65000ms\n\nCall log:\n  - Expect \"toHaveText\" getByTestId('matterport-connection') with timeout 65000ms\n  - waiting for getByTestId('matterport-connection')\n    91 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">Connecting SDK…</span>\n       - unexpected value \"Connecting SDK…\"\n    41 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">SDK unavailable</span>\n       - unexpected value \"SDK unavailable\"\n"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "runtimeErrors": [],
+      "checks": [
+        "Direct reception entry with no automatic intro or percentage"
+      ],
+      "backendWrites": [],
+      "model": "msie3zFeryv",
+      "pass": false,
+      "error": "expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('matterport-connection')\nExpected: \"SDK connected\"\nReceived: \"SDK unavailable\"\nTimeout:  65000ms\n\nCall log:\n  - Expect \"toHaveText\" getByTestId('matterport-connection') with timeout 65000ms\n  - waiting for getByTestId('matterport-connection')\n    91 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">Connecting SDK…</span>\n       - unexpected value \"Connecting SDK…\"\n    40 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">SDK unavailable</span>\n       - unexpected value \"SDK unavailable\"\n"
+    }
+  ]
+}

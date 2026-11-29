@@ -1,0 +1,66 @@
+.analytics-account-manager {
+  margin-top: 24px;
+}
+.analytics-account-manager .section-heading {
+  align-items: flex-start;
+}
+.analytics-account-manager .section-heading h2 {
+  margin: 0 0 6px;
+}
+.analytics-account-manager .section-heading p {
+  margin: 0;
+}
+.analytics-account-scope {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+.analytics-account-form {
+  max-width: 600px;
+}
+.analytics-account-form fieldset {
+  border: 1px solid var(--border, #dedee3);
+  border-radius: 10px;
+  padding: 12px 14px;
+  min-width: 0;
+}
+.analytics-account-form legend {
+  font-weight: 600;
+  padding: 0 5px;
+}
+.analytics-account-form .analytics-account-property {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  min-height: 44px;
+}
+.analytics-account-property input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.analytics-account-form small {
+  color: var(--muted, #686875);
+}
+.analytics-account-form .button {
+  justify-self: start;
+}
+.analytics-account-success {
+  border: 1px solid #398957;
+  border-radius: 10px;
+  padding: 14px;
+  overflow-wrap: anywhere;
+}
+.analytics-account-success p {
+  margin: 7px 0 0;
+}
+@media (max-width: 600px) {
+  .analytics-account-form .button {
+    width: 100%;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "bbc09d5ca6239564aa3115542cc1c319b9668b1c",
+  "trackedSourceCleanAtBuild": true,
+  "userUnrelatedEditsIncluded": false,
+  "unitFilesPassed": 49,
+  "unitTestsPassed": 395,
+  "unitTestsFailed": 0,
+  "productionBuild": "passed",
+  "mobileBrandingBrowserCasesPassed": 14,
+  "physicalPhoneTested": false
+}

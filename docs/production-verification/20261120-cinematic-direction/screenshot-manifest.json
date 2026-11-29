@@ -1,0 +1,194 @@
+{
+  "sourceCommit": "f451c8ffa3b313fcb9cf532b6cb548bd9c377e5f",
+  "qualification": "Full-resolution images retained locally; image hashes and verification data are versioned. Regenerate captures with verify-cinematic-camera.mjs.",
+  "images": [
+    {
+      "file": "desktop-equipment-after10s-app.png",
+      "bytes": 2009177,
+      "sha256": "2bd06397e96f170d7c67fd8840ff81b255a0fae795a64559da960e1080dacd77",
+      "selectedLocalArchive": true
+    },
+    {
+      "file": "desktop-equipment-after10s-iframe-region.png",
+      "bytes": 2009177,
+      "sha256": "2bd06397e96f170d7c67fd8840ff81b255a0fae795a64559da960e1080dacd77",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-equipment-arrival-app.png",
+      "bytes": 2009177,
+      "sha256": "2bd06397e96f170d7c67fd8840ff81b255a0fae795a64559da960e1080dacd77",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-equipment-arrival-iframe-region.png",
+      "bytes": 2009177,
+      "sha256": "2bd06397e96f170d7c67fd8840ff81b255a0fae795a64559da960e1080dacd77",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-room-after10s-app.png",
+      "bytes": 1020153,
+      "sha256": "793b7be04e52a797879494f7c0fc7afdd710012a823eca0918bbee9d422273fc",
+      "selectedLocalArchive": true
+    },
+    {
+      "file": "desktop-room-after10s-iframe-region.png",
+      "bytes": 1020153,
+      "sha256": "793b7be04e52a797879494f7c0fc7afdd710012a823eca0918bbee9d422273fc",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-room-arrival-app.png",
+      "bytes": 1024448,
+      "sha256": "cf3772d20816b624c50df70ccb3e19fc11bdac6ae5fe2b0330d57f703d5a894d",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-room-arrival-iframe-region.png",
+      "bytes": 1024448,
+      "sha256": "cf3772d20816b624c50df70ccb3e19fc11bdac6ae5fe2b0330d57f703d5a894d",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-tour-after10s-app.png",
+      "bytes": 2451816,
+      "sha256": "1ad16f8f630929db16b99946b625f91db57b0f42b150c4043456aed89e4e0096",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-tour-after10s-iframe-region.png",
+      "bytes": 2451917,
+      "sha256": "cfeed85a4907ca3a6ec6ec569807f4fe48814e0706ec746a92366e1a7ff8b46a",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-tour-arrival-app.png",
+      "bytes": 2452676,
+      "sha256": "df99aa94102e88f765217efb07b15339f0fe6803130c446ebd5c045c54bbea22",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-tour-arrival-iframe-region.png",
+      "bytes": 2452424,
+      "sha256": "958dc72b9597c3362997eb6d477aefbf52208b400d7ce9db544e65ccc54e5862",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-tour-next-00.png",
+      "bytes": 2452497,
+      "sha256": "37379f954acc88c2206a1514240ed2aca6628cebf0221a93c44626c38ee2c044",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-tour-next-01.png",
+      "bytes": 2452289,
+      "sha256": "5c38c9735d54c1ff172c7d8c7f1fe0a7db34a7e9aa263075ed76eaf4212897f5",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-tour-next-02.png",
+      "bytes": 946799,
+      "sha256": "bcf3e8f6a4d06f85581478930551169078bc654ba1dbeba90b1ea8575b4063a5",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "desktop-tour-next-03.png",
+      "bytes": 1785802,
+      "sha256": "866bf11178f6056701c258823c8236b7e60835f32a864416b4d4587fa92f8cc2",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-equipment-after10s-app.png",
+      "bytes": 1625700,
+      "sha256": "f8f09be830d3ee57573a06cead6a430471889a8ff0391db37ad8d218c834090d",
+      "selectedLocalArchive": true
+    },
+    {
+      "file": "mobile-equipment-after10s-iframe-region.png",
+      "bytes": 1625700,
+      "sha256": "f8f09be830d3ee57573a06cead6a430471889a8ff0391db37ad8d218c834090d",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-equipment-arrival-app.png",
+      "bytes": 1625705,
+      "sha256": "2c0f4843496d450c1d20c1099c8afd83393ecb1a2c525a0544dc9c687ce92ef4",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-equipment-arrival-iframe-region.png",
+      "bytes": 1625700,
+      "sha256": "f8f09be830d3ee57573a06cead6a430471889a8ff0391db37ad8d218c834090d",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-room-after10s-app.png",
+      "bytes": 579861,
+      "sha256": "a7c43bd4983fe6ed46fd721c43e14983968428743458cec1fe1537b3c1e47e8b",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-room-after10s-iframe-region.png",
+      "bytes": 579868,
+      "sha256": "e1ecb7048814bf92d318e46cec9c34bf718e845936ed3ede1a02f9f32ae60dfb",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-room-arrival-app.png",
+      "bytes": 579867,
+      "sha256": "89b65dd7cf38373b5141615f5459f1f0d2132583e97c3a9a3640f2cb8b039201",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-room-arrival-iframe-region.png",
+      "bytes": 579868,
+      "sha256": "e1ecb7048814bf92d318e46cec9c34bf718e845936ed3ede1a02f9f32ae60dfb",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-tour-after10s-app.png",
+      "bytes": 1681227,
+      "sha256": "733d3fd5aee9623c207f915776b621e746e26c0614d44913501c97052a95c5ce",
+      "selectedLocalArchive": true
+    },
+    {
+      "file": "mobile-tour-after10s-iframe-region.png",
+      "bytes": 1681372,
+      "sha256": "8331b631e3472206633466001d720f33585f4696c3bd655ac7f58ca1143b685f",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-tour-arrival-app.png",
+      "bytes": 1682965,
+      "sha256": "5efe162021907071281dc7b804b09b76d765a830e856d8f220280dd49eb81df9",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-tour-arrival-iframe-region.png",
+      "bytes": 1682059,
+      "sha256": "2222f43f102ed7c09cae55d5fe22e9add95fc34563897dc25b1c6f1f50cdfbee",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-tour-next-00.png",
+      "bytes": 1683064,
+      "sha256": "ad869e1d25ea20f09a297ed02499d7118f97c565ea21b1a6652dfe05db65403f",
+      "selectedLocalArchive": true
+    },
+    {
+      "file": "mobile-tour-next-01.png",
+      "bytes": 1132655,
+      "sha256": "f23d7285aec7f7ba99d312318182bb0dbd3aa4f8dc98f86bbdd095da109697ca",
+      "selectedLocalArchive": false
+    },
+    {
+      "file": "mobile-tour-next-02.png",
+      "bytes": 1544748,
+      "sha256": "e258f4b3cad48652d7f8d188d2c6e558db8feda346bae30ecd306f638ba8fc2d",
+      "selectedLocalArchive": true
+    }
+  ],
+  "localArchiveRoot": "/tmp/connectlabs-panorama-screenshots",
+  "captureRoot": "/tmp/connectlabs-panorama-production-final"
+}

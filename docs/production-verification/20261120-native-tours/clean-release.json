@@ -1,0 +1,11 @@
+{
+  "sourceCommit": "df27fa1a42638818eb3435bda4b86735865269bb",
+  "trackedSourceCleanAtBuild": true,
+  "userUnrelatedEditsIncluded": false,
+  "unitFilesPassed": 49,
+  "unitTestsPassed": 395,
+  "unitTestsFailed": 0,
+  "productionBuild": "passed",
+  "browserCasesPassed": 58,
+  "physicalPhoneTested": false
+}

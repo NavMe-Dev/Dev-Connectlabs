@@ -1,0 +1,285 @@
+{
+  "verifiedAt": "2026-11-20T06:29:00.067541+00:00",
+  "sourceCommit": "76a9d18c8299caa26b0e347aa92986ce4b867562",
+  "generatorCommandUsed": "node scripts/generate-responsive-images.mjs",
+  "generatorSha256": "a0837ffc8615acb3b5f54252905ca1d876efdfe68da85330b6acadde9e0827fd",
+  "method": "Decode each variant and compare it with an EXIF-oriented original resized with Pillow LANCZOS. Compare alpha exactly and RGB wherever expected alpha is nonzero. Also record complete RGBA equality and original file equality separately.",
+  "compression": "Lossless WebP; the full-size floorplan is a byte-for-byte copy of the retained original WebP.",
+  "variantCount": 11,
+  "result": "passed",
+  "transparentPixelNote": "The existing lossless logo encoder may change RGB values under fully transparent pixels. Alpha and all visible RGB values are unchanged. This is disclosed by allDecodedRgbaMatchesExpectedResize=false for those logo variants.",
+  "sourceResolutionLimit": "Reception is limited to its retained 1672 x 941 original. Floorplan is limited to its retained 4536 x 3240 original. No generated detail or upscaling is used.",
+  "unitTests": {
+    "command": "npm test -- src/lib/experience-device.test.ts src/components/AdaptiveImage.test.ts src/lib/decoded-image.test.ts",
+    "testFilesPassed": 3,
+    "testsPassed": 30,
+    "testsFailed": 0,
+    "result": "passed"
+  },
+  "variants": [
+    {
+      "path": "public/images/responsive/reception-480.webp",
+      "url": "/images/responsive/reception-480.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 480,
+        "height": 270
+      },
+      "source": "src/assets/reception-landing.png",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "sourceMode": "RGB",
+      "bytes": 132106,
+      "sha256": "a8aea802ad03a6b563765c5183dc095d3d451eed5aa4866fc3ae311a8722f142",
+      "sourceSha256": "0ae2cc393fc32b5968cecaea726b3da7c221c625245930a1b2199497d23eb56d",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": true,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": false,
+      "byteIdenticalToOriginal": false
+    },
+    {
+      "path": "public/images/responsive/reception-960.webp",
+      "url": "/images/responsive/reception-960.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 960,
+        "height": 540
+      },
+      "source": "src/assets/reception-landing.png",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "sourceMode": "RGB",
+      "bytes": 539420,
+      "sha256": "658391120b8d9169ab0b37c880016e0785cd21dfb7258fde58fc0ca8eeccee7a",
+      "sourceSha256": "0ae2cc393fc32b5968cecaea726b3da7c221c625245930a1b2199497d23eb56d",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": true,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": false,
+      "byteIdenticalToOriginal": false
+    },
+    {
+      "path": "public/images/responsive/reception-1440.webp",
+      "url": "/images/responsive/reception-1440.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 1440,
+        "height": 810
+      },
+      "source": "src/assets/reception-landing.png",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "sourceMode": "RGB",
+      "bytes": 1247676,
+      "sha256": "47d1616652a90afc585596c167192a0c130bd78384ba6840c824a73be40c869d",
+      "sourceSha256": "0ae2cc393fc32b5968cecaea726b3da7c221c625245930a1b2199497d23eb56d",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": true,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": false,
+      "byteIdenticalToOriginal": false
+    },
+    {
+      "path": "public/images/responsive/reception-1672.webp",
+      "url": "/images/responsive/reception-1672.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "source": "src/assets/reception-landing.png",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "sourceMode": "RGB",
+      "bytes": 1639132,
+      "sha256": "7e9346b0375ff26a9dc504985a206d525c32f4a7aa788d8cbf5fcb149a5de2bf",
+      "sourceSha256": "0ae2cc393fc32b5968cecaea726b3da7c221c625245930a1b2199497d23eb56d",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": true,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": true,
+      "byteIdenticalToOriginal": false
+    },
+    {
+      "path": "public/images/responsive/pearl-l7-960.webp",
+      "url": "/images/responsive/pearl-l7-960.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 960,
+        "height": 686
+      },
+      "source": "public/blueprints/pearl-l7.webp",
+      "sourceDimensions": {
+        "width": 4536,
+        "height": 3240
+      },
+      "sourceMode": "RGB",
+      "bytes": 89048,
+      "sha256": "aaf3de2b67a3f07241009e32f9e6cf16cac01f475e29973b6a45af4ca5b62b3f",
+      "sourceSha256": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": true,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": false,
+      "byteIdenticalToOriginal": false
+    },
+    {
+      "path": "public/images/responsive/pearl-l7-1600.webp",
+      "url": "/images/responsive/pearl-l7-1600.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 1600,
+        "height": 1143
+      },
+      "source": "public/blueprints/pearl-l7.webp",
+      "sourceDimensions": {
+        "width": 4536,
+        "height": 3240
+      },
+      "sourceMode": "RGB",
+      "bytes": 176066,
+      "sha256": "9eee299292026a2882ad0ba714e1f265fe7a7f667ab3875e650f866667f70a53",
+      "sourceSha256": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": true,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": false,
+      "byteIdenticalToOriginal": false
+    },
+    {
+      "path": "public/images/responsive/pearl-l7-2560.webp",
+      "url": "/images/responsive/pearl-l7-2560.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 2560,
+        "height": 1829
+      },
+      "source": "public/blueprints/pearl-l7.webp",
+      "sourceDimensions": {
+        "width": 4536,
+        "height": 3240
+      },
+      "sourceMode": "RGB",
+      "bytes": 308968,
+      "sha256": "303103e1176cc3ad5a154737a79a5dfbe45ade6eb21bdd9c4d9141bc3e7944c8",
+      "sourceSha256": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": true,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": false,
+      "byteIdenticalToOriginal": false
+    },
+    {
+      "path": "public/images/responsive/pearl-l7-4536.webp",
+      "url": "/images/responsive/pearl-l7-4536.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 4536,
+        "height": 3240
+      },
+      "source": "public/blueprints/pearl-l7.webp",
+      "sourceDimensions": {
+        "width": 4536,
+        "height": 3240
+      },
+      "sourceMode": "RGB",
+      "bytes": 314288,
+      "sha256": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "sourceSha256": "0069005722f7821601a9a7b4c00e693fdb52f78a0f5ae410a6186522d0b1aed2",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": true,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": true,
+      "byteIdenticalToOriginal": true
+    },
+    {
+      "path": "public/images/responsive/navme-48.webp",
+      "url": "/images/responsive/navme-48.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 48,
+        "height": 48
+      },
+      "source": "src/assets/navme-logo.png",
+      "sourceDimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "sourceMode": "RGBA",
+      "bytes": 4140,
+      "sha256": "69e5e5ed7265e2524c5ac345d2f61076ae1354615869dfaf31295bebfc8bfc4b",
+      "sourceSha256": "e25261a6c728656fcfbc0cd21fb015d096587858961c15d280264319631bf1c0",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": false,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": false,
+      "byteIdenticalToOriginal": false
+    },
+    {
+      "path": "public/images/responsive/navme-96.webp",
+      "url": "/images/responsive/navme-96.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 96,
+        "height": 96
+      },
+      "source": "src/assets/navme-logo.png",
+      "sourceDimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "sourceMode": "RGBA",
+      "bytes": 11002,
+      "sha256": "688e8997a3a4bd1db4cf1fe52ea24720e6338cacb26cc34533b40f9472c9855a",
+      "sourceSha256": "e25261a6c728656fcfbc0cd21fb015d096587858961c15d280264319631bf1c0",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": false,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": false,
+      "byteIdenticalToOriginal": false
+    },
+    {
+      "path": "public/images/responsive/navme-192.webp",
+      "url": "/images/responsive/navme-192.webp?v=lossless-20261120",
+      "dimensions": {
+        "width": 192,
+        "height": 192
+      },
+      "source": "src/assets/navme-logo.png",
+      "sourceDimensions": {
+        "width": 500,
+        "height": 500
+      },
+      "sourceMode": "RGBA",
+      "bytes": 33810,
+      "sha256": "588ed40e4fe413793b72e681e23464551110a5cd72201bfa049003189f0089bc",
+      "sourceSha256": "e25261a6c728656fcfbc0cd21fb015d096587858961c15d280264319631bf1c0",
+      "dimensionsMatchExpectedResize": true,
+      "visibleDecodedRgbMatchesExpectedResize": true,
+      "decodedAlphaMatchesExpectedResize": true,
+      "allDecodedRgbaMatchesExpectedResize": false,
+      "noUpscaling": true,
+      "sameDimensionsAsOriginal": false,
+      "byteIdenticalToOriginal": false
+    }
+  ]
+}

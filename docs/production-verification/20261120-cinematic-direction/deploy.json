@@ -1,0 +1,19 @@
+{
+  "workspaceId": "tea-d9dsalurnols73d3t4cg",
+  "workspaceName": "MetaDigi Labs Workspace",
+  "serviceId": "srv-dbngu5qjnfac73cbkc10",
+  "deploy": {
+    "commit": {
+      "createdAt": "2026-11-20T09:56:41Z",
+      "id": "f451c8ffa3b313fcb9cf532b6cb548bd9c377e5f",
+      "message": "Use native panorama dissolves to avoid source mesh tearing"
+    },
+    "createdAt": "2026-11-20T09:57:14.938286Z",
+    "finishedAt": "2026-11-20T09:57:36.478683Z",
+    "id": "dep-dc01iul9el5s73emi90g",
+    "startedAt": "2026-11-20T09:57:14.936994Z",
+    "status": "live",
+    "trigger": "new_commit",
+    "updatedAt": "2026-11-20T09:57:36.47889Z"
+  }
+}

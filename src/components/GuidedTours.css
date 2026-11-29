@@ -1,0 +1,175 @@
+.guided-tours-overlay {
+  background: rgb(15 23 42 / 8%);
+  backdrop-filter: none;
+}
+.dialog.drawer.guided-tours {
+  width: min(400px, 100%);
+  max-width: 100%;
+  padding: 0;
+  background: var(--surface-card);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  scroll-padding-block: 80px 24px;
+}
+.guided-tours .dialog-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  gap: 12px;
+  margin: 0;
+  padding: 16px 20px;
+  background: var(--surface-card);
+  border-bottom: 1px solid var(--border-subtle);
+}
+.guided-tours .dialog-head .icon-button {
+  flex: 0 0 44px;
+  min-height: 44px;
+}
+.guided-tours-content {
+  display: grid;
+  gap: 20px;
+  padding: 20px 20px max(24px, env(safe-area-inset-bottom));
+  min-width: 0;
+}
+.guided-tours-content p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.guided-tours-content .guided-tours-note {
+  color: var(--text-secondary);
+}
+.guided-tour-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.guided-tour-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background: var(--surface-card);
+  color: var(--text-primary);
+  text-align: start;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.guided-tour-choice[aria-pressed="true"] {
+  border-color: var(--brand-orange);
+  box-shadow: inset 0 0 0 1px var(--brand-orange);
+}
+.guided-tour-choice svg {
+  color: var(--brand-orange);
+}
+.guided-tour-choice span,
+.guided-tour-heading > span {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+.guided-tour-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.guided-tour-heading h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.guided-tour-stops {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+}
+.guided-tour-stops .button {
+  justify-content: flex-start;
+  width: 100%;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.guided-tour-stops svg {
+  flex-shrink: 0;
+}
+.guided-tour-stops [aria-current="step"] .button {
+  border-color: var(--brand-orange);
+  background: var(--brand-orange-tint);
+}
+.guided-tour-player {
+  display: grid;
+  gap: 14px;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 16px;
+}
+.guided-tour-player strong {
+  font-size: 16px;
+}
+.guided-tour-description {
+  display: grid;
+  gap: 6px;
+  padding: 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  background: var(--surface-subtle);
+}
+.guided-tour-description p {
+  white-space: pre-line;
+}
+.guided-tour-description small {
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+.guided-tour-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.guided-tours .button {
+  min-width: 0;
+  min-height: 44px;
+  font-size: 14px;
+  white-space: normal;
+}
+@media (max-width: 700px) {
+  .dialog.drawer.guided-tours,
+  body:has(.connect-workspace) .dialog.drawer.guided-tours {
+    top: auto;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    height: 60dvh;
+    max-height: 60dvh;
+    padding: 0;
+    border-radius: 16px 16px 0 0;
+  }
+}
+
+.equipment-chapter-items {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 16px;
+  max-height: 180px;
+  margin: 10px 0;
+  padding-inline-start: 18px;
+  overflow-y: auto;
+  font-size: 12px;
+  line-height: 1.5;
+}
+@media (max-width: 480px) {
+  .equipment-chapter-items {
+    grid-template-columns: 1fr;
+    max-height: 130px;
+  }
+}

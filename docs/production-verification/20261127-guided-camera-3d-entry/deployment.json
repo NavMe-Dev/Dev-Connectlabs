@@ -1,0 +1,17 @@
+{
+  "commit": {
+    "createdAt": "2026-11-27T07:08:27Z",
+    "id": "ae122d14257381d7ff624112dc09ce9347faa816",
+    "message": "Add guided camera sequences, draft recovery, and 3D-first exploration"
+  },
+  "createdAt": "2026-11-27T07:08:40.314927Z",
+  "finishedAt": "2026-11-27T07:09:02.292477Z",
+  "id": "dep-dc4iou0473hc739kug00",
+  "startedAt": "2026-11-27T07:08:40.313769Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-27T07:09:02.292795Z",
+  "serviceId": "srv-dbngu5qjnfac73cbkc10",
+  "workspaceId": "tea-d9dsalurnols73d3t4cg",
+  "url": "https://connectlabs.navme.space/experience"
+}

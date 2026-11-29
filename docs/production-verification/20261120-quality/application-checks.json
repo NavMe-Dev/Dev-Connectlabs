@@ -1,0 +1,63 @@
+{
+  "kind": "Application regression checks with SDK fixtures; not provider image-quality certification",
+  "unit": {
+    "command": "npm test",
+    "files": 50,
+    "passed": 402,
+    "failed": 0
+  },
+  "build": {
+    "command": "npm run build",
+    "result": "passed",
+    "warning": "Existing large chunks remain; deferred panel/admin entries are emitted separately."
+  },
+  "browser": {
+    "newQualityAndRotation": {
+      "passed": 3,
+      "cases": [
+        "covered warming consumes no viewing time or rotation",
+        "desktop same-point full turn",
+        "mobile same-point full turn"
+      ]
+    },
+    "navigationAndWarmExit": {
+      "passed": 6,
+      "cases": [
+        "failed reception fallback",
+        "intentional Dollhouse exits warm",
+        "queued Dollhouse during SDK connection does not restart cover",
+        "countdown starts after arrival and navigation",
+        "equipment arrival and anchor",
+        "return from native Dollhouse"
+      ]
+    },
+    "postCoverTargetedOther": {
+      "passed": 9,
+      "initialClockTimingFailures": 2,
+      "resolution": "Two first-three-second rotation assertions used a running clock. The clock is now paused before Start and advanced deterministically; both rotation cases passed in newQualityAndRotation.",
+      "cases": [
+        "initial scan-point cover",
+        "desktop/mobile reception",
+        "pause/details/manual/hidden",
+        "close while moving",
+        "reduced motion",
+        "three admin viewports"
+      ]
+    },
+    "deferredPanels": {
+      "passed": 5,
+      "cases": [
+        "no fetch before intent",
+        "delayed panel retains iframe",
+        "close pending panel restores focus",
+        "failed module remains local",
+        "retry uses alternate module URL and restores panel"
+      ]
+    }
+  },
+  "limits": [
+    "SDK fixtures do not demonstrate native panorama fidelity.",
+    "Viewport emulation does not certify a physical mobile device.",
+    "Earlier broad tour and cinematic suites passed before adding the loading cover; affected paths were rerun as described above."
+  ]
+}

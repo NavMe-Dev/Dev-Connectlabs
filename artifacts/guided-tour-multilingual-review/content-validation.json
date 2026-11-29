@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "stops": 6,
+  "additionalVariants": 36,
+  "languages": [
+    "en-US",
+    "es-US",
+    "fr-FR",
+    "ar",
+    "zh-CN",
+    "ja-JP",
+    "pt-BR"
+  ],
+  "assertions": [
+    "Original English and source hashes unchanged",
+    "All 36 additional variants complete",
+    "Displayed description matches spoken narration",
+    "Official room titles preserved",
+    "Every translation remains review-required"
+  ],
+  "limitation": "Programmatic and editorial checks do not replace native-speaker or audible pronunciation review.",
+  "testedAt": "2026-11-28T07:09:24.705Z"
+}

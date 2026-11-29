@@ -1,0 +1,57 @@
+.tour-voice-settings {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 6px 8px;
+  min-width: 0;
+}
+.tour-voice-settings > label {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+.tour-voice-settings select {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  padding: 8px;
+  border: 1px solid var(--border-subtle, #ddd);
+  border-radius: 8px;
+  color: var(--text-primary, #252a30);
+  background: var(--surface-card, #fff9f2);
+  font: inherit;
+}
+.tour-voice-settings > .button {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px;
+  font-size: 12px;
+}
+.tour-voice-settings .tour-voice-note,
+.tour-voice-settings .tour-voice-error {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--text-secondary, #69747c);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1.4;
+}
+.tour-voice-settings .tour-voice-error {
+  color: #a82d0b;
+}
+.narrated-tour-options > .tour-voice-settings {
+  grid-column: 1 / -1;
+}
+@media (max-width: 420px) {
+  .tour-voice-settings {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .tour-voice-settings > .button {
+    justify-self: start;
+  }
+}

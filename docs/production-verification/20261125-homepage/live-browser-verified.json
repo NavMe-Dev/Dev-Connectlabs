@@ -1,0 +1,47 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "sourceCommit": "66c0e0a180a74cf108f50058b63963cdf5c2583c",
+  "timestamp": "2026-11-25T07:56:53.976Z",
+  "results": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "runtimeErrors": [],
+      "checks": [
+        "Direct reception entry with no automatic intro or percentage",
+        "Real published model and SDK connected; reception handed over",
+        "Dollhouse, walkthrough and complete 2D/3D map preserve the iframe",
+        "Live published search opens",
+        "All seven public languages switch with RTL and retain the live iframe",
+        "Protected admin login loads without reception overlay",
+        "Admin login responds to Arabic/RTL"
+      ],
+      "backendWrites": [],
+      "model": "msie3zFeryv",
+      "sdkConnectedMs": 27639,
+      "pass": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "runtimeErrors": [],
+      "checks": [
+        "Direct reception entry with no automatic intro or percentage",
+        "Real published model and SDK connected; reception handed over",
+        "Dollhouse, walkthrough and complete 2D/3D map preserve the iframe",
+        "Live published search opens",
+        "All seven public languages switch with RTL and retain the live iframe",
+        "Protected admin login loads without reception overlay",
+        "Admin login responds to Arabic/RTL"
+      ],
+      "backendWrites": [],
+      "model": "msie3zFeryv",
+      "sdkConnectedMs": 8440,
+      "pass": true
+    }
+  ]
+}

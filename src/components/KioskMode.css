@@ -1,0 +1,9 @@
+/* Opt-in venue browser behavior; regular visitors retain the current shell. */
+[data-kiosk-mode="true"] .experience-admin-link {
+  display: none;
+}
+[data-kiosk-mode="true"]
+  :is(button, select, input:not([type="checkbox"]):not([type="radio"])) {
+  min-width: 44px;
+  min-height: 44px;
+}

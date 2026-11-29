@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-26T11:35:56.207807+00:00",
+  "purpose": "Local draft narration cache file-health verification; not content or pronunciation approval.",
+  "cacheVersion": "mlx068-chatterbox4bit-cfg0-r12-vctk225226-v1",
+  "provider": "local-chatterbox",
+  "backend": "mlx",
+  "referenceStops": 15,
+  "languages": 7,
+  "profiles": ["female", "male"],
+  "requestedClips": 210,
+  "readyClips": 210,
+  "wavDecodedClips": 210,
+  "invalidClips": 0,
+  "pacingFlaggedClips": 0,
+  "audioBytes": 149175960,
+  "audioMiB": 142.27,
+  "captionMetadataBytes": 125240,
+  "combinedAudioDurationMs": 3107640,
+  "combinedAudioDurationMinutes": 51.79,
+  "sampleRates": [24000],
+  "channels": [1],
+  "sampleWidthsBytes": [2],
+  "checks": {
+    "nativeWavHeadersAndFrames": true,
+    "metadataDurationMatchesWavWithinMs": 1,
+    "nonEmptyTimedCaptionsWithinMeasuredDuration": true,
+    "romanAndArabicPacingBoundsMsPerCharacter": [15, 300],
+    "chineseAndJapanesePacingBoundsMsPerCharacter": [35, 900],
+    "wholeClipAndSentencePacingScreen": true,
+    "firstStopAsrScreenedClips": 14,
+    "firstStopDetectedLanguageMatches": 14,
+    "all210Transcribed": false,
+    "humanOrNativeReviewCompleted": false
+  },
+  "groups": [
+    {
+      "language": "en-US",
+      "profile": "female",
+      "clips": 15,
+      "durationMs": 170680,
+      "audioBytes": 8193300
+    },
+    {
+      "language": "en-US",
+      "profile": "male",
+      "clips": 15,
+      "durationMs": 163040,
+      "audioBytes": 7826580
+    },
+    {
+      "language": "es-US",
+      "profile": "female",
+      "clips": 15,
+      "durationMs": 252120,
+      "audioBytes": 12102420
+    },
+    {
+      "language": "es-US",
+      "profile": "male",
+      "clips": 15,
+      "durationMs": 282320,
+      "audioBytes": 13552020
+    },
+    {
+      "language": "fr-FR",
+      "profile": "female",
+      "clips": 15,
+      "durationMs": 214000,
+      "audioBytes": 10272660
+    },
+    {
+      "language": "fr-FR",
+      "profile": "male",
+      "clips": 15,
+      "durationMs": 225400,
+      "audioBytes": 10819860
+    },
+    {
+      "language": "ar",
+      "profile": "female",
+      "clips": 15,
+      "durationMs": 234880,
+      "audioBytes": 11274900
+    },
+    {
+      "language": "ar",
+      "profile": "male",
+      "clips": 15,
+      "durationMs": 237240,
+      "audioBytes": 11388180
+    },
+    {
+      "language": "zh-CN",
+      "profile": "female",
+      "clips": 15,
+      "durationMs": 210240,
+      "audioBytes": 10092180
+    },
+    {
+      "language": "zh-CN",
+      "profile": "male",
+      "clips": 15,
+      "durationMs": 230040,
+      "audioBytes": 11042580
+    },
+    {
+      "language": "ja-JP",
+      "profile": "female",
+      "clips": 15,
+      "durationMs": 193680,
+      "audioBytes": 9297300
+    },
+    {
+      "language": "ja-JP",
+      "profile": "male",
+      "clips": 15,
+      "durationMs": 211360,
+      "audioBytes": 10145940
+    },
+    {
+      "language": "pt-BR",
+      "profile": "female",
+      "clips": 15,
+      "durationMs": 233440,
+      "audioBytes": 11205780
+    },
+    {
+      "language": "pt-BR",
+      "profile": "male",
+      "clips": 15,
+      "durationMs": 249200,
+      "audioBytes": 11962260
+    }
+  ],
+  "flags": [],
+  "reviewLimitations": [
+    "Naturalness, pronunciation, translation accuracy, and client approval require listening review.",
+    "The first-stop French female opening sentence remains an ASR/listening-review caveat; see MULTILINGUAL_VOICE_QA.md.",
+    "The duration screen identifies only coarse pacing anomalies and cannot prove that every spoken word matches the draft."
+  ],
+  "localDetailedReport": ".cache/preview-speech/full-audio-file-qa.json",
+  "localManifest": ".cache/preview-speech/reference-manifest.json"
+}

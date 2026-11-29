@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-20T11:01:22.503Z",
+  "origin": "https://connectlabs.navme.space",
+  "expectedCommit": "515c84813c48b9e37d51b1af1bbf4af841a085b5",
+  "sourceCommit": "515c84813c48b9e37d51b1af1bbf4af841a085b5",
+  "qualification": "Two fresh normal headed Chrome processes, one per desktop/emulated mobile profile. Anonymous public reads and existing SDK observable subscriptions only; navigation uses the real UI. No Share click, clipboard operation, enquiry, backend write or renderer quality override. Screenshots are browser-composited app views, not source-image certification.",
+  "profiles": [
+    {
+      "name": "desktop",
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1,
+      "physicalDevice": false,
+      "complete": true,
+      "checks": {
+        "twoDimensionalEquipmentRows": 22,
+        "twoDimensionalDirectoryShareCount": 0,
+        "sameIframeAfter2D": true,
+        "roomShareBeforeNavigation": 0,
+        "equipmentDirectoryShareCount": 0
+      },
+      "scenes": [
+        {
+          "kind": "room",
+          "id": "93ca75ef-4a8b-4a99-874b-a4bc1c6cda8f",
+          "label": "L-30",
+          "targetSweep": "wpngty2753rzs4mcpgw78t6cd",
+          "expectedHeading": {
+            "x": 2.27014931324905,
+            "y": -89.9236128419637
+          },
+          "samples": 10,
+          "withheldSamples": 9,
+          "firstObservedReadyMs": 731,
+          "firstObservedShareMs": 1072,
+          "observedPose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12159162014722824,
+              "y": 1.053441047668457,
+              "z": -7.736940860748291
+            },
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.92361284196369
+            }
+          },
+          "shareCount": 1,
+          "passed": true,
+          "sameIframe": true
+        },
+        {
+          "kind": "equipment",
+          "id": "d5ec7407-dc5d-4fcd-b497-a8aea11ba56b",
+          "label": "Bambu 3D Printer",
+          "targetSweep": "m5arrkr6ut51isyw8k0pxz6cd",
+          "expectedHeading": {
+            "x": 9.798318605397721,
+            "y": -54.97044768094808
+          },
+          "samples": 10,
+          "withheldSamples": 9,
+          "collapsedBeforeArrival": true,
+          "firstObservedReadyMs": 805,
+          "firstObservedShareMs": 1126,
+          "observedPose": {
+            "mode": "mode.inside",
+            "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.829408645629883,
+              "y": 1.083944320678711,
+              "z": 4.304071426391602
+            },
+            "rotation": {
+              "x": 9.798318605397721,
+              "y": -54.97044768094808
+            }
+          },
+          "shareCount": 1,
+          "passed": true,
+          "collapsedAtArrival": true,
+          "sameIframe": true
+        }
+      ],
+      "mutations": [],
+      "providerFailures": [],
+      "browser": "158.0.8127.18",
+      "modelId": "msie3zFeryv",
+      "sourceCounts": {
+        "rooms": 74,
+        "viewpoints": 52,
+        "equipment": 22,
+        "enabledSweeps": 219
+      }
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "physicalDevice": false,
+      "complete": true,
+      "checks": {
+        "twoDimensionalEquipmentRows": 22,
+        "twoDimensionalDirectoryShareCount": 0,
+        "sameIframeAfter2D": true,
+        "roomShareBeforeNavigation": 0,
+        "equipmentDirectoryShareCount": 0
+      },
+      "scenes": [
+        {
+          "kind": "room",
+          "id": "93ca75ef-4a8b-4a99-874b-a4bc1c6cda8f",
+          "label": "L-30",
+          "targetSweep": "wpngty2753rzs4mcpgw78t6cd",
+          "expectedHeading": {
+            "x": 2.27014931324905,
+            "y": -89.9236128419637
+          },
+          "samples": 10,
+          "withheldSamples": 9,
+          "firstObservedReadyMs": 762,
+          "firstObservedShareMs": 1102,
+          "observedPose": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12159162014722824,
+              "y": 1.053441047668457,
+              "z": -7.736940860748291
+            },
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.92361284196369
+            }
+          },
+          "shareCount": 1,
+          "passed": true,
+          "sameIframe": true
+        },
+        {
+          "kind": "equipment",
+          "id": "d5ec7407-dc5d-4fcd-b497-a8aea11ba56b",
+          "label": "Bambu 3D Printer",
+          "targetSweep": "m5arrkr6ut51isyw8k0pxz6cd",
+          "expectedHeading": {
+            "x": 9.798318605397721,
+            "y": -54.97044768094808
+          },
+          "samples": 10,
+          "withheldSamples": 9,
+          "collapsedBeforeArrival": true,
+          "firstObservedReadyMs": 702,
+          "firstObservedShareMs": 1040,
+          "observedPose": {
+            "mode": "mode.inside",
+            "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.829408645629883,
+              "y": 1.083944320678711,
+              "z": 4.304071426391602
+            },
+            "rotation": {
+              "x": 9.798318605397721,
+              "y": -54.97044768094808
+            }
+          },
+          "shareCount": 1,
+          "passed": true,
+          "collapsedAtArrival": true,
+          "sameIframe": true
+        }
+      ],
+      "mutations": [],
+      "providerFailures": [
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_3_3.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_3_0.jpg",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "browser": "158.0.8127.18",
+      "modelId": "msie3zFeryv",
+      "sourceCounts": {
+        "rooms": 74,
+        "viewpoints": 52,
+        "equipment": 22,
+        "enabledSweeps": 219
+      }
+    }
+  ],
+  "complete": true,
+  "visualReview": {
+    "reviewed": true,
+    "screenshots": [
+      "mobile-2d-equipment-directory.png",
+      "mobile-room-arrived-share.png",
+      "mobile-equipment-arrived-share.png"
+    ],
+    "observations": [
+      "The mobile 2D equipment directory shows clean equipment rows with no per-item Share controls.",
+      "The L-30 room card shows one Share action after observed arrival.",
+      "The collapsed Bambu 3D Printer card shows Share beside View details after observed arrival; the photograph and Ask Craig launcher remain visible."
+    ],
+    "qualification": "Review covers these UI states. Emulated mobile screenshots do not certify physical devices, source photographs, or texture readiness."
+  }
+}

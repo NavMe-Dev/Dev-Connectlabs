@@ -1,0 +1,306 @@
+{
+  "date": "2026-11-20T12:12:53.071Z",
+  "origin": "https://connectlabs.navme.space",
+  "expectedCommit": "799714976e249fe6fae36e8d1e8d22a7e26044f0",
+  "sourceCommit": "799714976e249fe6fae36e8d1e8d22a7e26044f0",
+  "requestedRoomLabel": "L-2",
+  "qualification": "Quick post-deployment smoke for the one-line workspace default URL update. One fresh normal headed Chrome process per desktop/emulated-mobile profile; existing app SDK subscriptions and the supported public Renderer.takeScreenShot only. One settled L-2 photo per profile, original published model and visible Reload3D control. No backend/model mutation, clipboard/share/enquiry action, provider challenge interaction, quality override or actual reload. This is not a repeat of the unchanged viewer's full17-endpoint recovery gate.",
+  "profiles": [
+    {
+      "name": "desktop",
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1,
+      "physicalDevice": false,
+      "complete": true,
+      "mutations": [],
+      "providerFailures": [
+        {
+          "timestamp": "2026-11-20T12:13:01.205Z",
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face3_0_2.jpg",
+          "category": "scene-or-sdk",
+          "error": "net::ERR_ABORTED",
+          "cancelled": true
+        }
+      ],
+      "telemetryDiagnostics": [],
+      "runtimeErrors": [],
+      "consoleErrors": [],
+      "renderChecks": [
+        {
+          "endpoint": "desktop-l2-after10s",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 174.51846336805238,
+            "lumaDeviation": 57.44616421845398,
+            "lumaP02": 30.7536,
+            "lumaP98": 244.85559999999998,
+            "lumaRange": 214.10199999999998,
+            "colorRange": 224,
+            "chromaP95": 28,
+            "darkFraction": 0.044487847222222224
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "desktop-l2-after10s-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1920,
+            "height": 1080
+          },
+          "decoded": {
+            "width": 1920,
+            "height": 1080
+          },
+          "sampledAfterProviderArrival": true
+        }
+      ],
+      "requiredRenderChecks": 1,
+      "browser": "158.0.8127.18",
+      "modelId": "msie3zFeryv",
+      "target": {
+        "id": "6e8a2340-b2c8-4893-b0e6-bc7df6435198",
+        "label": "L-2",
+        "sweepId": "6nprfa8es6nyapdqntd334tqb",
+        "position": {
+          "x": -12.728407859802246,
+          "y": 1.0805978775024414,
+          "z": -0.4136912524700165
+        },
+        "expectedHeading": {
+          "x": 4.45994372470337,
+          "y": -178.968217519695
+        }
+      },
+      "renderedScene": {
+        "status": "rendered",
+        "reason": "decoded-scene-has-broad-visible-variation",
+        "metrics": {
+          "samples": 9216,
+          "opaqueFraction": 1,
+          "meanLuma": 174.51846336805238,
+          "lumaDeviation": 57.44616421845398,
+          "lumaP02": 30.7536,
+          "lumaP98": 244.85559999999998,
+          "lumaRange": 214.10199999999998,
+          "colorRange": 224,
+          "chromaP95": 28,
+          "darkFraction": 0.044487847222222224
+        },
+        "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+        "file": "desktop-l2-after10s-raw-scene.jpg",
+        "source": "public-Renderer.takeScreenShot",
+        "requested": {
+          "width": 1920,
+          "height": 1080
+        },
+        "decoded": {
+          "width": 1920,
+          "height": 1080
+        },
+        "sampledAfterProviderArrival": true
+      },
+      "observedPose": {
+        "mode": "mode.inside",
+        "sweep": "6nprfa8es6nyapdqntd334tqb",
+        "position": {
+          "x": -12.728407859802246,
+          "y": 1.0805978775024414,
+          "z": -0.4136912524700165
+        },
+        "rotation": {
+          "x": 4.45994372470337,
+          "y": -178.968217519695
+        },
+        "projection": [
+          0.7330642938613892,
+          0,
+          0,
+          0,
+          0,
+          1.3032253980636597,
+          0,
+          0,
+          0,
+          0,
+          -1.0000666379928589,
+          -0.2000066637992859,
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      "appScreenshot": "/tmp/connectlabs-default-production/desktop-l2-after10s-app.png",
+      "reloadControl": {
+        "present": true,
+        "visible": true,
+        "enabled": true,
+        "clicked": false
+      },
+      "sameIframe": true,
+      "postCaptureExactPoseConfirmed": true
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "physicalDevice": false,
+      "complete": true,
+      "mutations": [],
+      "providerFailures": [
+        {
+          "timestamp": "2026-11-20T12:13:17.914Z",
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_0_1.jpg",
+          "category": "scene-or-sdk",
+          "error": "net::ERR_ABORTED",
+          "cancelled": true
+        },
+        {
+          "timestamp": "2026-11-20T12:13:17.914Z",
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/0d56f51c7efe483da88897e22bd67584/512_face0_0_0.jpg",
+          "category": "scene-or-sdk",
+          "error": "net::ERR_ABORTED",
+          "cancelled": true
+        }
+      ],
+      "telemetryDiagnostics": [],
+      "runtimeErrors": [],
+      "consoleErrors": [],
+      "renderChecks": [
+        {
+          "endpoint": "mobile-l2-after10s",
+          "status": "rendered",
+          "reason": "decoded-scene-has-broad-visible-variation",
+          "metrics": {
+            "samples": 9216,
+            "opaqueFraction": 1,
+            "meanLuma": 191.02993237848466,
+            "lumaDeviation": 23.711912636581747,
+            "lumaP02": 80.7862,
+            "lumaP98": 203.4842,
+            "lumaRange": 122.698,
+            "colorRange": 126,
+            "chromaP95": 16,
+            "darkFraction": 0.009982638888888888
+          },
+          "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+          "file": "mobile-l2-after10s-raw-scene.jpg",
+          "source": "public-Renderer.takeScreenShot",
+          "requested": {
+            "width": 1170,
+            "height": 2532
+          },
+          "decoded": {
+            "width": 1170,
+            "height": 2532
+          },
+          "sampledAfterProviderArrival": true
+        }
+      ],
+      "requiredRenderChecks": 1,
+      "browser": "158.0.8127.18",
+      "modelId": "msie3zFeryv",
+      "target": {
+        "id": "6e8a2340-b2c8-4893-b0e6-bc7df6435198",
+        "label": "L-2",
+        "sweepId": "6nprfa8es6nyapdqntd334tqb",
+        "position": {
+          "x": -12.728407859802246,
+          "y": 1.0805978775024414,
+          "z": -0.4136912524700165
+        },
+        "expectedHeading": {
+          "x": 4.45994372470337,
+          "y": -178.968217519695
+        }
+      },
+      "renderedScene": {
+        "status": "rendered",
+        "reason": "decoded-scene-has-broad-visible-variation",
+        "metrics": {
+          "samples": 9216,
+          "opaqueFraction": 1,
+          "meanLuma": 191.02993237848466,
+          "lumaDeviation": 23.711912636581747,
+          "lumaP02": 80.7862,
+          "lumaP98": 203.4842,
+          "lumaRange": 122.698,
+          "colorRange": 126,
+          "chromaP95": 16,
+          "darkFraction": 0.009982638888888888
+        },
+        "qualification": "Rejects broad blank/placeholder frames only; does not certify image quality, texture completeness, or absence of local scan defects.",
+        "file": "mobile-l2-after10s-raw-scene.jpg",
+        "source": "public-Renderer.takeScreenShot",
+        "requested": {
+          "width": 1170,
+          "height": 2532
+        },
+        "decoded": {
+          "width": 1170,
+          "height": 2532
+        },
+        "sampledAfterProviderArrival": true
+      },
+      "observedPose": {
+        "mode": "mode.inside",
+        "sweep": "6nprfa8es6nyapdqntd334tqb",
+        "position": {
+          "x": -12.728407859802246,
+          "y": 1.0805978775024414,
+          "z": -0.4136912524700165
+        },
+        "rotation": {
+          "x": 4.45994372470337,
+          "y": -178.968217519695
+        },
+        "projection": [
+          2.8203134536743164,
+          0,
+          0,
+          0,
+          0,
+          1.3032253980636597,
+          0,
+          0,
+          0,
+          0,
+          -1.0000666379928589,
+          -0.2000066637992859,
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      "appScreenshot": "/tmp/connectlabs-default-production/mobile-l2-after10s-app.png",
+      "mobileDetailsClosedForEstablishedToolVisibility": true,
+      "reloadControl": {
+        "present": true,
+        "visible": true,
+        "enabled": true,
+        "clicked": false
+      },
+      "sameIframe": true,
+      "postCaptureExactPoseConfirmed": true
+    }
+  ],
+  "complete": true,
+  "visualReview": {
+    "reviewed": true,
+    "captures": [
+      "desktop-l2-after10s-raw-scene.jpg",
+      "mobile-l2-after10s-raw-scene.jpg"
+    ],
+    "observation": "Both native raw photographs show the correct L-2 sign and physical wall/card reader; desktop also shows the lab window and doorway. Neither reviewed capture is black or a placeholder.",
+    "qualification": "This quick check covers the one-line workspace default URL release and these two emulated-layout photographs. It does not repeat the unchanged viewer full17-endpoint gate or certify physical devices/all source pixels."
+  },
+  "renderGate": {
+    "passed": true,
+    "qualification": "All settled raw provider scene captures must be rendered; blank and unknown evidence fail."
+  }
+}

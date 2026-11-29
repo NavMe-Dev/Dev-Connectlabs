@@ -1,0 +1,35 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "results": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "spaces": 51,
+      "availableLabs": 13,
+      "equipment": 19,
+      "sdk": "connected",
+      "retainedViewer": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "spaces": 51,
+      "availableLabs": 13,
+      "equipment": 19,
+      "sdk": "connected",
+      "retainedViewer": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "spaces": 51,
+      "availableLabs": 13,
+      "equipment": 19,
+      "sdk": "connected",
+      "retainedViewer": true
+    }
+  ]
+}

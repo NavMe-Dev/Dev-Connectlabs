@@ -1,0 +1,49 @@
+.connect-bottom.connect-bottom-floorplan {
+  align-self: center;
+  width: max-content;
+  max-width: calc(100% - 8px);
+  margin: 4px;
+  padding: 4px 6px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  background: var(--surface-card);
+  box-shadow: var(--shadow-card);
+}
+
+.connect-bottom-floorplan .connect-filters {
+  min-width: 0;
+  max-width: 100%;
+  flex-wrap: wrap;
+  justify-content: center;
+  overflow: visible;
+}
+
+.connect-bottom-floorplan .connect-filters button {
+  min-width: 44px;
+  max-width: 100%;
+  min-height: 44px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  color: var(--text-secondary);
+  touch-action: manipulation;
+}
+
+.connect-bottom-floorplan .connect-filters button.active {
+  color: var(--text-primary);
+  background: var(--surface-elevated);
+}
+
+.connect-bottom-floorplan .connect-filters button:focus-visible {
+  outline: 2px solid var(--brand-orange-ink);
+  outline-offset: -3px;
+}
+
+.connect-filter-color {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  margin-inline-end: 5px;
+  border-radius: 50%;
+  vertical-align: middle;
+}

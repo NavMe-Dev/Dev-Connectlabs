@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-20T05:28:43.996Z",
+  "run": {
+    "id": "2026-11-20T05-28-43-996Z",
+    "startedAt": "2026-11-20T05:28:43.996Z",
+    "baseUrl": "https://connectlabs.navme.space/",
+    "sourceCommit": "9d861593181ea34d8b913323cf9d5500f0340e9c",
+    "sourceDirty": true,
+    "expectedDeploymentCommit": "9d861593181ea34d8b913323cf9d5500f0340e9c",
+    "output": "/tmp/connectlabs-production-recheck",
+    "physicalDevice": false,
+    "navigationCoverage": "One saved room and one equipment item per viewport"
+  },
+  "verdict": "failed",
+  "expectedBuilding": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+  "expectedPublishedModel": "msie3zFeryv",
+  "publicationMetadataSubstituted": false,
+  "sdkStubbed": false,
+  "backendMutations": [],
+  "checks": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "scenes": [
+        {
+          "scene": "globe",
+          "observedMilliseconds": 1
+        },
+        {
+          "scene": "charlotte",
+          "observedMilliseconds": 2988
+        },
+        {
+          "scene": "city",
+          "observedMilliseconds": 6065
+        },
+        {
+          "scene": "building",
+          "observedMilliseconds": 9255
+        },
+        {
+          "scene": "floorplan",
+          "observedMilliseconds": 10595
+        },
+        {
+          "scene": "matterport",
+          "observedMilliseconds": 13418
+        },
+        {
+          "scene": "complete",
+          "observedMilliseconds": 15218
+        }
+      ],
+      "errors": [],
+      "assertions": [
+        "fresh profile shows cinematic from real publication",
+        "reception image and landing enquiry retain viewer"
+      ],
+      "liveNavigation": {},
+      "publication": {
+        "httpStatus": 200,
+        "buildings": [
+          {
+            "id": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "name": "905 Pearl Park"
+          }
+        ],
+        "scans": [
+          {
+            "id": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+            "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "modelId": "msie3zFeryv"
+          }
+        ],
+        "floorIds": [
+          {
+            "id": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+            "number": 7
+          }
+        ],
+        "rooms": 74,
+        "markers": 54,
+        "viewpoints": 52,
+        "viewpointModels": ["msie3zFeryv"],
+        "responseHash": "15b99ebf496781819e9b29486cf4cf088258688c5131633deca7548e1ca72079"
+      },
+      "equipment": {
+        "count": 22,
+        "models": ["msie3zFeryv"]
+      },
+      "expectedPublishedModel": "msie3zFeryv",
+      "selectedPublication": {
+        "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+        "floorId": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+        "scanId": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+        "modelId": "msie3zFeryv"
+      },
+      "iframeModel": "msie3zFeryv",
+      "pearlMapApproach": true,
+      "uploadedExteriorUsed": false,
+      "floorplanHandoff": {
+        "asset": "/blueprints/pearl-l7.webp",
+        "fitsAbovePanel": true
+      },
+      "reception": {
+        "source": "https://connectlabs.navme.space/images/responsive/reception-1672.webp",
+        "width": 1672,
+        "height": 941
+      },
+      "viewerRetainedAtCompletion": true,
+      "landingHasNoHorizontalOverflow": true,
+      "failure": "expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('matterport-connection')\nExpected: \"SDK connected\"\nReceived: \"SDK unavailable\"\nTimeout:  60000ms\n\nCall log:\n  - Expect \"toHaveText\" getByTestId('matterport-connection') with timeout 60000ms\n  - waiting for getByTestId('matterport-connection')\n    61 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">Connecting SDK…</span>\n       - unexpected value \"Connecting SDK…\"\n    61 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">SDK unavailable</span>\n       - unexpected value \"SDK unavailable\"\n",
+      "failureStack": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('matterport-connection')\nExpected: \"SDK connected\"\nReceived: \"SDK unavailable\"\nTimeout:  60000ms\n\nCall log:\n  - Expect \"toHaveText\" getByTestId('matterport-connection') with timeout 60000ms\n  - waiting for getByTestId('matterport-connection')\n    61 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">Connecting SDK…</span>\n       - unexpected value \"Connecting SDK…\"\n    61 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">SDK unavailable</span>\n       - unexpected value \"SDK unavailable\"\n\n    at captureRawStack (/Users/mediauser/Documents/GitHub/ConnectLabs/node_modules/playwright-core/lib/coreBundle.js:9551:17)\n    at callMatcherAsStep (/Users/mediauser/Documents/GitHub/ConnectLabs/node_modules/playwright/lib/matchers/expect.js:13342:57)\n    at Object.toHaveText (/Users/mediauser/Documents/GitHub/ConnectLabs/node_modules/playwright/lib/matchers/expect.js:13334:23)\n    at /Users/mediauser/Documents/GitHub/ConnectLabs/scripts/verify-cinematic-release.mjs:474:63",
+      "providerHumanVerification": false,
+      "providerModelUnavailable": false,
+      "sdk": "SDK unavailable",
+      "passed": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scenes": [
+        {
+          "scene": "globe",
+          "observedMilliseconds": 0
+        },
+        {
+          "scene": "charlotte",
+          "observedMilliseconds": 3373
+        },
+        {
+          "scene": "city",
+          "observedMilliseconds": 6279
+        },
+        {
+          "scene": "building",
+          "observedMilliseconds": 9099
+        },
+        {
+          "scene": "floorplan",
+          "observedMilliseconds": 10509
+        },
+        {
+          "scene": "matterport",
+          "observedMilliseconds": 13328
+        },
+        {
+          "scene": "complete",
+          "observedMilliseconds": 15254
+        }
+      ],
+      "errors": [],
+      "assertions": [
+        "fresh profile shows cinematic from real publication",
+        "reception image and landing enquiry retain viewer"
+      ],
+      "liveNavigation": {},
+      "publication": {
+        "httpStatus": 200,
+        "buildings": [
+          {
+            "id": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "name": "905 Pearl Park"
+          }
+        ],
+        "scans": [
+          {
+            "id": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+            "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "modelId": "msie3zFeryv"
+          }
+        ],
+        "floorIds": [
+          {
+            "id": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+            "number": 7
+          }
+        ],
+        "rooms": 74,
+        "markers": 54,
+        "viewpoints": 52,
+        "viewpointModels": ["msie3zFeryv"],
+        "responseHash": "15b99ebf496781819e9b29486cf4cf088258688c5131633deca7548e1ca72079"
+      },
+      "equipment": {
+        "count": 22,
+        "models": ["msie3zFeryv"]
+      },
+      "expectedPublishedModel": "msie3zFeryv",
+      "selectedPublication": {
+        "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+        "floorId": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+        "scanId": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+        "modelId": "msie3zFeryv"
+      },
+      "iframeModel": "msie3zFeryv",
+      "pearlMapApproach": true,
+      "uploadedExteriorUsed": false,
+      "floorplanHandoff": {
+        "asset": "/blueprints/pearl-l7.webp",
+        "fitsAbovePanel": true
+      },
+      "reception": {
+        "source": "https://connectlabs.navme.space/images/responsive/reception-480.webp",
+        "width": 480,
+        "height": 270
+      },
+      "viewerRetainedAtCompletion": true,
+      "landingHasNoHorizontalOverflow": true,
+      "failure": "expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('matterport-connection')\nExpected: \"SDK connected\"\nReceived: \"SDK unavailable\"\nTimeout:  60000ms\n\nCall log:\n  - Expect \"toHaveText\" getByTestId('matterport-connection') with timeout 60000ms\n  - waiting for getByTestId('matterport-connection')\n    62 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">Connecting SDK…</span>\n       - unexpected value \"Connecting SDK…\"\n    60 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">SDK unavailable</span>\n       - unexpected value \"SDK unavailable\"\n",
+      "failureStack": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByTestId('matterport-connection')\nExpected: \"SDK connected\"\nReceived: \"SDK unavailable\"\nTimeout:  60000ms\n\nCall log:\n  - Expect \"toHaveText\" getByTestId('matterport-connection') with timeout 60000ms\n  - waiting for getByTestId('matterport-connection')\n    62 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">Connecting SDK…</span>\n       - unexpected value \"Connecting SDK…\"\n    60 × locator resolved to <span hidden=\"\" data-testid=\"matterport-connection\">SDK unavailable</span>\n       - unexpected value \"SDK unavailable\"\n\n    at captureRawStack (/Users/mediauser/Documents/GitHub/ConnectLabs/node_modules/playwright-core/lib/coreBundle.js:9551:17)\n    at callMatcherAsStep (/Users/mediauser/Documents/GitHub/ConnectLabs/node_modules/playwright/lib/matchers/expect.js:13342:57)\n    at Object.toHaveText (/Users/mediauser/Documents/GitHub/ConnectLabs/node_modules/playwright/lib/matchers/expect.js:13334:23)\n    at /Users/mediauser/Documents/GitHub/ConnectLabs/scripts/verify-cinematic-release.mjs:474:63",
+      "providerHumanVerification": false,
+      "providerModelUnavailable": false,
+      "sdk": "SDK unavailable",
+      "passed": false
+    }
+  ],
+  "browser": "124.0.6367.119",
+  "finishedAt": "2026-11-20T05:31:21.315Z"
+}

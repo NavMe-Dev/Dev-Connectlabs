@@ -1,0 +1,124 @@
+{
+  "status": "live",
+  "productionUrl": "https://connectlabs.navme.space/experience",
+  "renderServiceId": "srv-dbngu5qjnfac73cbkc10",
+  "renderDeployId": "dep-dc29mjvb9u1s73fqvsf0",
+  "renderDeployStatus": "live",
+  "renderFinishedAt": "2026-11-23T20:00:49.16783Z",
+  "scope": "Percentage loading bar on the existing 3D walkthrough preparation cover",
+  "progressMeaning": "Confirmed preparation milestones, not download bytes or elapsed time",
+  "milestones": [
+    {
+      "stage": "Viewer setup started",
+      "percent": 20
+    },
+    {
+      "stage": "Viewer frame loaded",
+      "percent": 40
+    },
+    {
+      "stage": "Viewer connection established",
+      "percent": 60
+    },
+    {
+      "stage": "Initial view prepared",
+      "percent": 80
+    },
+    {
+      "stage": "Existing readiness conditions met",
+      "percent": 100
+    }
+  ],
+  "completionBehavior": "The existing cover unmounts immediately when ready; no artificial completion delay is added",
+  "preserved": [
+    "Existing viewer readiness and reveal conditions",
+    "Camera, navigation and iframe geometry",
+    "Failure and retry behavior",
+    "Other pages and analytics interfaces"
+  ],
+  "checks": {
+    "productionBuild": "passed",
+    "localizationTests": "9 passed across 2 files",
+    "viewerBrowserTests": "13 scenarios passed; reduced-motion assertion corrected for existing global CSS and rerun successfully",
+    "viewerCoverage": [
+      "Visible percentage matches filling bar",
+      "Frame loading advances to 40 percent, prepared view to 80 percent",
+      "Cover and bar disappear when the walkthrough is ready",
+      "Failure does not show progress",
+      "Retry resets progress after a previously ready walkthrough",
+      "Reduced motion disables animation and width transitions",
+      "Existing branding, travel, fullscreen and responsive geometry"
+    ],
+    "locales": [
+      "en",
+      "es",
+      "fr",
+      "ar",
+      "zh-CN",
+      "ja",
+      "pt"
+    ],
+    "formatting": "passed",
+    "diffWhitespace": "passed"
+  },
+  "routes": [
+    {
+      "route": "/admin",
+      "status": 200
+    },
+    {
+      "route": "/analytics",
+      "status": 200
+    },
+    {
+      "route": "/user-management",
+      "status": 200
+    },
+    {
+      "route": "/sections?section=enquiries",
+      "status": 200
+    },
+    {
+      "route": "/experience",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-DpCF1KkZ.js",
+      "sha256": "35ac426ea1f7ee2afa3dbb297daf136db7f793cabad5052db6bad3e2f343bbb6",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "AdminApp-BXwb5Ft9.js",
+      "sha256": "708b5e3331fe634a3ae752ffa8373cc5546cd8cf7751dca8d45601388cd54df4",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-jMdDTke1.js",
+      "sha256": "429613bd1b37f2ce7533dbc1f96039cdfab19d1dbf2268f5bfc8209a4110a19e",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-Be9e4CFc.css",
+      "sha256": "07d2d99656e751b4a66e9d9637fa3fec7f3a0369fb6d24129568f1fbe21eaec9",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "MatterportViewer-DXLkitcU.js",
+      "sha256": "83eeb043f2cdf66dcb6145c4e56afa5f328438ef4768f47cb28105472cda665f",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "MatterportViewer-DqQYg4iV.css",
+      "sha256": "8b067bcb257b5ac729e986c52ebd9923ff23649d1b3024e3dd5258b41dbe47c8",
+      "matchesTestedBuild": true
+    }
+  ],
+  "anonymousBrowser": {
+    "signInRequired": true,
+    "pageErrors": []
+  },
+  "releaseCommit": "a65c1cf9c292dcaa3e4a808a657e19f9cca9a32d",
+  "verifiedAt": "2026-11-23T20:01:28.961Z"
+}

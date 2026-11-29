@@ -1,0 +1,11 @@
+{
+  "service_id": "srv-dbngu5qjnfac73cbkc10",
+  "workspace_id": "tea-d9dsalurnols73d3t4cg",
+  "deploy_id": "dep-dc3bjog473hc73fi1aug",
+  "source_commit": "e51a32a3ed98804fa7941f96f19469c91cee7629",
+  "status": "live",
+  "started_at": "2026-11-25T10:35:14.911102Z",
+  "finished_at": "2026-11-25T10:35:46.636172Z",
+  "url": "https://connectlabs.navme.space/experience",
+  "trigger": "existing automatic deployment on main commit"
+}

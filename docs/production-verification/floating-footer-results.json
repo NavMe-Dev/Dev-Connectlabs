@@ -1,0 +1,54 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "results": [
+    {
+      "width": 3840,
+      "height": 2160,
+      "nativeCornersClipped": 6,
+      "retainedViewer": true,
+      "sdk": "connected"
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "nativeCornersClipped": 6,
+      "retainedViewer": true,
+      "sdk": "connected"
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "nativeCornersClipped": 6,
+      "retainedViewer": true,
+      "sdk": "connected"
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "nativeCornersClipped": 6,
+      "retainedViewer": true,
+      "sdk": "connected"
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "nativeCornersClipped": 6,
+      "retainedViewer": true,
+      "sdk": "connected"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "nativeCornersClipped": 6,
+      "retainedViewer": true,
+      "sdk": "connected"
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "nativeCornersClipped": 6,
+      "retainedViewer": true,
+      "sdk": "connected"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "verifiedAt": "2026-11-27T18:46:15.484Z",
+  "project": "mrlljcfrybwwhdcbouqr",
+  "tourId": "3fbdff56-d7fc-4324-a69c-03b4562c2be5",
+  "draftRevision": 147,
+  "frontend": {
+    "commit": "0ae8a2bdf78a76420555426214c41fd1deebf982",
+    "renderService": "srv-dbngu5qjnfac73cbkc10",
+    "renderDeploy": "dep-dc4t0dgae00c73e5sa60",
+    "status": "live",
+    "finishedAt": "2026-11-27T18:47:43.657137Z"
+  },
+  "functions": {
+    "guided-tour-generation": 6,
+    "guided-tour-generation-worker": 6,
+    "guided-tour-media": 11
+  },
+  "worker": {
+    "provider": "local-chatterbox",
+    "supervisor": "com.connectlabs.narration-worker",
+    "host": "existing Mac",
+    "requiresAwakeHost": true,
+    "databaseCredentialsStayAtEdge": true
+  },
+  "generationJobs": [
+    {
+      "id": "c63c5453-4c5c-4218-99f6-f8f62d718aa1",
+      "title": "C-3",
+      "assetId": "f39d4a59-4aae-4eb3-b1e3-952083d42328",
+      "status": "completed"
+    },
+    {
+      "id": "1fb0efc2-1573-4779-b5f3-d6d6cee136b4",
+      "title": "paintaing",
+      "assetId": "737afbfd-e090-4211-a9d6-512dd3bf8012",
+      "status": "completed"
+    },
+    {
+      "id": "6807f647-c7f4-4609-af9a-c52b1b79d5c7",
+      "title": "R705",
+      "assetId": "a4a84f3e-d6f6-4f63-9d8d-6ee60d050d31",
+      "status": "completed"
+    }
+  ],
+  "verification": {
+    "passed": 9,
+    "failed": 0,
+    "verifiedRecordings": 3
+  },
+  "unitTests": 825,
+  "englishQueueAcceptanceGroups": 7,
+  "migrationsAdded": 0,
+  "newPaidServices": 0,
+  "azureSpeechEnabled": false,
+  "azureTranslatorEnabled": false,
+  "websiteLocalizationLanguages": 7,
+  "approved": false,
+  "published": false,
+  "pending": [
+    "Administrator listens and approves each exact current recording",
+    "Normal publication validation and separate publication confirmation"
+  ],
+  "scope": "Real production generation/queue/Storage and local Chrome playback of downloaded production bytes; dashboard save/queue workflow exercised with actual isolated SQL. No owner JWT session or human listening approval manufactured."
+}

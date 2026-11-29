@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-20T09:57:38.594Z",
+  "sourceCommit": "f451c8ffa3b313fcb9cf532b6cb548bd9c377e5f",
+  "distinctBrowserCasesPassed": 88,
+  "suites": [
+    {
+      "files": [
+        "tests/tour-preview.spec.ts",
+        "tests/guided-tours.spec.ts",
+        "tests/poi-sharing.spec.ts"
+      ],
+      "distinctPassed": 69,
+      "qualification": "68 passed in final combined run; the legacy dwell test paused before confirmed arrival and correctly caused a revisit. Test now awaits confirmed exploration; the exact move-count case passed on final retry without a product change."
+    },
+    {
+      "files": ["tests/cinematic-camera.spec.ts"],
+      "distinctPassed": 11,
+      "qualification": "Actual SDK fixture points/headings and app controller; direct public room, equipment, guide and shared entry points must use one destination fade and no translated FLY. All final cases passed including strengthened positive cases and lifecycle cancellation."
+    },
+    {
+      "files": ["tests/equipment-management.spec.ts"],
+      "distinctPassed": 8,
+      "qualification": "Three compact-card layouts, four admin/public regressions and repeated-native-pin explicit-directory revisit; all eight rerun and passed on final photographic policy."
+    }
+  ],
+  "viewports": [
+    [390, 844],
+    [844, 330],
+    [768, 1024],
+    [1440, 900],
+    [1920, 1080]
+  ],
+  "qualification": "Browser-emulated layouts; backend and SDK fixtures isolate app behavior. Real production imagery is recorded separately."
+}

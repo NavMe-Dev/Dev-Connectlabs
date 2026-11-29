@@ -1,0 +1,92 @@
+.native-equipment-list .native-equipment-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  width: 100%;
+}
+.native-equipment-list .native-equipment-actions .button {
+  flex: 1 1 auto;
+  min-height: 40px;
+  justify-content: center;
+}
+.native-equipment-list .native-equipment-item {
+  color: var(--text-primary);
+}
+.native-equipment-list .native-equipment-select {
+  min-height: 48px;
+  line-height: 1.4;
+}
+.native-equipment-list .native-equipment-select > span {
+  flex: 1;
+  min-width: 0;
+}
+.native-equipment-list .native-equipment-select strong {
+  display: block;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.native-equipment-list .native-equipment-icon {
+  flex: none;
+  margin-block-start: 2px;
+  color: #0f8c8c;
+}
+.native-equipment-list .native-equipment-preview {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: pre-wrap;
+  color: var(--text-secondary);
+}
+.native-equipment-list .native-equipment-select:hover {
+  background: var(--surface-subtle);
+}
+.native-equipment-list .native-equipment-select:focus-visible,
+.native-equipment-list .native-equipment-description summary:focus-visible {
+  outline: none;
+}
+.native-equipment-list .native-equipment-description summary {
+  display: list-item;
+  padding-block: 8px;
+  min-height: 40px;
+  color: var(--text-primary);
+}
+.native-equipment-list .native-equipment-description dd {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.native-equipment-list .native-equipment-edit {
+  margin-block-start: 10px;
+  min-height: 40px;
+}
+.native-equipment-list .native-equipment-media {
+  display: block;
+  padding-block: 8px;
+  overflow-wrap: anywhere;
+}
+.native-equipment-list .native-equipment-attachments {
+  padding-block-start: 8px;
+}
+.native-equipment-list .native-equipment-photo {
+  display: block;
+  width: 100%;
+  max-height: 220px;
+  object-fit: contain;
+  margin-block: 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  background: var(--surface-subtle);
+}
+.native-equipment-list .native-equipment-attachments ul {
+  margin: 6px 0;
+  padding-inline-start: 18px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .native-equipment-list .native-equipment-description {
+    padding-inline: 6px;
+  }
+  .native-equipment-list .native-equipment-select {
+    padding-inline: 6px;
+  }
+}

@@ -1,0 +1,162 @@
+/* One stable interaction treatment for owned controls in both themes.
+   Inset indicators retain keyboard focus without outlining the control block. */
+:root {
+  --interaction-accent: #356c86;
+  --interaction-tint: color-mix(
+    in srgb,
+    var(--interaction-accent) 12%,
+    var(--surface-card)
+  );
+  --interaction-duration: 160ms;
+}
+:root[data-theme="dark"] {
+  --interaction-accent: #9dcfe0;
+}
+:root[data-a11y-contrast="true"] {
+  --interaction-accent: #fff;
+}
+
+html :is(button, a, input, select, textarea, summary, [tabindex]),
+html
+  :is(
+    .language-selector,
+    .discovery-search,
+    .spaces-navigator-search,
+    .enquiry-management-search
+  ) {
+  transition:
+    background-color var(--interaction-duration) ease,
+    border-color var(--interaction-duration) ease,
+    color var(--interaction-duration) ease,
+    box-shadow var(--interaction-duration) ease;
+}
+html
+  :is(
+    button,
+    a,
+    input,
+    select,
+    textarea,
+    summary,
+    [tabindex]
+  ):focus-visible:where(:not(svg):not(svg *)),
+html
+  button:is([aria-pressed="true"], [aria-selected="true"], [data-state="on"]) {
+  outline: none !important;
+  outline-offset: 0 !important;
+  box-shadow: inset 0 -3px 0
+    var(--interaction-indicator, var(--interaction-accent)) !important;
+}
+html
+  :is(button, a, input, select, textarea, summary):focus-visible:not(
+    .primary
+  ):not(.equipment-map-marker),
+html
+  button:is(
+    [aria-pressed="true"],
+    [aria-selected="true"],
+    [data-state="on"]
+  ):not(.equipment-map-marker) {
+  background-color: var(--interaction-tint) !important;
+  color: var(--text-primary) !important;
+}
+html
+  :is(button, input, select, textarea):focus-visible:not([aria-invalid="true"]),
+html
+  button:is(
+    [aria-pressed="true"],
+    [aria-selected="true"],
+    [data-state="on"]
+  ):not(.equipment-map-marker) {
+  border-color: var(--border-subtle) !important;
+}
+html :is(.primary, .equipment-map-marker) {
+  --interaction-indicator: currentColor;
+}
+
+/* Composite inputs get one indicator on their complete surface. */
+html
+  :is(
+    .language-selector,
+    .discovery-search,
+    .spaces-navigator-search,
+    .enquiry-management-search
+  ):focus-within {
+  outline: none !important;
+  border-color: var(--border-subtle) !important;
+  background-color: var(--interaction-tint) !important;
+  box-shadow: inset 0 -3px 0 var(--interaction-accent) !important;
+}
+html
+  :is(
+    .language-selector,
+    .discovery-search,
+    .spaces-navigator-search,
+    .enquiry-management-search
+  ):focus-within
+  :is(input, select) {
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  border-color: transparent !important;
+}
+html :is(.space-card.is-selected, .spaces-navigator-list li.selected) {
+  outline: none !important;
+  border-color: var(--border-subtle) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --interaction-duration: 0ms;
+  }
+}
+@media (forced-colors: active) {
+  html
+    :is(button, a, input, select, textarea, summary, [tabindex]):focus-visible {
+    outline: none !important;
+    border-block-end: 3px solid Highlight !important;
+  }
+}
+/* Hover uses the same surface transition, without shifting controls. */
+html :is(.button, .company-list-item, .assistant-launcher):is(:hover, :active) {
+  transform: none;
+  filter: none;
+}
+/* Paint above native input chrome so composite indicators stay continuous. */
+html
+  :is(
+    .language-selector,
+    .discovery-search,
+    .spaces-navigator-search,
+    .enquiry-management-search
+  ) {
+  position: relative;
+}
+html
+  :is(
+    .language-selector,
+    .discovery-search,
+    .spaces-navigator-search,
+    .enquiry-management-search
+  )::after {
+  content: "";
+  position: absolute;
+  inset-inline: 3px;
+  bottom: 0;
+  z-index: 1;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--interaction-accent);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--interaction-duration) ease;
+}
+html
+  :is(
+    .language-selector,
+    .discovery-search,
+    .spaces-navigator-search,
+    .enquiry-management-search
+  ):focus-within::after {
+  opacity: 1;
+}

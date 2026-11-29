@@ -1,0 +1,357 @@
+{
+  "date": "2026-11-20",
+  "modelId": "msie3zFeryv",
+  "sourceEdited": false,
+  "blackSceneReproduced": false,
+  "causeEstablished": false,
+  "qualification": "Read-only fresh normal-browser diagnosis; snapshots and official public192x108 Renderer readbacks establish these observed scenes rendered. This does not establish the intermittent incident cause, certify physical devices, or guarantee every browser compositor. Prior black-image evidence remains valid.",
+  "runs": [
+    {
+      "name": "chrome158_desktop",
+      "report": "/tmp/connectlabs-l2-black-current-chrome/results.json",
+      "complete": true,
+      "browser": "158.0.8127.18",
+      "arrivalElapsedMs": 1081,
+      "backendWrites": 0,
+      "pageErrors": [],
+      "httpErrors": [],
+      "providerImageResponses": {
+        "total": 225,
+        "statuses": {
+          "200": 225
+        },
+        "hosts": {
+          "cdn-2.matterport.com": 219,
+          "static.matterport.com": 6
+        }
+      },
+      "publicPixelReadback": null,
+      "target": {
+        "roomId": "6e8a2340-b2c8-4893-b0e6-bc7df6435198",
+        "label": "L-2",
+        "sweepId": "6nprfa8es6nyapdqntd334tqb",
+        "position": {
+          "x": -12.728407859802246,
+          "y": 1.0805978775024414,
+          "z": -0.4136912524700165
+        },
+        "heading": {
+          "x": 4.45994372470337,
+          "y": -178.968217519695
+        }
+      },
+      "sameIframe": true,
+      "humanVerification": false,
+      "states": [
+        {
+          "label": "initial-sdk-ready",
+          "screenshot": "/tmp/connectlabs-l2-black-current-chrome/desktop-initial-sdk-ready.png",
+          "visibleApplicationCovers": 1
+        },
+        {
+          "label": "before-l2",
+          "screenshot": "/tmp/connectlabs-l2-black-current-chrome/desktop-before-l2.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-arrival",
+          "screenshot": "/tmp/connectlabs-l2-black-current-chrome/desktop-l2-arrival.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-after5s",
+          "screenshot": "/tmp/connectlabs-l2-black-current-chrome/desktop-l2-after5s.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-after10s",
+          "screenshot": "/tmp/connectlabs-l2-black-current-chrome/desktop-l2-after10s.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "2d-before-return",
+          "screenshot": "/tmp/connectlabs-l2-black-current-chrome/desktop-2d-before-return.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "after-2d-to-3d",
+          "screenshot": "/tmp/connectlabs-l2-black-current-chrome/desktop-after-2d-to-3d.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "after-2d-to-3d-5s",
+          "screenshot": "/tmp/connectlabs-l2-black-current-chrome/desktop-after-2d-to-3d-5s.png",
+          "visibleApplicationCovers": 0
+        }
+      ]
+    },
+    {
+      "name": "chrome158_mobile",
+      "report": "/tmp/connectlabs-l2-black-mobile-readback/results.json",
+      "complete": true,
+      "browser": "158.0.8127.18",
+      "arrivalElapsedMs": 1405,
+      "backendWrites": 0,
+      "pageErrors": [],
+      "httpErrors": [],
+      "providerImageResponses": {
+        "total": 106,
+        "statuses": {
+          "200": 106
+        },
+        "hosts": {
+          "static.matterport.com": 5,
+          "cdn-2.matterport.com": 101
+        }
+      },
+      "publicPixelReadback": {
+        "status": "available",
+        "width": 192,
+        "height": 108,
+        "meanLuminance": 192.20435537231648,
+        "standardDeviation": 26.548150722400003,
+        "opaqueFraction": 1,
+        "pixelCount": 20736,
+        "conservativeBlank": false
+      },
+      "target": {
+        "roomId": "6e8a2340-b2c8-4893-b0e6-bc7df6435198",
+        "label": "L-2",
+        "sweepId": "6nprfa8es6nyapdqntd334tqb",
+        "position": {
+          "x": -12.728407859802246,
+          "y": 1.0805978775024414,
+          "z": -0.4136912524700165
+        },
+        "heading": {
+          "x": 4.45994372470337,
+          "y": -178.968217519695
+        }
+      },
+      "sameIframe": true,
+      "humanVerification": false,
+      "states": [
+        {
+          "label": "initial-sdk-ready",
+          "screenshot": "/tmp/connectlabs-l2-black-mobile-readback/mobile-initial-sdk-ready.png",
+          "visibleApplicationCovers": 1
+        },
+        {
+          "label": "before-l2",
+          "screenshot": "/tmp/connectlabs-l2-black-mobile-readback/mobile-before-l2.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-arrival",
+          "screenshot": "/tmp/connectlabs-l2-black-mobile-readback/mobile-l2-arrival.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-after5s",
+          "screenshot": "/tmp/connectlabs-l2-black-mobile-readback/mobile-l2-after5s.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-after10s",
+          "screenshot": "/tmp/connectlabs-l2-black-mobile-readback/mobile-l2-after10s.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "2d-before-return",
+          "screenshot": "/tmp/connectlabs-l2-black-mobile-readback/mobile-2d-before-return.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "after-2d-to-3d",
+          "screenshot": "/tmp/connectlabs-l2-black-mobile-readback/mobile-after-2d-to-3d.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "after-2d-to-3d-5s",
+          "screenshot": "/tmp/connectlabs-l2-black-mobile-readback/mobile-after-2d-to-3d-5s.png",
+          "visibleApplicationCovers": 0
+        }
+      ]
+    },
+    {
+      "name": "chrome124_desktop",
+      "report": "/tmp/connectlabs-l2-black-installed-chrome/results.json",
+      "complete": true,
+      "browser": "124.0.6367.119",
+      "arrivalElapsedMs": 1169,
+      "backendWrites": 0,
+      "pageErrors": [],
+      "httpErrors": [],
+      "providerImageResponses": {
+        "total": 202,
+        "statuses": {
+          "200": 202
+        },
+        "hosts": {
+          "static.matterport.com": 6,
+          "cdn-2.matterport.com": 196
+        }
+      },
+      "publicPixelReadback": {
+        "status": "available",
+        "width": 192,
+        "height": 108,
+        "meanLuminance": 174.17261638696067,
+        "standardDeviation": 56.77164038501098,
+        "opaqueFraction": 1,
+        "pixelCount": 20736,
+        "conservativeBlank": false
+      },
+      "target": {
+        "roomId": "6e8a2340-b2c8-4893-b0e6-bc7df6435198",
+        "label": "L-2",
+        "sweepId": "6nprfa8es6nyapdqntd334tqb",
+        "position": {
+          "x": -12.728407859802246,
+          "y": 1.0805978775024414,
+          "z": -0.4136912524700165
+        },
+        "heading": {
+          "x": 4.45994372470337,
+          "y": -178.968217519695
+        }
+      },
+      "sameIframe": true,
+      "humanVerification": false,
+      "states": [
+        {
+          "label": "initial-sdk-ready",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/desktop-initial-sdk-ready.png",
+          "visibleApplicationCovers": 1
+        },
+        {
+          "label": "before-l2",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/desktop-before-l2.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-arrival",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/desktop-l2-arrival.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-after5s",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/desktop-l2-after5s.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-after10s",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/desktop-l2-after10s.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "2d-before-return",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/desktop-2d-before-return.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "after-2d-to-3d",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/desktop-after-2d-to-3d.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "after-2d-to-3d-5s",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/desktop-after-2d-to-3d-5s.png",
+          "visibleApplicationCovers": 0
+        }
+      ]
+    },
+    {
+      "name": "chrome124_mobile",
+      "report": "/tmp/connectlabs-l2-black-installed-chrome/results.json",
+      "complete": true,
+      "browser": "124.0.6367.119",
+      "arrivalElapsedMs": 1117,
+      "backendWrites": 0,
+      "pageErrors": [],
+      "httpErrors": [],
+      "providerImageResponses": {
+        "total": 185,
+        "statuses": {
+          "200": 185
+        },
+        "hosts": {
+          "static.matterport.com": 5,
+          "cdn-2.matterport.com": 180
+        }
+      },
+      "publicPixelReadback": {
+        "status": "available",
+        "width": 192,
+        "height": 108,
+        "meanLuminance": 192.17842959107105,
+        "standardDeviation": 26.503000287999683,
+        "opaqueFraction": 1,
+        "pixelCount": 20736,
+        "conservativeBlank": false
+      },
+      "target": {
+        "roomId": "6e8a2340-b2c8-4893-b0e6-bc7df6435198",
+        "label": "L-2",
+        "sweepId": "6nprfa8es6nyapdqntd334tqb",
+        "position": {
+          "x": -12.728407859802246,
+          "y": 1.0805978775024414,
+          "z": -0.4136912524700165
+        },
+        "heading": {
+          "x": 4.45994372470337,
+          "y": -178.968217519695
+        }
+      },
+      "sameIframe": true,
+      "humanVerification": false,
+      "states": [
+        {
+          "label": "initial-sdk-ready",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/mobile-initial-sdk-ready.png",
+          "visibleApplicationCovers": 1
+        },
+        {
+          "label": "before-l2",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/mobile-before-l2.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-arrival",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/mobile-l2-arrival.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-after5s",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/mobile-l2-after5s.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "l2-after10s",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/mobile-l2-after10s.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "2d-before-return",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/mobile-2d-before-return.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "after-2d-to-3d",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/mobile-after-2d-to-3d.png",
+          "visibleApplicationCovers": 0
+        },
+        {
+          "label": "after-2d-to-3d-5s",
+          "screenshot": "/tmp/connectlabs-l2-black-installed-chrome/mobile-after-2d-to-3d-5s.png",
+          "visibleApplicationCovers": 0
+        }
+      ]
+    }
+  ],
+  "preservedPartialReports": [
+    "/tmp/connectlabs-l2-black-incident/results.json",
+    "/tmp/connectlabs-l2-black-current-chrome/results.json"
+  ]
+}

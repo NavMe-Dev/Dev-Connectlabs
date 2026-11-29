@@ -1,0 +1,239 @@
+{
+  "build": "e4d5b52de81ff0ffd5378489c297023a1806fbe3",
+  "unit_tests_passed": 511,
+  "browser_checks": [
+    {
+      "file": "cinematic-arrival.spec.ts",
+      "title": "CL-060 Pause Animation freezes the globe without jumping to the street map",
+      "status": "expected"
+    },
+    {
+      "file": "equipment-management.spec.ts",
+      "title": "public equipment details expand only on request at 1440x900",
+      "status": "expected"
+    },
+    {
+      "file": "equipment-management.spec.ts",
+      "title": "public equipment details expand only on request at 390x844",
+      "status": "expected"
+    },
+    {
+      "file": "equipment-management.spec.ts",
+      "title": "public equipment details expand only on request at 844x330",
+      "status": "expected"
+    },
+    {
+      "file": "equipment-management.spec.ts",
+      "title": "public equipment cards use approved data and omit private equipment fields",
+      "status": "expected"
+    },
+    {
+      "file": "equipment-management.spec.ts",
+      "title": "approved app equipment details remain available when the SDK is connecting",
+      "status": "expected"
+    },
+    {
+      "file": "equipment-management.spec.ts",
+      "title": "approved app equipment details remain available when the SDK is unavailable",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "anonymous Matterport and 2D FloorPlan flow at 390px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "anonymous Matterport and 2D FloorPlan flow at 700px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "anonymous Matterport and 2D FloorPlan flow at 1440px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "selected space card shows complete scoped details and clears on exit at 390px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "selected space card shows complete scoped details and clears on exit at 768px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "selected space card shows complete scoped details and clears on exit at 1440px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "selected space card shows complete scoped details and clears on exit at 2560px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "Take Me There retains room labels and explorable details from 2D at 390px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "Take Me There retains room labels and explorable details from 3D at 390px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "Take Me There retains room labels and explorable details from 2D at 1440px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "Take Me There retains room labels and explorable details from 3D at 1440px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "selection and Take Me There keep 2D and 3D steady at 390px light",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "selection and Take Me There keep 2D and 3D steady at 1440px light",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "selection and Take Me There keep 2D and 3D steady at 390px dark",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "selection and Take Me There keep 2D and 3D steady at 1440px dark",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "public discovery shows every filter and amenities at 1440px light",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "public discovery shows every filter and amenities at 390px light",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "public discovery shows every filter and amenities at 390px dark",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "CL-039/053 double-click enters the selected room and reciprocal zoom returns to Fit Plan",
+      "status": "expected"
+    },
+    {
+      "file": "kiosk-mode.spec.ts",
+      "title": "kiosk mode is optional and normal visits retain Admin, standard menus and state",
+      "status": "expected"
+    },
+    {
+      "file": "kiosk-mode.spec.ts",
+      "title": "explicit kiosk hides Admin and scopes browser menu suppression to the experience",
+      "status": "expected"
+    },
+    {
+      "file": "kiosk-mode.spec.ts",
+      "title": "three idle minutes restart the kiosk and clear panels, search selectors and enquiry drafts",
+      "status": "expected"
+    },
+    {
+      "file": "kiosk-mode.spec.ts",
+      "title": "observed iframe navigation keeps a long visit active while unchanged poses cannot extend it",
+      "status": "expected"
+    },
+    {
+      "file": "kiosk-mode.spec.ts",
+      "title": "an expired background kiosk clears immediately when made visible",
+      "status": "expected"
+    },
+    {
+      "file": "kiosk-mode.spec.ts",
+      "title": "the kiosk logo restarts the public visit without dropping kiosk restrictions",
+      "status": "expected"
+    },
+    {
+      "file": "kiosk-mode.spec.ts",
+      "title": "an explicitly kiosk-scoped editor URL returns to the public kiosk",
+      "status": "expected"
+    },
+    {
+      "file": "kiosk-mode.spec.ts",
+      "title": "CL-006/007/013/020/044 dedicated kiosk entry enables scoped controls and blocks external navigation",
+      "status": "expected"
+    },
+    {
+      "file": "poi-sharing.spec.ts",
+      "title": "clipboard denial falls back to copying without opening a dialog",
+      "status": "expected"
+    },
+    {
+      "file": "poi-sharing.spec.ts",
+      "title": "CL-042 sharing gives visible feedback and a readable fallback if clipboard access fails",
+      "status": "expected"
+    },
+    {
+      "file": "tracker-regression.spec.ts",
+      "title": "TC-032 Back and Forward recover responsive 2D and 3D controls at 390px",
+      "status": "expected"
+    },
+    {
+      "file": "tracker-regression.spec.ts",
+      "title": "TC-036 2D labels and accessible room names survive multiple zoom levels at 390px",
+      "status": "expected"
+    },
+    {
+      "file": "tracker-regression.spec.ts",
+      "title": "TC-032 Back and Forward recover responsive 2D and 3D controls at 1440px",
+      "status": "expected"
+    },
+    {
+      "file": "tracker-regression.spec.ts",
+      "title": "TC-036 2D labels and accessible room names survive multiple zoom levels at 1440px",
+      "status": "expected"
+    },
+    {
+      "file": "tracker-regression.spec.ts",
+      "title": "TC-050/051 tour remains usable in the effective CSS viewport for 150% desktop zoom",
+      "status": "expected"
+    },
+    {
+      "file": "tracker-regression.spec.ts",
+      "title": "TC-050/051 tour remains usable in the effective CSS viewport for 175% desktop zoom",
+      "status": "expected"
+    },
+    {
+      "file": "tracker-regression.spec.ts",
+      "title": "TC-050/051 tour remains usable in the effective CSS viewport for 250% desktop zoom",
+      "status": "expected"
+    },
+    {
+      "file": "tracker-regression.spec.ts",
+      "title": "TC-050/051 tour remains usable in the effective CSS viewport for 300% desktop zoom",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "CL-058 narrow search keeps view switches visible at 640px",
+      "status": "expected"
+    },
+    {
+      "file": "experience.spec.ts",
+      "title": "CL-058 narrow search keeps view switches visible at 660px",
+      "status": "expected"
+    }
+  ],
+  "browser_counts": {
+    "expected": 46
+  }
+}

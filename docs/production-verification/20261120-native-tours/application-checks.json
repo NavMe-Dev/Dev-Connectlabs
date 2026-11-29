@@ -1,0 +1,41 @@
+{
+  "scope": "Application behavior with SDK fixtures; native provider visuals require separate checks.",
+  "unit": {
+    "filesPassed": 49,
+    "testsPassed": 395,
+    "failed": 0,
+    "command": "npm test"
+  },
+  "build": {
+    "result": "passed",
+    "command": "npm run build"
+  },
+  "browser": {
+    "preview": {
+      "distinctCasesPassed": 40,
+      "fullRunPassed": 39,
+      "fullRunFailed": 1,
+      "targetedRetryPassed": 1,
+      "initialFailure": "Delayed equipment test emitted a pose without the native requested heading and replaced the sweep graph with one point. Fixture now preserves the full SDK collection, and the test resolves the requested destination heading."
+    },
+    "legacy": {
+      "fullRunPassed": 18,
+      "failed": 0,
+      "newCases": [
+        "Pause prevents subsequent native route legs and Resume finishes target before dwell",
+        "Stop invalidates later route legs; a new Start completes target",
+        "Hidden tab pauses an unfinished route; Resume confirms arrival"
+      ]
+    }
+  },
+  "behavior": [
+    "No guided per-stop auto-rotation",
+    "Native FLY follows enabled neighbor points",
+    "Disconnected route uses one provider fade",
+    "Guided travel has no app photograph cover",
+    "18-second minimum default stop, more time for long descriptions",
+    "Arrival-verified dwell, pause/resume and reduced motion",
+    "Retained iframe and read-only publication boundaries"
+  ],
+  "physicalPhoneTested": false
+}

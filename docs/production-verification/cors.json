@@ -1,0 +1,56 @@
+[
+  {
+    "function": "submit-enquiry",
+    "origin": "https://connectlabs.navme.space",
+    "status": 204,
+    "allowOrigin": "https://connectlabs.navme.space"
+  },
+  {
+    "function": "submit-enquiry",
+    "origin": "http://localhost:5173",
+    "status": 204,
+    "allowOrigin": "http://localhost:5173"
+  },
+  {
+    "function": "submit-enquiry",
+    "origin": "https://unapproved-origin.example",
+    "status": 403,
+    "allowOrigin": null
+  },
+  {
+    "function": "ask-craig-email",
+    "origin": "https://connectlabs.navme.space",
+    "status": 204,
+    "allowOrigin": "https://connectlabs.navme.space"
+  },
+  {
+    "function": "ask-craig-email",
+    "origin": "http://localhost:5173",
+    "status": 204,
+    "allowOrigin": "http://localhost:5173"
+  },
+  {
+    "function": "ask-craig-email",
+    "origin": "https://unapproved-origin.example",
+    "status": 403,
+    "allowOrigin": null
+  },
+  {
+    "function": "space-assistant",
+    "origin": "https://connectlabs.navme.space",
+    "status": 204,
+    "allowOrigin": "https://connectlabs.navme.space"
+  },
+  {
+    "function": "space-assistant",
+    "origin": "http://localhost:5173",
+    "status": 204,
+    "allowOrigin": "http://localhost:5173"
+  },
+  {
+    "function": "space-assistant",
+    "origin": "https://unapproved-origin.example",
+    "status": 204,
+    "allowOrigin": "null"
+  }
+]

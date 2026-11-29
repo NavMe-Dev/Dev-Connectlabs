@@ -1,0 +1,648 @@
+{
+  "date": "2026-11-20T09:31:34.022Z",
+  "origin": "https://connectlabs.navme.space",
+  "expectedCommit": "20d58015e01446f1ab6519aef1d0d07333a1e534",
+  "sourceCommit": "20d58015e01446f1ab6519aef1d0d07333a1e534",
+  "qualification": "One normal Chrome process; fresh anonymous desktop/mobile contexts; existing app SDK subscriptions only. Emulated mobile is not physical-device or source-texture certification.",
+  "profiles": [
+    {
+      "name": "desktop",
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1,
+      "physicalDevice": false,
+      "scenes": [
+        {
+          "kind": "room",
+          "id": "93ca75ef-4a8b-4a99-874b-a4bc1c6cda8f",
+          "label": "L-30",
+          "targetSweep": "wpngty2753rzs4mcpgw78t6cd",
+          "expectedHeading": {
+            "x": 2.27014931324905,
+            "y": -89.9236128419637
+          },
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12159162014722824,
+              "y": 1.053441047668457,
+              "z": -7.736940860748291
+            },
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.92361284196369
+            },
+            "projection": [
+              0.7330642938613892, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 1920,
+              "height": 1080,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 1920,
+              "height": 1080,
+              "cssWidth": 1920,
+              "cssHeight": 1080,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12159162014722824,
+              "y": 1.053441047668457,
+              "z": -7.736940860748291
+            },
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.92361284196369
+            },
+            "projection": [
+              0.7330642938613892, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 1920,
+              "height": 1080,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 1920,
+              "height": 1080,
+              "cssWidth": 1920,
+              "cssHeight": 1080,
+              "visible": true
+            }
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true,
+          "behaviorPassed": true,
+          "visualReview": "persistent-localized-blur"
+        },
+        {
+          "kind": "equipment",
+          "id": "d5ec7407-dc5d-4fcd-b497-a8aea11ba56b",
+          "label": "Bambu 3D Printer",
+          "targetSweep": "m5arrkr6ut51isyw8k0pxz6cd",
+          "expectedHeading": {
+            "x": 9.798318605397721,
+            "y": -54.97044768094808
+          },
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.829408645629883,
+              "y": 1.083944320678711,
+              "z": 4.304071426391602
+            },
+            "rotation": {
+              "x": 9.798318605397721,
+              "y": -54.97044768094808
+            },
+            "projection": [
+              0.7330642938613892, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 1920,
+              "height": 1080,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 1920,
+              "height": 1080,
+              "cssWidth": 1920,
+              "cssHeight": 1080,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.829408645629883,
+              "y": 1.083944320678711,
+              "z": 4.304071426391602
+            },
+            "rotation": {
+              "x": 9.798318605397721,
+              "y": -54.97044768094808
+            },
+            "projection": [
+              0.7330642938613892, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 1920,
+              "height": 1080,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 1920,
+              "height": 1080,
+              "cssWidth": 1920,
+              "cssHeight": 1080,
+              "visible": true
+            }
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true,
+          "behaviorPassed": true,
+          "visualReview": "rendered-detailed"
+        },
+        {
+          "kind": "tour",
+          "id": "d050cc98-1b17-4738-9f53-08d8142aad63",
+          "label": "C-1",
+          "targetSweep": "z72m7umi199i9ucc5xxkyb2td",
+          "expectedHeading": {
+            "x": 0.202912252211284,
+            "y": -43.8441617051903
+          },
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            },
+            "projection": [
+              0.7330642938613892, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 1920,
+              "height": 1080,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 1920,
+              "height": 1080,
+              "cssWidth": 1920,
+              "cssHeight": 1080,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            },
+            "projection": [
+              0.7330642938613892, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 1920,
+              "height": 1080,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 1920,
+              "height": 1080,
+              "cssWidth": 1920,
+              "cssHeight": 1080,
+              "visible": true
+            }
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true,
+          "behaviorPassed": true,
+          "visualReview": "rendered-detailed"
+        }
+      ],
+      "mutations": [],
+      "providerFailures": [
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/39579d3912de42b2b96f884615bc565f/512_face0_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/39579d3912de42b2b96f884615bc565f/512_face1_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "complete": true,
+      "sourceCounts": {
+        "rooms": 74,
+        "viewpoints": 52,
+        "equipment": 22
+      },
+      "modelId": "msie3zFeryv",
+      "enabledSweeps": 219,
+      "behaviorComplete": true,
+      "visualQualification": "qualified-source-blur"
+    },
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 844,
+      "dpr": 3,
+      "physicalDevice": false,
+      "scenes": [
+        {
+          "kind": "room",
+          "id": "93ca75ef-4a8b-4a99-874b-a4bc1c6cda8f",
+          "label": "L-30",
+          "targetSweep": "wpngty2753rzs4mcpgw78t6cd",
+          "expectedHeading": {
+            "x": 2.27014931324905,
+            "y": -89.9236128419637
+          },
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12159162014722824,
+              "y": 1.053441047668457,
+              "z": -7.736940860748291
+            },
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.92361284196369
+            },
+            "projection": [
+              2.8203134536743164, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "wpngty2753rzs4mcpgw78t6cd",
+            "position": {
+              "x": 0.12159162014722824,
+              "y": 1.053441047668457,
+              "z": -7.736940860748291
+            },
+            "rotation": {
+              "x": 2.27014931324905,
+              "y": -89.92361284196369
+            },
+            "projection": [
+              2.8203134536743164, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true,
+          "behaviorPassed": true,
+          "visualReview": "blank-checker"
+        },
+        {
+          "kind": "equipment",
+          "id": "d5ec7407-dc5d-4fcd-b497-a8aea11ba56b",
+          "label": "Bambu 3D Printer",
+          "targetSweep": "m5arrkr6ut51isyw8k0pxz6cd",
+          "expectedHeading": {
+            "x": 9.798318605397721,
+            "y": -54.97044768094808
+          },
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.829408645629883,
+              "y": 1.083944320678711,
+              "z": 4.304071426391602
+            },
+            "rotation": {
+              "x": 9.798318605397721,
+              "y": -54.97044768094808
+            },
+            "projection": [
+              2.8203134536743164, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.829408645629883,
+              "y": 1.083944320678711,
+              "z": 4.304071426391602
+            },
+            "rotation": {
+              "x": 9.798318605397721,
+              "y": -54.97044768094808
+            },
+            "projection": [
+              2.8203134536743164, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true,
+          "behaviorPassed": true,
+          "visualReview": "blank-checker"
+        },
+        {
+          "kind": "tour",
+          "id": "d050cc98-1b17-4738-9f53-08d8142aad63",
+          "label": "C-1",
+          "targetSweep": "z72m7umi199i9ucc5xxkyb2td",
+          "expectedHeading": {
+            "x": 0.202912252211284,
+            "y": -43.8441617051903
+          },
+          "before": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            },
+            "projection": [
+              2.8203134536743164, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeBefore": true,
+          "visibleApplicationCovers": 0,
+          "surface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "after": {
+            "mode": "mode.inside",
+            "sweep": "z72m7umi199i9ucc5xxkyb2td",
+            "position": {
+              "x": -30.237768173217773,
+              "y": 1.052925944328308,
+              "z": -14.178333282470703
+            },
+            "rotation": {
+              "x": 0.202912252211284,
+              "y": -43.8441617051903
+            },
+            "projection": [
+              2.8203134536743164, 0, 0, 0, 0, 1.3032253980636597, 0, 0, 0, 0,
+              -1.0000666379928589, -0.2000066637992859, 0, 0, -1, 0
+            ]
+          },
+          "sameIframeAfter": true,
+          "trace": [],
+          "afterSurface": {
+            "viewport": {
+              "width": 390,
+              "height": 844,
+              "dpr": 1
+            },
+            "canvas": {
+              "index": 0,
+              "width": 390,
+              "height": 844,
+              "cssWidth": 390,
+              "cssHeight": 844,
+              "visible": true
+            }
+          },
+          "maxPositionDrift": 0,
+          "maxYawDrift": 0,
+          "cumulativeYaw": 0,
+          "sameSweep": true,
+          "projectionObserved": true,
+          "maxProjectionDrift": 0,
+          "passed": true,
+          "behaviorPassed": true,
+          "visualReview": "blank-checker"
+        }
+      ],
+      "mutations": [],
+      "providerFailures": [
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/67589589522f41fd8d6b96bbca9dcc53/512_face0_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/67589589522f41fd8d6b96bbca9dcc53/512_face1_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/67589589522f41fd8d6b96bbca9dcc53/512_face2_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c137ddcc97524063a1e29405d2be68c1/512_face3_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c137ddcc97524063a1e29405d2be68c1/512_face5_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/98883e2381ce40ceb982ef3c0c5a8f6b/1k_face3_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/mesh_tiles/~/0/lod0_000.ktx2",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/98883e2381ce40ceb982ef3c0c5a8f6b/512_face0_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/98883e2381ce40ceb982ef3c0c5a8f6b/512_face1_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/98883e2381ce40ceb982ef3c0c5a8f6b/512_face2_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/mesh_tiles/~/0/lod0_000.ktx2",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/4a21805a53614ed6ba8dc55ab3f16c90/512_face2_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/4a21805a53614ed6ba8dc55ab3f16c90/512_face3_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/4a21805a53614ed6ba8dc55ab3f16c90/512_face4_0_0.jpg",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "complete": true,
+      "sourceCounts": {
+        "rooms": 74,
+        "viewpoints": 52,
+        "equipment": 22
+      },
+      "modelId": "msie3zFeryv",
+      "enabledSweeps": 219,
+      "behaviorComplete": true,
+      "visualQualification": "failed-emulated-rendering"
+    }
+  ],
+  "complete": false,
+  "browser": "124.0.6367.119",
+  "behaviorComplete": true,
+  "screenshotQualification": "App and iframe-region screenshots are browser-composited captures with application overlays. They are not independent raw Renderer readbacks.",
+  "renderedSurfaceReview": {
+    "desktop": "Equipment and C-1 conference-room panoramas are rendered and detailed. L-30 contains a persistent localized feathered blur at arrival and after10s; the cause is unverified.",
+    "mobile": "All three emulated-mobile panoramas show a dark/checker surface despite valid SDK pose and stable camera. Visual qualification failed; a separate authorized rendering diagnostic is in progress.",
+    "physicalDevice": "Not tested."
+  }
+}

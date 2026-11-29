@@ -1,0 +1,246 @@
+[
+  {
+    "file": "favicon.ico",
+    "match": true
+  },
+  {
+    "file": "index.html",
+    "match": true
+  },
+  {
+    "file": "404.html",
+    "match": true
+  },
+  {
+    "file": "connectlabs-logo.webp",
+    "match": true
+  },
+  {
+    "file": "favicon.svg",
+    "match": true
+  },
+  {
+    "file": "experience/index.html",
+    "match": true
+  },
+  {
+    "file": "publishing/index.html",
+    "match": true
+  },
+  {
+    "file": "settings/index.html",
+    "match": true
+  },
+  {
+    "file": "buildings/index.html",
+    "match": true
+  },
+  {
+    "file": "blueprints/pearl-l7.webp",
+    "match": true
+  },
+  {
+    "file": "scans/index.html",
+    "match": true
+  },
+  {
+    "file": "spaces/index.html",
+    "match": true
+  },
+  {
+    "file": "admin/index.html",
+    "match": true
+  },
+  {
+    "file": "cinematic/ATTRIBUTION.md",
+    "match": true
+  },
+  {
+    "file": "cinematic/earth.jpg",
+    "match": true
+  },
+  {
+    "file": "floors/index.html",
+    "match": true
+  },
+  {
+    "file": "overview/index.html",
+    "match": true
+  },
+  {
+    "file": "assets/occupancy-DDzcdPxS.js",
+    "match": true
+  },
+  {
+    "file": "assets/i18n-ClbU-7lR.js",
+    "match": true
+  },
+  {
+    "file": "assets/viewer-viewport-Bj3qCAIO.js",
+    "match": true
+  },
+  {
+    "file": "assets/PublicExperience-n8GB_0b-.js",
+    "match": true
+  },
+  {
+    "file": "assets/OccupancyFilterFooter-2Xe-uAG_.js",
+    "match": true
+  },
+  {
+    "file": "assets/supabase-CE3ipEC1.js",
+    "match": true
+  },
+  {
+    "file": "assets/index-CC1SSeyQ.css",
+    "match": true
+  },
+  {
+    "file": "assets/SpaceAssistant-D69Az504.js",
+    "match": true
+  },
+  {
+    "file": "assets/CinematicArrival-DfNHJ8mj.js",
+    "match": true
+  },
+  {
+    "file": "assets/data-C35hhdsr.js",
+    "match": true
+  },
+  {
+    "file": "assets/rolldown-runtime-XKyaHtl9.js",
+    "match": true
+  },
+  {
+    "file": "assets/x-CK-FzwSi.js",
+    "match": true
+  },
+  {
+    "file": "assets/ViewerPlatformBrand-BIAgCpnP.js",
+    "match": true
+  },
+  {
+    "file": "assets/PublicFloorplan-Clk-aa54.js",
+    "match": true
+  },
+  {
+    "file": "assets/send-DNG9qxmn.js",
+    "match": true
+  },
+  {
+    "file": "assets/building_exterior-V8ZzXP7R.glb",
+    "match": true
+  },
+  {
+    "file": "assets/PublicExperience-DGbwprAQ.css",
+    "match": true
+  },
+  {
+    "file": "assets/ViewerPlatformBrand-DcVmGOeY.css",
+    "match": true
+  },
+  {
+    "file": "assets/OccupancyFilterFooter-BnbJyheC.css",
+    "match": true
+  },
+  {
+    "file": "assets/OrbitControls-DVf70a7w.js",
+    "match": true
+  },
+  {
+    "file": "assets/Connect_Labs_by_Wexford_-_Orange-BQcurG4z.webp",
+    "match": true
+  },
+  {
+    "file": "assets/EarthGlobe-D0d2rlkX.js",
+    "match": true
+  },
+  {
+    "file": "assets/Building3DViewer-DT23T29f.js",
+    "match": true
+  },
+  {
+    "file": "assets/CharlotteFlyover-CGysDXSH.js",
+    "match": true
+  },
+  {
+    "file": "assets/react-C1iE8mnY.js",
+    "match": true
+  },
+  {
+    "file": "assets/building-software-renderer-D_V3VVC3.js",
+    "match": true
+  },
+  {
+    "file": "assets/Publishing-D4Tenrti.js",
+    "match": true
+  },
+  {
+    "file": "assets/MatterportViewer-DvszMFex.css",
+    "match": true
+  },
+  {
+    "file": "assets/experience-CjQNh0iK.js",
+    "match": true
+  },
+  {
+    "file": "assets/GooglePhotorealistic3DMap-DtJ9WBsI.js",
+    "match": true
+  },
+  {
+    "file": "assets/GLTFLoader-Cb5OHE5p.js",
+    "match": true
+  },
+  {
+    "file": "assets/three.module-CeVBJVoU.js",
+    "match": true
+  },
+  {
+    "file": "assets/navme-logo-DsXconl7.png",
+    "match": false
+  },
+  {
+    "file": "assets/CinematicArrival-COpA_vn2.css",
+    "match": true
+  },
+  {
+    "file": "assets/CharlotteFlyover-qvkd0SPb.css",
+    "match": true
+  },
+  {
+    "file": "assets/maximize-BSVDPqpU.js",
+    "match": true
+  },
+  {
+    "file": "assets/index-tl42pUWt.js",
+    "match": true
+  },
+  {
+    "file": "assets/createLucideIcon-Dz4mELdK.js",
+    "match": true
+  },
+  {
+    "file": "assets/MatterportViewer-BtxDodPO.js",
+    "match": true
+  },
+  {
+    "file": "assets/index.esm-B_i9S0Jw.js",
+    "match": true
+  },
+  {
+    "file": "assets/maplibre-gl-worker-CZtFQQIV.mjs",
+    "match": true
+  },
+  {
+    "file": "companies/index.html",
+    "match": true
+  },
+  {
+    "file": "editor/index.html",
+    "match": true
+  },
+  {
+    "file": "auth/recovery/index.html",
+    "match": true
+  }
+]

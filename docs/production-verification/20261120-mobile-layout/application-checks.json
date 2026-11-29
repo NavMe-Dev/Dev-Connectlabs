@@ -1,0 +1,32 @@
+{
+  "scope": "Application layout/browser fixtures; no physical phone or native image-quality certification.",
+  "unitTestsPassed": 395,
+  "unitFilesPassed": 49,
+  "productionBuild": "passed in isolated release checkout",
+  "browser": {
+    "newMobileCasesPassed": 4,
+    "existingBrandingCasesPassed": 10,
+    "distinctCasesPassed": 14,
+    "targetedRuns": true,
+    "cases": [
+      "Portrait to landscape to portrait refit, including844x330 in-app viewport",
+      "Independent visualViewport height and interrupted pointer capture",
+      "Filters/legend separate from canvas with reachable scrollable controls",
+      "Short-landscape Search/tabs/input/room details/back/close and restored plan",
+      "Actual app-owned fullscreen,32px inset pixel coverage,rotation,retained iframe,Escape",
+      "Unavailable Fullscreen API gives notice without page error",
+      "Existing tour branding and loading/error surfaces across viewports"
+    ],
+    "postLoadingHeaderCoverageRecheck": "passed after explicitly waiting for the arrival cover to leave"
+  },
+  "resolvedFindings": [
+    "Geometry assertions now wait for animated refit/header measurements before comparing.",
+    "Mobile-emulated Chrome Escape needed an app-owned native fullscreen fallback.",
+    "Side-column legend and tool geometry must not shrink short-landscape Search as if they were bottom rows."
+  ],
+  "limitations": [
+    "Phone viewport emulation is not a physical-device test.",
+    "Provider content is stubbed only in these local UI regressions.",
+    "An enlarged header inset simulates exposed space, not an emulated OS safe-area value."
+  ]
+}

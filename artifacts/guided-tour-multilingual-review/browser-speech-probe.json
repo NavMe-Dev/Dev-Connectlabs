@@ -1,0 +1,20 @@
+{
+  "status": "PARTIAL",
+  "environment": "Installed Google Chrome, headless Playwright, macOS host voices; real Web Speech API, no speech mock",
+  "method": "Waited for voiceschanged, then submitted one short native SpeechSynthesisUtterance per language and observed onend",
+  "results": [
+    { "language": "en-US", "matchingVoices": 41, "sampleVoice": "Albert", "event": "ENDED" },
+    { "language": "es-ES", "matchingVoices": 18, "sampleVoice": "Eddy (Spanish (Spain))", "event": "ENDED" },
+    { "language": "fr-FR", "matchingVoices": 18, "sampleVoice": "Amélie", "event": "ENDED" },
+    { "language": "ar-SA", "matchingVoices": 1, "sampleVoice": "Majed", "event": "ENDED" },
+    { "language": "zh-CN", "matchingVoices": 18, "sampleVoice": "Eddy (Chinese (China mainland))", "event": "ENDED" },
+    { "language": "ja-JP", "matchingVoices": 9, "sampleVoice": "Eddy (Japanese (Japan))", "event": "ENDED" },
+    { "language": "pt-BR", "matchingVoices": 10, "sampleVoice": "Eddy (Portuguese (Brazil))", "event": "ENDED" }
+  ],
+  "limitations": [
+    "Headless Chrome launches with --mute-audio, so events are not evidence of audible sound or correct pronunciation.",
+    "The probe selected a sample installed voice, not the app's curated female voice for every language.",
+    "Only Majed (male, ar-001) is installed for Arabic on this host; the prepared Arabic variant requests female. The app correctly treats an unavailable matching voice as unavailable.",
+    "Desktop Safari, Microsoft Edge, Android Chrome, and iPhone Safari were not physically tested."
+  ]
+}

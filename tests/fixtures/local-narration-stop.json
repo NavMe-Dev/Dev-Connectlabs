@@ -1,0 +1,136 @@
+{
+  "id": "custom:c3111111-1111-4111-8111-111111111111",
+  "stableId": "custom:c3111111-1111-4111-8111-111111111111",
+  "title": "C-3",
+  "buildingId": "71111111-1111-4111-8111-111111111111",
+  "scanId": "81111111-1111-4111-8111-111111111111",
+  "floorId": "91111111-1111-4111-8111-111111111111",
+  "modelId": "fixture0001",
+  "sweepId": "isolated-fixture-sweep",
+  "sequence": 1,
+  "rotationX": 0,
+  "rotationY": 90,
+  "viewpoint": {
+    "buildingId": "71111111-1111-4111-8111-111111111111",
+    "scanId": "81111111-1111-4111-8111-111111111111",
+    "floorId": "91111111-1111-4111-8111-111111111111",
+    "modelId": "fixture0001",
+    "sweepId": "isolated-fixture-sweep",
+    "positionX": 0,
+    "positionY": 1,
+    "positionZ": 0,
+    "rotationX": 0,
+    "rotationY": 90
+  },
+  "cameraSequence": {
+    "movementType": "panorama",
+    "points": [
+      {
+        "id": "primary",
+        "name": "C-3",
+        "holdMs": 2000,
+        "reviewed": true,
+        "viewpoint": {
+          "buildingId": "71111111-1111-4111-8111-111111111111",
+          "scanId": "81111111-1111-4111-8111-111111111111",
+          "floorId": "91111111-1111-4111-8111-111111111111",
+          "modelId": "fixture0001",
+          "sweepId": "isolated-fixture-sweep",
+          "positionX": 0,
+          "positionY": 1,
+          "positionZ": 0,
+          "rotationX": 0,
+          "rotationY": 90
+        },
+        "transition": "smooth",
+        "rotation": {
+          "enabled": true,
+          "angle": 360,
+          "speed": 12,
+          "direction": 1,
+          "durationMs": 0
+        }
+      }
+    ],
+    "actions": [
+      {
+        "id": "primary:navigate",
+        "type": "navigate",
+        "pointId": "primary",
+        "transition": "smooth"
+      },
+      {
+        "id": "primary:rotate",
+        "type": "rotate",
+        "pointId": "primary",
+        "angle": 360,
+        "speed": 12,
+        "direction": 1,
+        "durationMs": 0
+      },
+      {
+        "id": "primary:hold",
+        "type": "hold",
+        "pointId": "primary",
+        "durationMs": 2000
+      }
+    ]
+  },
+  "source": {
+    "type": "captured_viewpoint",
+    "id": "isolated-c3-fixture"
+  },
+  "tracks": {
+    "en-US": {
+      "title": "C-3",
+      "description": "An isolated test stop.",
+      "narration": "Welcome to the isolated C-3 narration test. This synthetic fixture verifies saved text, generated audio, captions, and administrator review.",
+      "audioDescription": "An isolated test stop.",
+      "captions": [],
+      "cues": [],
+      "durationMs": 0,
+      "storagePath": ""
+    }
+  },
+  "media": {},
+  "locationStatus": "verified",
+  "locationReviewed": true,
+  "sequenceReviewed": true,
+  "presentationType": "room_360",
+  "sequenceReview": {
+    "version": 1,
+    "reviewed": true,
+    "maxPoints": 32,
+    "movementType": "panorama",
+    "subjectCueTimingsRequired": false,
+    "points": [
+      {
+        "id": "primary",
+        "name": "C-3",
+        "holdMs": 2000,
+        "reviewed": true,
+        "viewpoint": {
+          "buildingId": "71111111-1111-4111-8111-111111111111",
+          "scanId": "81111111-1111-4111-8111-111111111111",
+          "floorId": "91111111-1111-4111-8111-111111111111",
+          "modelId": "fixture0001",
+          "sweepId": "isolated-fixture-sweep",
+          "positionX": 0,
+          "positionY": 1,
+          "positionZ": 0,
+          "rotationX": 0,
+          "rotationY": 90
+        },
+        "transition": "smooth",
+        "rotation": {
+          "enabled": true,
+          "angle": 360,
+          "speed": 12,
+          "direction": 1,
+          "durationMs": 0
+        }
+      }
+    ],
+    "actions": []
+  }
+}

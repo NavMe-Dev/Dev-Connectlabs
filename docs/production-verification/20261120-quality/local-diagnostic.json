@@ -1,0 +1,1619 @@
+{
+  "date": "2026-11-20T06:12:05.392Z",
+  "baseUrl": "http://127.0.0.1:5173/",
+  "sourceCommit": "76a9d18c8299caa26b0e347aa92986ce4b867562",
+  "expectedModel": "msie3zFeryv",
+  "interpretation": "Settled camera, pixel dimensions and elapsed time do not certify full-resolution panorama textures.",
+  "requestedQualityOverrides": [],
+  "expectedViewports": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "dpr": 1
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dpr": 3
+    }
+  ],
+  "checks": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "dpr": 1,
+        "physicalDevice": false
+      },
+      "publication": {
+        "status": 200,
+        "models": ["msie3zFeryv"],
+        "rooms": 74
+      },
+      "providerFailures": [],
+      "providerImages": [
+        {
+          "path": "https://cdn-2.matterport.com/apifs/models/msie3zFeryv/images/iAEUB2HRQBV/11.10.2026_19.25.44.jpg",
+          "status": 200,
+          "contentType": "image/webp",
+          "declaredBytes": 138028
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/atlas.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 2440
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 67710
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 53765
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 26016
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 52570
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 53432
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 49699
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8aea859128449898f229f2e75033804/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 25483
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8aea859128449898f229f2e75033804/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43630
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8aea859128449898f229f2e75033804/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 55466
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/scope.svg",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "declaredBytes": null
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/surface_grid_planar_256.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 878
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/vert_arrows.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 1401
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8aea859128449898f229f2e75033804/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 32415
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8aea859128449898f229f2e75033804/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 56272
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8aea859128449898f229f2e75033804/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 50340
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/tagColor.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 3593
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/pinAnchor.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 4691
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a9378d68c6244d00a06529f3980ced86/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 49547
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a9378d68c6244d00a06529f3980ced86/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 45407
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a9378d68c6244d00a06529f3980ced86/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 44975
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a9378d68c6244d00a06529f3980ced86/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 56795
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a9378d68c6244d00a06529f3980ced86/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 19325
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a9378d68c6244d00a06529f3980ced86/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 64791
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/logo-white.svg",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "declaredBytes": null
+        },
+        {
+          "path": "https://static.matterport.com/showcase/26.11.3_webgl-1953-g86e605194b/images/nav_help_mouse_drag_left.png",
+          "status": 200,
+          "contentType": "image/png",
+          "declaredBytes": 3016
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face2_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 32340
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face2_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 34964
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face2_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 68332
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 48567
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face3_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 38836
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 56089
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face5_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 29395
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face0_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 45550
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face5_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 39149
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face1_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 45326
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face1_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 65125
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/1k_face0_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 69832
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/1dd5a23716934df395f0742dee943a37/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 56360
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/1dd5a23716934df395f0742dee943a37/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 56152
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/1dd5a23716934df395f0742dee943a37/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 49230
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/1dd5a23716934df395f0742dee943a37/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 50908
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/1dd5a23716934df395f0742dee943a37/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 74507
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/1dd5a23716934df395f0742dee943a37/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18685
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/929a4f1d704b4782866158e30c5b28bd/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 65615
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/929a4f1d704b4782866158e30c5b28bd/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 42948
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/929a4f1d704b4782866158e30c5b28bd/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 37615
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/929a4f1d704b4782866158e30c5b28bd/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 50258
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/929a4f1d704b4782866158e30c5b28bd/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 54951
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/929a4f1d704b4782866158e30c5b28bd/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 46932
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8b6356690fe4716a61284909dc8eb9f/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 58747
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8b6356690fe4716a61284909dc8eb9f/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 55302
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8b6356690fe4716a61284909dc8eb9f/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 58275
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8b6356690fe4716a61284909dc8eb9f/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 44881
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8b6356690fe4716a61284909dc8eb9f/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 31642
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/c8b6356690fe4716a61284909dc8eb9f/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 20997
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/3271ad9a1175417ab1963d6bafac0ec9/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 63816
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/3271ad9a1175417ab1963d6bafac0ec9/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 56378
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/3271ad9a1175417ab1963d6bafac0ec9/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 54412
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/3271ad9a1175417ab1963d6bafac0ec9/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 41363
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/3271ad9a1175417ab1963d6bafac0ec9/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 38783
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/3271ad9a1175417ab1963d6bafac0ec9/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 20021
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/67589589522f41fd8d6b96bbca9dcc53/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 21002
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/67589589522f41fd8d6b96bbca9dcc53/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 23918
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/67589589522f41fd8d6b96bbca9dcc53/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 14341
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/67589589522f41fd8d6b96bbca9dcc53/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43654
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/67589589522f41fd8d6b96bbca9dcc53/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 53599
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/67589589522f41fd8d6b96bbca9dcc53/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43514
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/39579d3912de42b2b96f884615bc565f/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 52854
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/39579d3912de42b2b96f884615bc565f/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 41791
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/39579d3912de42b2b96f884615bc565f/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 55678
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/39579d3912de42b2b96f884615bc565f/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 33210
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/39579d3912de42b2b96f884615bc565f/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 21717
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/39579d3912de42b2b96f884615bc565f/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 52334
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_2_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 51264
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_1_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 38979
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_2_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 73889
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_3_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 55076
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43666
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_3_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18066
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_1_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 31465
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_2_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 29985
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_2_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 51432
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_3_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 16580
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_3_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43895
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43633
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_0_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 28431
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 30279
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face3_0_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 29158
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face3_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 37036
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_0_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 25739
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 37387
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face5_3_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43894
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face0_3_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 37810
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face3_0_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 29707
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 45491
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face5_3_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 32826
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face0_3_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 32908
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face5_3_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 30439
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face0_3_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 40687
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face1_3_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 51703
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face5_3_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 23940
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face1_3_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 28556
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face1_3_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 25882
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face0_3_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 66239
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/8bb3ff4cea8f445bbccf71f4f85fa8d0/2k_face1_3_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 53514
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/0d56f51c7efe483da88897e22bd67584/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 51528
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/0d56f51c7efe483da88897e22bd67584/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 61052
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/0d56f51c7efe483da88897e22bd67584/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 58187
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/0d56f51c7efe483da88897e22bd67584/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 56508
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/0d56f51c7efe483da88897e22bd67584/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 23184
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/0d56f51c7efe483da88897e22bd67584/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 66787
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/6a4f7c0e949e48639281e37e6eacab52/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 49416
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/6a4f7c0e949e48639281e37e6eacab52/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 40133
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/6a4f7c0e949e48639281e37e6eacab52/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 51624
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/6a4f7c0e949e48639281e37e6eacab52/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 37645
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/6a4f7c0e949e48639281e37e6eacab52/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 55035
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/6a4f7c0e949e48639281e37e6eacab52/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 57431
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 23097
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 84961
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 46620
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43085
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 23686
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 45575
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 60137
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 30173
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 50524
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 46279
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 33833
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 54210
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 37461
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face3_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 32513
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face3_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 51537
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face3_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 33567
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face2_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 24618
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face2_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 69271
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face0_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18664
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face5_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 89107
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 20390
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 47593
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face5_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 78430
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 24561
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43081
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 48463
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 25773
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 63060
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face2_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 40012
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 21471
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face1_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 74824
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face5_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 74523
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face1_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 29856
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face0_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18170
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_1_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 32449
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_0_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 25805
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 15498
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_3_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 42732
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_3_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 30756
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 13068
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_0_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 38249
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 20960
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_3_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 67914
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_3_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18049
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_1_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 53709
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18103
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face5_3_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 59898
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_2_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 78504
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_2_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 38352
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_2_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43765
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face0_3_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 15723
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_2_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 14636
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face5_3_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 70605
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_2_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 91861
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face0_3_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 11122
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_2_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 88844
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_2_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 13223
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face2_2_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 14584
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face0_2_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 11559
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face5_2_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 80089
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face5_3_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 85008
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 50524
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 60137
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 30173
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 33833
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 46279
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/a20bc40692284196a8a88dc82ed02d59/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 54210
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face0_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 47593
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 43081
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face2_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 24561
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face4_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 63060
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face3_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 48463
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/~/tiles/4973ec6c8ae84266ab5c76c74ba42631/512_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 25773
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face1_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 42725
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 21912
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_1_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 32816
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 14729
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_1_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 81354
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 15310
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face5_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 88313
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 70110
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face0_1_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 13997
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face0_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 15414
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_0_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18716
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_0_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 19324
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_0_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18923
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face1_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 17862
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face5_0_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 46954
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face0_0_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 11484
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face4_3_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 20637
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face4_1_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 15854
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/1k_face4_1_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 24346
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face4_3_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 20402
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face4_3_3.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18271
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face4_3_0.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 13402
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face4_2_2.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 18950
+        },
+        {
+          "path": "https://cdn-2.matterport.com/models/56774e214bfd4f838f399437dc104197/assets/overlay/8b089c2b7923405592352700b66ba2d7/~/tiles/47ff742a3d5643b5b860344ce7b10a3f/2k_face4_2_1.jpg",
+          "status": 200,
+          "contentType": "image/jpeg",
+          "declaredBytes": 16894
+        }
+      ],
+      "runtimeErrors": [],
+      "backendMutations": [],
+      "samples": [
+        {
+          "name": "arrival",
+          "observedAt": "2026-11-20T06:12:21.335Z",
+          "elapsedMs": 92,
+          "audit": {
+            "phase": "appphase.playing",
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              },
+              "rotation": {
+                "x": 0.7135985530339155,
+                "y": -148.9171381979403
+              }
+            },
+            "sweep": {
+              "id": "5c7umhx893rutgm9f6x8u5x3d",
+              "sid": "5c7umhx893rutgm9f6x8u5x3d",
+              "uuid": "8bb3ff4cea8f445bbccf71f4f85fa8d0",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              }
+            }
+          },
+          "iframeBounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "provider": {
+            "viewport": {
+              "width": 1920,
+              "height": 1080,
+              "dpr": 1
+            },
+            "canvases": [
+              {
+                "backing": {
+                  "width": 1920,
+                  "height": 1080
+                },
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1920,
+                  "height": 1080,
+                  "top": 0,
+                  "right": 1920,
+                  "bottom": 1080,
+                  "left": 0
+                },
+                "filter": "none",
+                "transform": "none"
+              }
+            ]
+          },
+          "providerImageResponses": 30,
+          "sdkScreenshot": "1920-1x-arrival-sdk.jpg",
+          "sdkResolution": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "name": "after-5-seconds",
+          "observedAt": "2026-11-20T06:12:26.253Z",
+          "elapsedMs": 5010,
+          "audit": {
+            "phase": "appphase.playing",
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              },
+              "rotation": {
+                "x": 0.7135985530339155,
+                "y": -148.9171381979403
+              }
+            },
+            "sweep": {
+              "id": "5c7umhx893rutgm9f6x8u5x3d",
+              "sid": "5c7umhx893rutgm9f6x8u5x3d",
+              "uuid": "8bb3ff4cea8f445bbccf71f4f85fa8d0",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              }
+            }
+          },
+          "iframeBounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "provider": {
+            "viewport": {
+              "width": 1920,
+              "height": 1080,
+              "dpr": 1
+            },
+            "canvases": [
+              {
+                "backing": {
+                  "width": 1920,
+                  "height": 1080
+                },
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1920,
+                  "height": 1080,
+                  "top": 0,
+                  "right": 1920,
+                  "bottom": 1080,
+                  "left": 0
+                },
+                "filter": "none",
+                "transform": "none"
+              }
+            ]
+          },
+          "providerImageResponses": 119,
+          "sdkScreenshot": "1920-1x-after-5-seconds-sdk.jpg",
+          "sdkResolution": {
+            "width": 1920,
+            "height": 1080
+          }
+        },
+        {
+          "name": "after-10-seconds",
+          "observedAt": "2026-11-20T06:12:31.250Z",
+          "elapsedMs": 10007,
+          "audit": {
+            "phase": "appphase.playing",
+            "pose": {
+              "mode": "mode.inside",
+              "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              },
+              "rotation": {
+                "x": 0.7135985530339155,
+                "y": -148.9171381979403
+              }
+            },
+            "sweep": {
+              "id": "5c7umhx893rutgm9f6x8u5x3d",
+              "sid": "5c7umhx893rutgm9f6x8u5x3d",
+              "uuid": "8bb3ff4cea8f445bbccf71f4f85fa8d0",
+              "position": {
+                "x": -10.639009475708008,
+                "y": 1.0703413486480713,
+                "z": -12.115377426147461
+              }
+            }
+          },
+          "iframeBounds": {
+            "x": 0,
+            "y": 0,
+            "width": 1920,
+            "height": 1080
+          },
+          "provider": {
+            "viewport": {
+              "width": 1920,
+              "height": 1080,
+              "dpr": 1
+            },
+            "canvases": [
+              {
+                "backing": {
+                  "width": 1920,
+                  "height": 1080
+                },
+                "bounds": {
+                  "x": 0,
+                  "y": 0,
+                  "width": 1920,
+                  "height": 1080,
+                  "top": 0,
+                  "right": 1920,
+                  "bottom": 1080,
+                  "left": 0
+                },
+                "filter": "none",
+                "transform": "none"
+              }
+            ]
+          },
+          "providerImageResponses": 119,
+          "sdkScreenshot": "1920-1x-after-10-seconds-sdk.jpg",
+          "sdkResolution": {
+            "width": 1920,
+            "height": 1080
+          }
+        }
+      ],
+      "complete": true,
+      "modelId": "msie3zFeryv",
+      "providerHumanVerification": false,
+      "providerModelUnavailable": false,
+      "samePose": true,
+      "viewerRetained": true,
+      "tour": {
+        "verified": true,
+        "before": {
+          "mode": "mode.inside",
+          "sweep": "z72m7umi199i9ucc5xxkyb2td",
+          "position": {
+            "x": -30.237768173217773,
+            "y": 1.052925944328308,
+            "z": -14.178333282470703
+          },
+          "rotation": {
+            "x": 0.202912252211284,
+            "y": -43.8441617051903
+          }
+        },
+        "after": {
+          "mode": "mode.inside",
+          "sweep": "z72m7umi199i9ucc5xxkyb2td",
+          "position": {
+            "x": -30.237768173217773,
+            "y": 1.052925944328308,
+            "z": -14.178333282470703
+          },
+          "rotation": {
+            "x": 0.2029122522112843,
+            "y": 23.464898683068498
+          }
+        },
+        "sameSweep": true,
+        "yawChange": 67.30906038825879
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 3,
+        "physicalDevice": false
+      },
+      "publication": {
+        "status": 200,
+        "models": ["msie3zFeryv"],
+        "rooms": 74
+      },
+      "providerFailures": [
+        {
+          "path": "https://my.matterport.com/show/",
+          "status": 403
+        },
+        {
+          "path": "https://my.matterport.com/cdn-cgi/challenge-platform/h/b/fo/3977881289:1795152019:A6P9S9G6Ib5RbJG0SC0KwXQvc7E-YBnYR9Vm2G3tGn4/a5d54e15c960c469/GUd8O77whk2MPb60IQcP7k8vwil7CYTB6Fhm4XQwYpM-1795155167-1.2.1.1-t8V2j2crG9piiNBBuV8n3sMSA8ljSTxwiOm75c2paM2Abx218034V2FBVQZYxNDU",
+          "status": 400
+        }
+      ],
+      "providerImages": [],
+      "runtimeErrors": [],
+      "backendMutations": [],
+      "samples": [],
+      "complete": false,
+      "modelId": "msie3zFeryv",
+      "providerHumanVerification": true,
+      "providerModelUnavailable": false,
+      "failure": "Provider human verification requires a person; stopped without interacting with it."
+    }
+  ],
+  "verdict": "failed",
+  "browser": "124.0.6367.119"
+}

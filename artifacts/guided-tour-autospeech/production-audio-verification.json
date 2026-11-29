@@ -1,0 +1,260 @@
+{
+  "checkedAt": "2026-11-27T18:46:15.484Z",
+  "projectId": "mrlljcfrybwwhdcbouqr",
+  "tourId": "3fbdff56-d7fc-4324-a69c-03b4562c2be5",
+  "scope": "Read-only hosted database and private Storage verification; real generated audio downloads. Human listening, approval and publication are separate.",
+  "sourceSnapshotSha256": "08643df058ba1d94b2ae4ef63c8c80830bb648bf2cb3c15303c318e4465a4263",
+  "mediaCreatedAfter": "2026-11-27T18:32:00.000Z",
+  "productionWrites": 0,
+  "generationInvocations": 0,
+  "approvalActions": 0,
+  "publicationActions": 0,
+  "checks": [
+    {
+      "name": "All pre-existing saved draft fingerprints are preserved",
+      "passed": true,
+      "preservedTours": [
+        {
+          "id": "430d873c-9d7b-41ce-a445-3caef5a958ee",
+          "draftRevision": 1,
+          "draftVersionId": "dd710986-5461-4e38-ab77-51fb28e4a52e"
+        },
+        {
+          "id": "3fbdff56-d7fc-4324-a69c-03b4562c2be5",
+          "draftRevision": 147,
+          "draftVersionId": "87848d7d-2419-4f99-94cc-e851f9a8acdd"
+        }
+      ]
+    },
+    {
+      "name": "Existing narration buckets remain private",
+      "passed": true,
+      "buckets": ["guided-tour-drafts", "guided-tour-published"],
+      "private": true
+    },
+    {
+      "name": "Real Chatterbox worker heartbeat is fresh and online",
+      "passed": true,
+      "online": true,
+      "lastSeenAt": "2026-11-27T18:46:03.538Z",
+      "heartbeatAgeMs": 15314,
+      "provider": "local-chatterbox"
+    },
+    {
+      "name": "Authenticated worker gate enables only the local Chatterbox provider",
+      "passed": true,
+      "enabled": true,
+      "provider": "local-chatterbox"
+    },
+    {
+      "name": "C-3: saved English female MP3 and matching captions",
+      "passed": true,
+      "assetId": "f39d4a59-4aae-4eb3-b1e3-952083d42328",
+      "createdAt": "2026-11-27T18:44:29.059579+00:00",
+      "durationMs": 12504,
+      "bytes": 125280,
+      "scriptSha256": "eafe5af1fa7577beb7cdc44b5fdc7830af7e83954160c5702562c33954ed48b7",
+      "captions": 2,
+      "approvalStatus": "draft"
+    },
+    {
+      "name": "paintaing: saved English female MP3 and matching captions",
+      "passed": true,
+      "assetId": "737afbfd-e090-4211-a9d6-512dd3bf8012",
+      "createdAt": "2026-11-27T18:45:22.974651+00:00",
+      "durationMs": 26304,
+      "bytes": 263280,
+      "scriptSha256": "a286c4439abd40e734cf41388883ab61888953fa2450aafc769b8632ef4e4bfa",
+      "captions": 4,
+      "approvalStatus": "draft"
+    },
+    {
+      "name": "R705: saved English female MP3 and matching captions",
+      "passed": true,
+      "assetId": "a4a84f3e-d6f6-4f63-9d8d-6ee60d050d31",
+      "createdAt": "2026-11-27T18:43:50.326112+00:00",
+      "durationMs": 25944,
+      "bytes": 259680,
+      "scriptSha256": "a83b51e4ef128a7b2ff76ac0beaf14befa71606dde81dc999f539b0175a15e99",
+      "captions": 4,
+      "approvalStatus": "draft"
+    },
+    {
+      "name": "Chrome decodes and plays downloaded real production MP3s",
+      "passed": true,
+      "source": "Actual private production Storage downloads",
+      "playbackTransport": "Local data URLs; no simulated owner session or deployed viewer claim",
+      "browser": "124.0.6367.119",
+      "results": [
+        {
+          "title": "C-3",
+          "durationMs": 12440,
+          "peak": 0.6833299994468689,
+          "channels": 1,
+          "captionsWithinDecodedAudio": true,
+          "playback": {
+            "currentTime": 0.256873,
+            "paused": false,
+            "readyState": 4
+          }
+        },
+        {
+          "title": "paintaing",
+          "durationMs": 26240,
+          "peak": 0.8161938190460205,
+          "channels": 1,
+          "captionsWithinDecodedAudio": true,
+          "playback": {
+            "currentTime": 0.255842,
+            "paused": false,
+            "readyState": 4
+          }
+        },
+        {
+          "title": "R705",
+          "durationMs": 25880,
+          "peak": 0.7336810827255249,
+          "channels": 1,
+          "captionsWithinDecodedAudio": true,
+          "playback": {
+            "currentTime": 0.253339,
+            "paused": false,
+            "readyState": 4
+          }
+        }
+      ]
+    },
+    {
+      "name": "Draft fingerprints and unpublished state remain unchanged after verification",
+      "passed": true,
+      "published": false,
+      "approvedReviews": 0,
+      "sourceUnchanged": true
+    }
+  ],
+  "recordings": [
+    {
+      "title": "C-3",
+      "stopId": "custom:a6c57525-d179-4654-93ca-b3f70f5cd249",
+      "assetId": "f39d4a59-4aae-4eb3-b1e3-952083d42328",
+      "createdAt": "2026-11-27T18:44:29.059579+00:00",
+      "generationJobId": "c63c5453-4c5c-4218-99f6-f8f62d718aa1",
+      "language": "en-US",
+      "voice": "female",
+      "provider": "local-chatterbox",
+      "scriptSha256": "eafe5af1fa7577beb7cdc44b5fdc7830af7e83954160c5702562c33954ed48b7",
+      "contentSha256": "af0d7d5d0b2c70d610646800e9f7b9bbac38c22737f9180b914d1b41f2f92acc",
+      "captionSha256": "d261b72dc9f7ba834dc85d7b7adc4af9c4b07d58e7af520fcdee1cd17e6954cb",
+      "scriptVersion": {
+        "draftVersionId": "87848d7d-2419-4f99-94cc-e851f9a8acdd",
+        "draftRevision": 147,
+        "contentRevision": 147
+      },
+      "durationMs": 12504,
+      "bytes": 125280,
+      "checksum": "8a9c351c80ddeb720b144ea67ca070c36a773b2890308dff62f3077b9e15d2b1",
+      "captionCues": 2,
+      "licenseStatus": "permitted",
+      "referenceId": "flite-cmu-us-slt-stock-v1",
+      "approvalStatus": "draft",
+      "administratorListeningApproved": false,
+      "storage": {
+        "bucket": "guided-tour-drafts",
+        "audioPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/c63c5453-4c5c-4218-99f6-f8f62d718aa1/en-US/female/eafe5af1fa7577beb7cdc44b5fdc7830af7e83954160c5702562c33954ed48b7.mp3",
+        "vttPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/c63c5453-4c5c-4218-99f6-f8f62d718aa1/en-US/female/eafe5af1fa7577beb7cdc44b5fdc7830af7e83954160c5702562c33954ed48b7.vtt",
+        "jsonPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/c63c5453-4c5c-4218-99f6-f8f62d718aa1/en-US/female/eafe5af1fa7577beb7cdc44b5fdc7830af7e83954160c5702562c33954ed48b7.captions.json",
+        "playbackBucket": "guided-tour-published",
+        "playbackPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/f39d4a59-4aae-4eb3-b1e3-952083d42328/8a9c351c80ddeb720b144ea67ca070c36a773b2890308dff62f3077b9e15d2b1.mp3"
+      },
+      "downloads": {
+        "mp3": "artifacts/guided-tour-autospeech/recordings/c-3/female.mp3",
+        "webvttSha256": "11a3377e87237e7aa811e13f169f11319c944e2d69de38b9814f19e6345c7ef7",
+        "captionJsonSha256": "00d0b1d48f23575e22b30ed191cde2bcbc897b51417a556c0bc7755e9545b6b5"
+      }
+    },
+    {
+      "title": "paintaing",
+      "stopId": "custom:65e6928e-f6e4-4865-9671-62dac97826bd",
+      "assetId": "737afbfd-e090-4211-a9d6-512dd3bf8012",
+      "createdAt": "2026-11-27T18:45:22.974651+00:00",
+      "generationJobId": "1fb0efc2-1573-4779-b5f3-d6d6cee136b4",
+      "language": "en-US",
+      "voice": "female",
+      "provider": "local-chatterbox",
+      "scriptSha256": "a286c4439abd40e734cf41388883ab61888953fa2450aafc769b8632ef4e4bfa",
+      "contentSha256": "74de0e315b3d9fcaac3ea5ed494f7ee5fa8bd8d7db44d05a24941a7585787223",
+      "captionSha256": "c58759a059550a01714da0b88681b54390094868f6a0588c88a05351fd97fb01",
+      "scriptVersion": {
+        "draftVersionId": "87848d7d-2419-4f99-94cc-e851f9a8acdd",
+        "draftRevision": 147,
+        "contentRevision": 147
+      },
+      "durationMs": 26304,
+      "bytes": 263280,
+      "checksum": "ce16cfe71a77889718266deb1fc330b53885220309bb5e801ea88d59377d2a7a",
+      "captionCues": 4,
+      "licenseStatus": "permitted",
+      "referenceId": "flite-cmu-us-slt-stock-v1",
+      "approvalStatus": "draft",
+      "administratorListeningApproved": false,
+      "storage": {
+        "bucket": "guided-tour-drafts",
+        "audioPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/1fb0efc2-1573-4779-b5f3-d6d6cee136b4/en-US/female/a286c4439abd40e734cf41388883ab61888953fa2450aafc769b8632ef4e4bfa.mp3",
+        "vttPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/1fb0efc2-1573-4779-b5f3-d6d6cee136b4/en-US/female/a286c4439abd40e734cf41388883ab61888953fa2450aafc769b8632ef4e4bfa.vtt",
+        "jsonPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/1fb0efc2-1573-4779-b5f3-d6d6cee136b4/en-US/female/a286c4439abd40e734cf41388883ab61888953fa2450aafc769b8632ef4e4bfa.captions.json",
+        "playbackBucket": "guided-tour-published",
+        "playbackPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/737afbfd-e090-4211-a9d6-512dd3bf8012/ce16cfe71a77889718266deb1fc330b53885220309bb5e801ea88d59377d2a7a.mp3"
+      },
+      "downloads": {
+        "mp3": "artifacts/guided-tour-autospeech/recordings/paintaing/female.mp3",
+        "webvttSha256": "d238acf7208d04e895da32fdc4939c20920b44b0ea919fbe4f848876708201e1",
+        "captionJsonSha256": "894ac7de73d76e06bb729a375b5ec515923ea0787bd033e569c51c4dc4245342"
+      }
+    },
+    {
+      "title": "R705",
+      "stopId": "custom:cd24d8c3-ba17-436d-bc48-f6b34c0990c9",
+      "assetId": "a4a84f3e-d6f6-4f63-9d8d-6ee60d050d31",
+      "createdAt": "2026-11-27T18:43:50.326112+00:00",
+      "generationJobId": "6807f647-c7f4-4609-af9a-c52b1b79d5c7",
+      "language": "en-US",
+      "voice": "female",
+      "provider": "local-chatterbox",
+      "scriptSha256": "a83b51e4ef128a7b2ff76ac0beaf14befa71606dde81dc999f539b0175a15e99",
+      "contentSha256": "68e95cc03ad1a96ac21999f2f49df0e97895fc96d931d5d63ce11d43bf6e77a6",
+      "captionSha256": "0f5f86a5fb93ae29e700072a456e19d6cdad3aebc577c5746580b41c6d75d51b",
+      "scriptVersion": {
+        "draftVersionId": "87848d7d-2419-4f99-94cc-e851f9a8acdd",
+        "draftRevision": 147,
+        "contentRevision": 147
+      },
+      "durationMs": 25944,
+      "bytes": 259680,
+      "checksum": "b81797c39ff04ee604fd48541d790e81ea3b027214d61f42299539b9c33915fa",
+      "captionCues": 4,
+      "licenseStatus": "permitted",
+      "referenceId": "flite-cmu-us-slt-stock-v1",
+      "approvalStatus": "draft",
+      "administratorListeningApproved": false,
+      "storage": {
+        "bucket": "guided-tour-drafts",
+        "audioPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/6807f647-c7f4-4609-af9a-c52b1b79d5c7/en-US/female/a83b51e4ef128a7b2ff76ac0beaf14befa71606dde81dc999f539b0175a15e99.mp3",
+        "vttPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/6807f647-c7f4-4609-af9a-c52b1b79d5c7/en-US/female/a83b51e4ef128a7b2ff76ac0beaf14befa71606dde81dc999f539b0175a15e99.vtt",
+        "jsonPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/6807f647-c7f4-4609-af9a-c52b1b79d5c7/en-US/female/a83b51e4ef128a7b2ff76ac0beaf14befa71606dde81dc999f539b0175a15e99.captions.json",
+        "playbackBucket": "guided-tour-published",
+        "playbackPath": "4db5f210-a003-4408-abfd-dfbf3beb94ad/3fbdff56-d7fc-4324-a69c-03b4562c2be5/a4a84f3e-d6f6-4f63-9d8d-6ee60d050d31/b81797c39ff04ee604fd48541d790e81ea3b027214d61f42299539b9c33915fa.mp3"
+      },
+      "downloads": {
+        "mp3": "artifacts/guided-tour-autospeech/recordings/r705/female.mp3",
+        "webvttSha256": "6d8f71b55d6b5e0bcd442a046928fe551b241151a69f697c424117358ee8666d",
+        "captionJsonSha256": "35eb362efca634493efcaee3b7f0336d0bc1113e638b073078b7d63970cda0b3"
+      }
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 0,
+    "verifiedRecordings": 3
+  },
+  "complete": true
+}

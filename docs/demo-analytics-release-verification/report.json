@@ -1,0 +1,104 @@
+{
+  "base": "https://connectlabs.navme.space",
+  "date": "2026-11-23",
+  "status": "live",
+  "feature": "Explore demo analytics",
+  "renderDeploy": "dep-dc26qduc6qcc738ligg0",
+  "renderStatus": "live",
+  "productionFixtureBrowserChecks": {
+    "passed": 2,
+    "cases": [
+      "Owner opens demo and retains live state",
+      "Demo controls remain isolated"
+    ],
+    "scope": "Actual production assets with isolated API fixtures; no production client data changed."
+  },
+  "access": "Verified owner/admin account with Analytics view access. Analytics-only and managed client accounts excluded, including forged profile role metadata.",
+  "data": "Entirely local deterministic synthetic data for three fictional properties; fixed sample reporting date.",
+  "productionDatabaseChanges": false,
+  "permissionsChanged": false,
+  "newDependencies": false,
+  "isolation": {
+    "extraBackendCallsFromDemoControls": 0,
+    "urlAndStorageChanges": 0,
+    "livePropertyPeriodSearchAndExportsRetained": true,
+    "liveRefreshBehaviorRetained": true,
+    "lazyLoaded": true,
+    "demoLoadFailurePreservesLiveDashboard": true
+  },
+  "tests": {
+    "unit": 485,
+    "existingAnalyticsBrowser": 21,
+    "newDemoBrowser": 11,
+    "build": "passed",
+    "formatting": "passed",
+    "lightAndDarkAccessibility": "No serious or critical violations",
+    "responsive": "1440px desktop, 1024x600 tablet, 390px mobile and verified 200% computed font scaling"
+  },
+  "verificationScope": "Local browser checks use isolated API fixtures. Production asset and browser verification is recorded separately below.",
+  "screenshots": {
+    "desktop": "connectlabs-demo-analytics-1440.png",
+    "desktopLowerCharts": "connectlabs-demo-analytics-1440-bottom.png",
+    "mobile": "connectlabs-demo-analytics-390.png"
+  },
+  "routes": [
+    {
+      "route": "/admin",
+      "status": 200
+    },
+    {
+      "route": "/analytics",
+      "status": 200
+    },
+    {
+      "route": "/user-management",
+      "status": 200
+    },
+    {
+      "route": "/sections?section=enquiries",
+      "status": 200
+    },
+    {
+      "route": "/experience",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-Xzi5K8r6.js",
+      "sha256": "4c64d1113cb38933e44286a8c554a4d558678b44449ec62320e96a44a8916221",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "AdminApp-COuGBwVk.js",
+      "sha256": "b55cdd38ecd9000c51f25adf59464c633961e55c1e3ba8908939edc98be786f4",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-BhX3HDIM.js",
+      "sha256": "3f250b835995d0b3ffb7e0314083219fc9a684c137033bff24426ff3d1c2cdd8",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-Be9e4CFc.css",
+      "sha256": "07d2d99656e751b4a66e9d9637fa3fec7f3a0369fb6d24129568f1fbe21eaec9",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "DemoAnalytics-DZBjCRQ7.js",
+      "sha256": "5a98d479542ceb776d679445ffb9927c35511b639db549d70f288ba0ffbbfe67",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "DemoAnalytics-qW0C-i_8.css",
+      "sha256": "2fdc49733687173c07af51cf5b65fe52e18a833f0bc579a3b27e64799e2d4c72",
+      "matchesTestedBuild": true
+    }
+  ],
+  "anonymousBrowser": {
+    "signInRequired": true,
+    "pageErrors": []
+  },
+  "releaseCommit": "e9b8371faaef763e7357c8928fbbb2cc2e44ab94",
+  "verifiedAt": "2026-11-23T16:44:13.396Z"
+}

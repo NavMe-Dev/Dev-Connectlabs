@@ -1,0 +1,134 @@
+[
+  {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "errors": [],
+    "surfaces": [
+      {
+        "time": 2157,
+        "phase": "idle",
+        "photo": false,
+        "startup": true,
+        "view": "2d"
+      },
+      {
+        "time": 2222,
+        "phase": "idle",
+        "photo": false,
+        "startup": true,
+        "view": "matterport"
+      },
+      {
+        "time": 10381,
+        "phase": "holding",
+        "photo": false,
+        "startup": false,
+        "view": "matterport"
+      },
+      {
+        "time": 12900,
+        "phase": "releasing",
+        "photo": false,
+        "startup": false,
+        "view": "matterport"
+      },
+      {
+        "time": 13301,
+        "phase": "idle",
+        "photo": false,
+        "startup": false,
+        "view": "matterport"
+      }
+    ],
+    "publication": {
+      "room": "C-4",
+      "sweep": "b4eg3xg2z8f5r776fb422uaya",
+      "model": "msie3zFeryv"
+    },
+    "camera": {
+      "pose": {
+        "mode": "mode.inside",
+        "sweep": "b4eg3xg2z8f5r776fb422uaya",
+        "position": {
+          "x": -42.57862854003906,
+          "y": 1.0507380962371826,
+          "z": -11.907225608825684
+        }
+      },
+      "current": {
+        "id": "b4eg3xg2z8f5r776fb422uaya",
+        "sid": "b4eg3xg2z8f5r776fb422uaya",
+        "uuid": "d97d5c1a793143418a0238c6825e77ae"
+      }
+    },
+    "pass": true
+  },
+  {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "errors": [],
+    "surfaces": [
+      {
+        "time": 2079,
+        "phase": "idle",
+        "photo": false,
+        "startup": true,
+        "view": "2d"
+      },
+      {
+        "time": 2126,
+        "phase": "idle",
+        "photo": false,
+        "startup": true,
+        "view": "matterport"
+      },
+      {
+        "time": 9348,
+        "phase": "holding",
+        "photo": false,
+        "startup": false,
+        "view": "matterport"
+      },
+      {
+        "time": 13138,
+        "phase": "releasing",
+        "photo": false,
+        "startup": false,
+        "view": "matterport"
+      },
+      {
+        "time": 13539,
+        "phase": "idle",
+        "photo": false,
+        "startup": false,
+        "view": "matterport"
+      }
+    ],
+    "publication": {
+      "room": "C-4",
+      "sweep": "b4eg3xg2z8f5r776fb422uaya",
+      "model": "msie3zFeryv"
+    },
+    "camera": {
+      "pose": {
+        "mode": "mode.inside",
+        "sweep": "b4eg3xg2z8f5r776fb422uaya",
+        "position": {
+          "x": -42.57862854003906,
+          "y": 1.0507380962371826,
+          "z": -11.907225608825684
+        }
+      },
+      "current": {
+        "id": "b4eg3xg2z8f5r776fb422uaya",
+        "sid": "b4eg3xg2z8f5r776fb422uaya",
+        "uuid": "d97d5c1a793143418a0238c6825e77ae"
+      }
+    },
+    "pass": true
+  }
+]

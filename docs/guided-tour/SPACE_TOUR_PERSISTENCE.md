@@ -1,0 +1,48 @@
+# Space-based tour persistence proposal
+
+Status: design for a separate reviewed migration. This local implementation does not apply SQL, upload media, publish a tour, or change the existing public manifest. The current browser draft and reusable POI library remain the working stores. Export them before moving to another browser or origin.
+
+## Existing foundation
+
+The repository already proposes `guided_tours`, immutable version records, ordered stops, translations, private narration assets, and camera cues in [`20261126085817_narrated_guided_tour.sql`](../../supabase/migrations/20261126085817_narrated_guided_tour.sql). That proposal has no public read or publication RPC. The new design should extend that foundation after checking the target database's actual migration state; it must not assume those tables are already hosted.
+
+Inventory continues to own `spatial_spaces`, `spatial_equipment`, `spatial_room_viewpoints`, markers, floor mappings, occupancy, and company assignments. A tour references those records. It never changes a room viewpoint, equipment placement, room count, marker, polygon, tenancy, or published occupancy as a side effect of editing or playing a tour.
+
+## Proposed additive relationships
+
+| Entity             | Fields and invariants                                                                                                                                                                                                                                                                                                                  |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Reusable POI       | Separate `guided_tour_pois` entity: UUID, owning building, model, floor, category, localized title/description, revision, creator, review state, deleted timestamp. A painting or reception POI never references a leasing inventory row unless it is explicitly a tour stop sourced from that row.                                    |
+| POI viewpoints     | `guided_tour_poi_viewpoints`: POI, stable point ID, ordered position, real sweep ID, captured orientation, optional real XYZ/framing/thumbnail reference, review state and revision. Multiple orientations may share one sweep ID.                                                                                                     |
+| Stop location      | Exactly one `source_type`: `existing_space`, `existing_equipment`, or `custom_poi`; corresponding source FK, source mapping fingerprint/revision, tour-specific override and review. Enforce source exclusivity in a check/constraint trigger. Source and stop must have the same authorized building and published model/floor scope. |
+| Equipment subjects | Ordered `guided_tour_stop_equipment` associations for a single Equipment Showcase stop, referencing existing equipment IDs and approved viewing mappings. No copied equipment inventory rows or marker XYZ promoted to a camera view.                                                                                                  |
+| Stop presentation  | Enum/check for the eight presentation types; versioned sequence schema, configurable point limit (maximum 32), and ordered camera actions (maximum 192). Keep viewpoint count distinct from storytelling stop count.                                                                                                                   |
+| Narration assets   | Language, female/male profile, concrete asset ID, script hash, media checksum, measured duration, subtitle revision, and approval state. A different recording is a different timing target even when its language/profile match.                                                                                                      |
+| Subject cue        | Action/subject ID, exact narration asset revision, `at_ms`, reviewed timestamp/reviewer. Require `0 <= at_ms <= measured duration`; script, voice, asset, subtitle or point edits invalidate the associated review.                                                                                                                    |
+| Deleted bin        | Soft-deleted stop snapshots retain their original order, source references, scripts, translations, viewpoints and presentation. Whole-tour tombstones prevent packaged stops from reappearing. Permanent purge is explicit and transactional.                                                                                          |
+
+The existing `unique(scan_id, mode)` proposal would allow only one quick and one complete tour per scan. Before hosting several independently named tours, replace that restriction with explicit tour IDs and a separate default-tour selection. Reusable POIs belong to the building/model library and can be referenced by multiple tours; modifying a library POI must flag dependent draft stops without changing a visitor's pinned published version.
+
+The first server import must preserve all active order, removed IDs, Deleted bin snapshots, reviewed viewpoints, custom stops and language content from the browser export. Do not backfill the reference sixteen-stop itinerary over a user's three active and thirteen deleted stops. Import into a new draft version first, retain the exact source export and checksum, and compare active/bin IDs before offering that version for review.
+
+## Publication and invalidation
+
+A server-side publication transaction must lock the target draft version, verify building ownership and all referenced source records, check the current public scope, compare source fingerprints, validate every enabled viewpoint and action, and require the selected approved media/cues. It should create an immutable published snapshot only after all checks pass. Return a source-specific review error when a room/equipment mapping changes or becomes private; never substitute a doorway marker, neighboring panorama, or newly available room.
+
+The public read contract should return only the published snapshot's approved content and public inventory projection. Recheck revocation/unpublication before issuing navigation/media access; retain a version pin through a playing session. Internal inventory descriptions, assignment details, private POIs and draft scripts must not become public merely because an administrator selected them in a draft.
+
+## Access controls and migration verification
+
+New tables need RLS, explicit least-privilege grants and policies scoped through the existing building ownership/access helper. Both `USING` and `WITH CHECK` must enforce the authorized building. FKs alone do not authorize source records. Revoke default anonymous grants on draft tables; authorize approved public reads through a deliberately reviewed projection. Prefer invoker functions, and isolate any necessary definer helper with a fixed search path and explicitly restricted execution. Do not trust editable user metadata for ownership.
+
+Keep media buckets private, authorize both source and requested published version before signing approved assets, and never ship service credentials to the browser. A reusable POI is an administration resource until explicitly included in a published version.
+
+Prepare and test the migration in an isolated local database first. Tests must prove allow and deny behavior for owners, other workspaces and anonymous roles, including source reassignment, private-source reads, invalid cross-building FKs, review invalidation, stale mappings, idempotent imports, deletion/restore order, interrupted import rollback and version pinning. Run schema advisors and review generated SQL before any separate production approval. This document is not an executed migration or evidence that those server policies have been tested.
+
+Current guidance was checked against the [Supabase changelog](https://supabase.com/changelog.md) and [RLS documentation](https://supabase.com/docs/guides/database/postgres/row-level-security). The current CLI change to local defaults does not authorize a hosted change; discover the installed CLI commands before generating a future migration.
+
+## Local timing and analytics boundaries
+
+The camera sequence stores optional `cueTimings[language][female|male] = { atMs, reviewed }` on a point or timestamp action. Playback resolves these against the actual prepared voice profile. A missing or unreviewed variant blocks the action instead of using another language or recording's timestamp. Completed camera actions retain their progress across pause and language changes. Legacy generic `cueMs`/`atMs` values stay compatible only when no variant map is configured. Device speech uses accumulated active-speaking time and is an estimate; approved recorded audio must use its actual media clock and asset-bound cue review.
+
+The new preview insights are browser-local aggregate counts from actual authenticated full-stop/full-tour previews. They do not claim visitor engagement or a live analytics feed, identify individual visitors, or submit events to Supabase. A future hosted integration should extend the existing Insights event pipeline with a published tour/version ID, approved source ID, presentation type and allowed event name; aggregate starts, completion, skips, navigation failures and enquiries under existing consent/retention controls. Keep admin preview events separate from visitor metrics and reject draft/private source IDs at the public ingestion boundary.

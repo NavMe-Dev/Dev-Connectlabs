@@ -1,0 +1,40 @@
+.guided-tour-bulk-narration {
+  margin: 12px 0;
+  padding: 14px;
+  border: 1px solid var(--border, #e4ded8);
+  border-radius: 12px;
+  background: var(--surface, #fff);
+}
+.guided-tour-bulk-narration summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+.guided-tour-bulk-narration p {
+  margin: 10px 0;
+  font-size: 13px;
+}
+.guided-tour-bulk-narration fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin: 12px 0;
+  padding: 10px;
+  border: 1px solid var(--border, #e4ded8);
+  border-radius: 9px;
+}
+.guided-tour-bulk-narration fieldset label,
+.guided-tour-bulk-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+.guided-tour-bulk-narration progress {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+}
+.guided-tour-bulk-narration ul {
+  padding-inline-start: 22px;
+  font-size: 13px;
+}

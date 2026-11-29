@@ -1,0 +1,19 @@
+{
+  "baseCommit": "5303340f66841f9517a4ddecc748c0ad672f6034",
+  "liveApplicationBeforeRepair": "515c84813c48b9e37d51b1af1bbf4af841a085b5",
+  "baselineBranch": "codex/baseline-before-blank-repair",
+  "repairBranch": "codex/fix-blank-scene",
+  "baseCheckoutUnchanged": true,
+  "unrelatedUserEditsExcluded": true,
+  "hostedModelUnchanged": true,
+  "cameraPolicyUnchanged": true,
+  "rendererQualityAndDprUnchanged": true,
+  "unchangedFilesVerified": [
+    "src/lib/cinematic-camera.ts",
+    "src/lib/guided-tour-navigation.ts",
+    "src/lib/panorama-readiness.ts",
+    "src/lib/matterport.ts",
+    "src/components/ViewerPlatformBrand.css",
+    "src/lib/use-overview-fit.ts"
+  ]
+}

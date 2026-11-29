@@ -1,0 +1,21 @@
+{
+  "workspaceId": "tea-d9dsalurnols73d3t4cg",
+  "serviceId": "srv-dbngu5qjnfac73cbkc10",
+  "serviceUrl": "https://connectlabs.navme.space/experience",
+  "rollbackCommit": "3c0bfad9e1754477735c0f041d610fc4bafb1421",
+  "rollbackDeployId": "dep-dbvjae49v7es73cmj05g",
+  "deploy": {
+    "commit": {
+      "createdAt": "2026-11-20T05:23:36Z",
+      "id": "9d861593181ea34d8b913323cf9d5500f0340e9c",
+      "message": "Avoid mesh fly-throughs during panorama navigation"
+    },
+    "createdAt": "2026-11-20T05:25:40.370942Z",
+    "finishedAt": "2026-11-20T05:26:09.131725Z",
+    "id": "dep-dbvtjl15efls738acpb0",
+    "startedAt": "2026-11-20T05:25:40.369328Z",
+    "status": "live",
+    "trigger": "new_commit",
+    "updatedAt": "2026-11-20T05:26:09.131982Z"
+  }
+}

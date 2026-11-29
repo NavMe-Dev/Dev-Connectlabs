@@ -1,0 +1,210 @@
+.guided-tour-home {
+  pointer-events: auto;
+  background: var(--surface-card, #fff);
+  border: 1px solid var(--border-subtle, #e8e2db);
+  border-radius: 14px;
+  box-shadow: 0 12px 35px #17202a20;
+  overflow: auto;
+  min-height: 0;
+  padding: 24px;
+  display: grid;
+  align-content: start;
+  gap: 20px;
+}
+.guided-tour-home-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--border-subtle, #e8e2db);
+  padding-bottom: 18px;
+}
+.guided-tour-home-header h2 {
+  font-size: 25px;
+  margin: 3px 0 5px;
+}
+.guided-tour-home-header p,
+.guided-tour-home-create p,
+.guided-tour-home-empty p {
+  color: var(--text-secondary, #66717e);
+  font-size: 13px;
+  margin: 0;
+}
+.guided-tour-home-eyebrow {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--brand-orange-ink, #c84b0b);
+}
+.guided-tour-home-header-actions,
+.guided-tour-home-card-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.guided-tour-home-header-actions .button,
+.guided-tour-home-card-actions .button {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.guided-tour-home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 14px;
+}
+.guided-tour-home-card {
+  display: grid;
+  align-content: start;
+  gap: 13px;
+  border: 1px solid var(--border-subtle, #e6dfd6);
+  border-radius: 13px;
+  padding: 17px;
+  background: var(--surface-card, #fff);
+}
+.guided-tour-home-card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.guided-tour-home-card h3 {
+  font-size: 18px;
+  line-height: 1.2;
+  margin: 8px 0 4px;
+}
+.guided-tour-home-card p {
+  font-size: 12px;
+  color: var(--text-secondary, #66717e);
+  margin: 0;
+}
+.guided-tour-home-badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 750;
+  background: #fff0e8;
+  color: #b3440b;
+}
+.guided-tour-home-badge.published {
+  background: #e7f6ec;
+  color: #227045;
+}
+.guided-tour-home-default {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-secondary, #66717e);
+}
+.guided-tour-home-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.guided-tour-home-facts span {
+  font-size: 11px;
+  line-height: 1.4;
+  padding: 8px;
+  border-radius: 8px;
+  background: var(--surface, #f9f7f5);
+  color: var(--text-secondary, #66717e);
+}
+.guided-tour-home-facts strong {
+  display: block;
+  color: var(--text-primary, #26313b);
+  overflow-wrap: anywhere;
+}
+.guided-tour-home-card-actions {
+  border-top: 1px solid var(--border-subtle, #e8e2db);
+  padding-top: 12px;
+}
+.guided-tour-home-updated {
+  font-size: 11px !important;
+}
+.guided-tour-home-create,
+.guided-tour-home-empty,
+.guided-tour-home-alert {
+  display: grid;
+  gap: 12px;
+  padding: 19px;
+  border-radius: 12px;
+  background: var(--surface, #faf8f5);
+  border: 1px solid var(--border-subtle, #e8e2db);
+}
+.guided-tour-home-create h3,
+.guided-tour-home-empty h3,
+.guided-tour-home-alert h3 {
+  margin: 0;
+  font-size: 18px;
+}
+.guided-tour-home-create label {
+  display: grid;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.guided-tour-home-create input,
+.guided-tour-home-create textarea {
+  width: 100%;
+  min-height: 38px;
+  padding: 9px 11px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle, #d6d0c9);
+  background: var(--surface-card, #fff);
+  color: var(--text-primary, #26313b);
+  font: inherit;
+}
+.guided-tour-home-alert {
+  background: #fff6f1;
+  border-color: #e8b9a2;
+}
+.guided-tour-home-empty {
+  text-align: center;
+  justify-items: center;
+  padding: 40px 18px;
+}
+.guided-tour-home-empty-icon {
+  border-radius: 50%;
+  padding: 11px;
+  color: var(--brand-orange-ink, #c84b0b);
+  background: #fff0e8;
+}
+.guided-tour-home-loading {
+  padding: 25px;
+  color: var(--text-secondary, #66717e);
+}
+.guided-tour-home-archived > summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 8px;
+}
+.guided-tour-home-archived .guided-tour-home-cards {
+  margin-top: 12px;
+}
+.guided-tour-home-recovery {
+  justify-self: start;
+  background: none;
+  border: 0;
+  padding: 4px 0;
+  color: var(--text-secondary, #66717e);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 12px;
+}
+@media (max-width: 700px) {
+  .guided-tour-home {
+    padding: 16px;
+  }
+  .guided-tour-home-header {
+    display: grid;
+  }
+  .guided-tour-home-facts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .guided-tour-home-header-actions .button {
+    flex: 1;
+    justify-content: center;
+  }
+}

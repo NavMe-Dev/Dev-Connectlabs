@@ -1,0 +1,186 @@
+/* One card shell and accordion for the public directory and owner navigator. */
+.experience-spaces-list > article.space-card,
+.spaces-navigator-list > li.space-card {
+  position: relative;
+  min-width: 0;
+  margin: 0 0 8px;
+  padding: 4px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 13px;
+  background: var(--surface-card);
+  color: var(--text-primary);
+  box-shadow: none;
+}
+.experience-spaces-list > .space-card.is-selected,
+.spaces-navigator-list > .space-card.is-selected {
+  border-color: var(--border-subtle);
+  box-shadow: inset 3px 0 var(--room-status-color, var(--brand-orange));
+}
+.space-card > .space-card-header {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.experience-spaces-list .space-card > .space-card-header > .experience-space,
+.spaces-navigator-list
+  .space-card
+  > .space-card-header
+  > .spaces-navigator-room {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  box-shadow: none;
+}
+.space-card > .space-card-header > .experience-space:hover,
+.space-card > .space-card-header > .spaces-navigator-room:hover {
+  background: var(--surface-subtle);
+}
+.space-card > .space-card-header > .spaces-navigator-actions {
+  position: static;
+  flex: none;
+  margin-inline-end: 4px;
+}
+.space-card .spaces-navigator-actions .spaces-card-menu-trigger {
+  min-width: 36px;
+  min-height: 44px;
+}
+.room-equipment {
+  min-width: 0;
+  margin: 0;
+  padding: 0 10px 4px;
+}
+.room-equipment .room-equipment-heading {
+  margin: 0 0 3px;
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 16px;
+}
+.room-equipment-heading span {
+  font-variant-numeric: tabular-nums;
+}
+.space-card .room-equipment .room-equipment-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-primary);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.room-equipment-toggle > svg:first-child {
+  flex: 0 0 14px;
+  color: var(--text-secondary);
+}
+.room-equipment .room-equipment-toggle .room-equipment-heading {
+  flex: 1;
+  margin: 0;
+  color: inherit;
+  font-size: 12px;
+  line-height: 18px;
+}
+.room-equipment-toggle > svg:last-child {
+  flex: 0 0 16px;
+  color: var(--text-secondary);
+}
+.space-card .room-equipment .room-equipment-toggle:hover {
+  background: var(--surface-subtle);
+}
+.room-equipment .room-equipment-toggle:focus-visible {
+  outline: 2px solid var(--brand-orange-ink);
+  outline-offset: 2px;
+}
+.room-equipment-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    grid-template-rows 160ms ease,
+    opacity 160ms ease,
+    visibility 0s linear 160ms;
+}
+.room-equipment-collapse[data-expanded="true"] {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+.room-equipment-collapse-inner {
+  min-height: 0;
+  overflow: hidden;
+}
+.room-equipment-collapse .room-equipment-list {
+  padding-top: 4px;
+}
+.room-equipment-list {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.room-equipment-list > div {
+  min-width: 0;
+}
+.room-equipment .room-equipment-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  min-height: 36px;
+  margin: 0;
+  padding: 6px 8px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 18px;
+  text-align: start;
+  cursor: pointer;
+}
+.room-equipment-item svg {
+  flex: 0 0 14px;
+  width: 14px;
+  height: 14px;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+.room-equipment-name {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.room-equipment .room-equipment-item:hover {
+  border-color: var(--border-subtle);
+  background: var(--surface-subtle);
+}
+.room-equipment .room-equipment-item:focus-visible {
+  outline: 2px solid var(--brand-orange);
+  outline-offset: -2px;
+  background: var(--surface-subtle);
+}
+@media (pointer: coarse), (max-width: 600px) {
+  .room-equipment .room-equipment-item {
+    min-height: 44px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .room-equipment-collapse {
+    transition: none;
+  }
+}

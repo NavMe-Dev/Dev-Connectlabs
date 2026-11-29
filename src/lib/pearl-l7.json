@@ -1,0 +1,1000 @@
+{
+  "source": "B&W The Pearl L7 Connect Labs_02072025.pdf",
+  "sha256": "978fc33f677a708964198d5615e5047a71acba031738c5079d6417e87d25fe39",
+  "width": 3024,
+  "height": 2160,
+  "asset": "/blueprints/pearl-l7.webp",
+  "rooms": [
+    {
+      "key": "pearl-l7-l-20",
+      "room_number": "L-20",
+      "room_type": "Med Lab",
+      "area_sf": 460,
+      "label": [389.29, 528.19],
+      "points": [
+        [247, 470],
+        [458, 484],
+        [431, 683],
+        [220, 653]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-r720",
+      "room_number": "R720",
+      "room_type": "Collaboration",
+      "area_sf": 362,
+      "label": [284.59, 748.51],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-l-19",
+      "room_number": "L-19",
+      "room_type": "Med Lab",
+      "area_sf": 440,
+      "label": [325.21, 914.35],
+      "points": [
+        [200, 799],
+        [410, 827],
+        [386, 1002],
+        [175, 974]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-18",
+      "room_number": "L-18",
+      "room_type": "Small Lab",
+      "area_sf": 220,
+      "label": [330.85, 1047.79],
+      "points": [
+        [175, 974],
+        [386, 1002],
+        [373, 1102],
+        [162, 1074]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-17",
+      "room_number": "L-17",
+      "room_type": "Large Lab",
+      "area_sf": 597,
+      "label": [300.85, 1140.43],
+      "points": [
+        [162, 1074],
+        [431, 1112],
+        [406, 1301],
+        [134, 1266]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-14",
+      "room_number": "L-14",
+      "room_type": "Med Lab",
+      "area_sf": 420,
+      "label": [599.65, 1197.19],
+      "points": [
+        [530, 1126],
+        [716, 1152],
+        [690, 1340],
+        [503, 1314]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-12",
+      "room_number": "L-12",
+      "room_type": "Small Lab",
+      "area_sf": 205,
+      "label": [755.17, 1237.03],
+      "points": [
+        [716, 1152],
+        [812, 1166],
+        [785, 1354],
+        [690, 1340]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-11",
+      "room_number": "L-11",
+      "room_type": "Medium Lab",
+      "area_sf": 423,
+      "label": [890.41, 1245.31],
+      "points": [
+        [812, 1166],
+        [985.62, 1186.4],
+        [985.62, 1378.2],
+        [785, 1354]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-10",
+      "room_number": "L-10",
+      "room_type": "Small Lab",
+      "area_sf": 206,
+      "label": [1037.17, 1285.15],
+      "points": [
+        [985.62, 1186.4],
+        [1079.4, 1186.4],
+        [1079.4, 1378.2],
+        [985.62, 1378.2]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-8",
+      "room_number": "O-8",
+      "room_type": "Office",
+      "area_sf": 121,
+      "label": [519.38, 835.98],
+      "points": [
+        [476, 779],
+        [569, 792],
+        [553, 910],
+        [459, 897]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-9",
+      "room_number": "O-9",
+      "room_type": "Office",
+      "area_sf": 124,
+      "label": [618.74, 841.02],
+      "points": [
+        [569, 792],
+        [663, 805],
+        [647, 923],
+        [553, 910]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-10",
+      "room_number": "O-10",
+      "room_type": "Office",
+      "area_sf": 124,
+      "label": [716.6, 861.9],
+      "points": [
+        [663, 805],
+        [757, 819],
+        [740, 936],
+        [647, 923]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-15",
+      "room_number": "L-15",
+      "room_type": "Shared Support Lab",
+      "area_sf": 369,
+      "label": [611.18, 1038.9],
+      "points": [
+        [553, 910],
+        [740, 936],
+        [719, 1090],
+        [530, 1065]
+      ],
+      "rentable": false,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-7",
+      "room_number": "O-7",
+      "room_type": "Office",
+      "area_sf": 122,
+      "label": [497.06, 958.62],
+      "points": [
+        [459, 897],
+        [553, 910],
+        [537, 1017],
+        [443, 1004]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-r719",
+      "room_number": "R719",
+      "room_type": "IT",
+      "area_sf": 48,
+      "label": [515.12, 1032.42],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-c-7",
+      "room_number": "C-7",
+      "room_type": "Wellness",
+      "area_sf": 72,
+      "label": [1025.36, 760.38],
+      "points": [
+        [996.9, 692.52],
+        [1065.9, 692.52],
+        [1065.9, 785.04],
+        [996.9, 785.04]
+      ],
+      "rentable": false,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-23",
+      "room_number": "L-23",
+      "room_type": "Medium Lab",
+      "area_sf": 462,
+      "label": [1276.58, 652.38],
+      "points": [
+        [1171.92, 474.72],
+        [1354.26, 474.72],
+        [1354.26, 692.52],
+        [1171.92, 692.52]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-24",
+      "room_number": "L-24",
+      "room_type": "Small Lab",
+      "area_sf": 149,
+      "label": [1300.1, 748.5],
+      "points": [
+        [1221, 692.52],
+        [1367.28, 692.52],
+        [1367.28, 784.38],
+        [1221, 784.38]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-c-2",
+      "room_number": "C-2",
+      "room_type": "Conference",
+      "area_sf": 414,
+      "label": [2137.88, 1051.14],
+      "points": [
+        [2012, 990],
+        [2268, 990],
+        [2268, 1130],
+        [2012, 1130]
+      ],
+      "rentable": false,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-1",
+      "room_number": "O-1",
+      "room_type": "Office",
+      "area_sf": 111,
+      "label": [1811.9, 1097.22],
+      "points": [
+        [1768, 1038],
+        [1876, 1038],
+        [1876, 1130],
+        [1768, 1130]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-2",
+      "room_number": "O-2",
+      "room_type": "Office",
+      "area_sf": 111,
+      "label": [1701.5, 1090.98],
+      "points": [
+        [1660, 1038],
+        [1768, 1038],
+        [1768, 1130],
+        [1660, 1130]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-r713",
+      "room_number": "R713",
+      "room_type": "Mail",
+      "area_sf": 62,
+      "label": [1913.84, 1081.62],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-l-6",
+      "room_number": "L-6",
+      "room_type": "Small Lab",
+      "area_sf": 212,
+      "label": [1606.21, 962.71],
+      "points": [
+        [1566, 934],
+        [1660, 934],
+        [1660, 1130],
+        [1566, 1130]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-7",
+      "room_number": "L-7",
+      "room_type": "Flex Lab",
+      "area_sf": 426,
+      "label": [1469.65, 962.71],
+      "points": [
+        [1380, 934],
+        [1566, 934],
+        [1566, 1130],
+        [1380, 1130]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-35",
+      "room_number": "L-35",
+      "room_type": "Glass Wash",
+      "area_sf": 120,
+      "label": [1233.97, 1067.11],
+      "points": [
+        [1184, 1042],
+        [1308, 1042],
+        [1308, 1130],
+        [1184, 1130]
+      ],
+      "rentable": false,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-r715",
+      "room_number": "R715",
+      "room_type": "Gas",
+      "area_sf": 69,
+      "label": [1348.39, 1090.03],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-l-36",
+      "room_number": "L-36",
+      "room_type": "Equipment",
+      "area_sf": 247,
+      "label": [1278.61, 988.15],
+      "points": [
+        [1184, 934],
+        [1380, 934],
+        [1380, 1042],
+        [1184, 1042]
+      ],
+      "rentable": false,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-6",
+      "room_number": "O-6",
+      "room_type": "Office",
+      "area_sf": 112,
+      "label": [1291.93, 877.15],
+      "points": [
+        [1228, 842],
+        [1336, 842],
+        [1336, 934],
+        [1228, 934]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-5",
+      "room_number": "O-5",
+      "room_type": "Office",
+      "area_sf": 112,
+      "label": [1392.85, 871.39],
+      "points": [
+        [1336, 842],
+        [1444, 842],
+        [1444, 934],
+        [1336, 934]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-4",
+      "room_number": "O-4",
+      "room_type": "Office",
+      "area_sf": 112,
+      "label": [1502.29, 883.63],
+      "points": [
+        [1444, 842],
+        [1552, 842],
+        [1552, 934],
+        [1444, 934]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-9",
+      "room_number": "L-9",
+      "room_type": "Flex Lab",
+      "area_sf": 429,
+      "label": [1178.65, 1252.63],
+      "points": [
+        [1079.4, 1186.4],
+        [1268.4, 1186.4],
+        [1268.4, 1378.2],
+        [1079.4, 1378.2]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-8",
+      "room_number": "L-8",
+      "room_type": "Small Lab",
+      "area_sf": 207,
+      "label": [1315.33, 1228.63],
+      "points": [
+        [1268.4, 1186.4],
+        [1362.9, 1186.4],
+        [1362.9, 1378.2],
+        [1268.4, 1378.2]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-5",
+      "room_number": "L-5",
+      "room_type": "Medium Lab",
+      "area_sf": 429,
+      "label": [1504.33, 1221.43],
+      "points": [
+        [1362.9, 1186.4],
+        [1551.9, 1186.4],
+        [1551.9, 1378.2],
+        [1362.9, 1378.2]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-4",
+      "room_number": "L-4",
+      "room_type": "Small Lab",
+      "area_sf": 207,
+      "label": [1598.17, 1237.27],
+      "points": [
+        [1551.9, 1186.4],
+        [1646.4, 1186.4],
+        [1646.4, 1378.2],
+        [1551.9, 1378.2]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-3",
+      "room_number": "L-3",
+      "room_type": "Medium Lab",
+      "area_sf": 429,
+      "label": [1782.61, 1227.19],
+      "points": [
+        [1646.4, 1186.4],
+        [1835.4, 1186.4],
+        [1835.4, 1378.2],
+        [1646.4, 1378.2]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-2",
+      "room_number": "L-2",
+      "room_type": "Small Lab",
+      "area_sf": 207,
+      "label": [1883.77, 1306.75],
+      "points": [
+        [1835.4, 1186.4],
+        [1929.9, 1186.4],
+        [1929.9, 1378.2],
+        [1835.4, 1378.2]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-1",
+      "room_number": "L-1",
+      "room_type": "Showcase Lab / Shared Equipment",
+      "area_sf": 445,
+      "label": [2022.97, 1259.83],
+      "points": [
+        [1929.9, 1186.4],
+        [2127.9, 1186.4],
+        [2127.9, 1378.2],
+        [1929.9, 1378.2]
+      ],
+      "rentable": false,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-29",
+      "room_number": "L-29",
+      "room_type": "Small Lab",
+      "area_sf": 210,
+      "label": [2169.25, 1235.83],
+      "points": [
+        [2127.9, 1186.4],
+        [2222.4, 1186.4],
+        [2222.4, 1378.2],
+        [2127.9, 1378.2]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-c-3",
+      "room_number": "C-3",
+      "room_type": "Cafe",
+      "area_sf": 648,
+      "label": [1778.71, 891.91],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-c-1",
+      "room_number": "C-1",
+      "room_type": "Lobby / Management",
+      "area_sf": 444,
+      "label": [2160.19, 919.99],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-c-4",
+      "room_number": "C-4",
+      "room_type": "Conference",
+      "area_sf": 232,
+      "label": [1427.11, 692.23],
+      "points": [
+        [1357.68, 620],
+        [1484.1, 620],
+        [1484.1, 784.38],
+        [1367.28, 784.38],
+        [1367.28, 692.52],
+        [1357.68, 692.52]
+      ],
+      "rentable": false,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-r717",
+      "room_number": "R717",
+      "room_type": "Shared Work Space",
+      "area_sf": 715,
+      "label": [1030.87, 976.63],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r718",
+      "room_number": "R718",
+      "room_type": "Copy",
+      "area_sf": 51,
+      "label": [1030.63, 1136.59],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r721",
+      "room_number": "R721",
+      "room_type": "Shared Work Space",
+      "area_sf": 622,
+      "label": [550.99, 683.59],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-o-12",
+      "room_number": "O-12",
+      "room_type": "Office",
+      "area_sf": 94,
+      "label": [2551.03, 739.75],
+      "points": [
+        [2500, 684],
+        [2596, 684],
+        [2596, 770],
+        [2500, 770]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-r727",
+      "room_number": "R727",
+      "room_type": "Office",
+      "area_sf": 775,
+      "label": [2562.19, 818.35],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-l-26",
+      "room_number": "L-26",
+      "room_type": "Large Lab",
+      "area_sf": 937,
+      "label": [2653.33, 583.39],
+      "points": [
+        [2500, 470],
+        [2916, 470],
+        [2818, 708],
+        [2758, 684],
+        [2500, 684]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-16",
+      "room_number": "L-16",
+      "room_type": "Small Lab",
+      "area_sf": 198,
+      "label": [476.77, 1180.27],
+      "points": [
+        [431, 1112],
+        [530, 1126],
+        [503, 1314],
+        [406, 1301]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-r704",
+      "room_number": "R704",
+      "room_type": "Electrical",
+      "area_sf": 137,
+      "label": [1555.39, 748.87],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r703",
+      "room_number": "R703",
+      "room_type": "AV / IT",
+      "area_sf": 132,
+      "label": [1699.15, 739.87],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-o-3",
+      "room_number": "O-3",
+      "room_type": "Office",
+      "area_sf": 112,
+      "label": [1609.57, 883.63],
+      "points": [
+        [1552, 842],
+        [1660, 842],
+        [1660, 934],
+        [1552, 934]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-21",
+      "room_number": "L-21",
+      "room_type": "Med Lab",
+      "area_sf": 395,
+      "label": [750.01, 594.43],
+      "points": [
+        [670, 470],
+        [812, 470],
+        [812, 708],
+        [670, 708]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-13",
+      "room_number": "L-13",
+      "room_type": "Med Lab",
+      "area_sf": 369,
+      "label": [829.93, 1061.11],
+      "points": [
+        [740, 911],
+        [903, 932],
+        [903, 1118],
+        [719, 1090]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-o-11",
+      "room_number": "O-11",
+      "room_type": "Office",
+      "area_sf": 160,
+      "label": [789.43, 881.47],
+      "points": [
+        [757, 819],
+        [903, 839],
+        [903, 932],
+        [740, 911]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-r722",
+      "room_number": "R722",
+      "room_type": "Closet",
+      "area_sf": 19,
+      "label": [760.15, 670.27],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r702",
+      "room_number": "R702",
+      "room_type": "Men",
+      "area_sf": 78,
+      "label": [1693.27, 650.95],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r701",
+      "room_number": "R701",
+      "room_type": "Women",
+      "area_sf": 96,
+      "label": [1689.43, 535.03],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r705el",
+      "room_number": "R705EL",
+      "room_type": "Elevator Lobby",
+      "area_sf": 317,
+      "label": [1983.32, 700.02],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r705c",
+      "room_number": "R705C",
+      "room_type": "Corridor",
+      "area_sf": 132,
+      "label": [1976.76, 804.54],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r738",
+      "room_number": "R738",
+      "room_type": "Corridor",
+      "area_sf": 193,
+      "label": [1810.64, 632.7],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r737",
+      "room_number": "R737",
+      "room_type": "Corridor",
+      "area_sf": 195,
+      "label": [1150.16, 1002.54],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r734",
+      "room_number": "R734",
+      "room_type": "Corridor",
+      "area_sf": null,
+      "label": [432.68, 920.7],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r730",
+      "room_number": "R730",
+      "room_type": "Corridor",
+      "area_sf": 270,
+      "label": [1983.32, 1002.54],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r731",
+      "room_number": "R731",
+      "room_type": "Corridor",
+      "area_sf": null,
+      "label": [2284.28, 955.62],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r736",
+      "room_number": "R736",
+      "room_type": "Corridor",
+      "area_sf": null,
+      "label": [1171.64, 810.78],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r735",
+      "room_number": "R735",
+      "room_type": "Corridor",
+      "area_sf": 407,
+      "label": [682.52, 770.94],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-r732",
+      "room_number": "R732",
+      "room_type": "Corridor",
+      "area_sf": null,
+      "label": [1469.72, 1162.5],
+      "points": [],
+      "rentable": false,
+      "review_note": "Boundary needs manual tracing from the source; not inferred from the text label."
+    },
+    {
+      "key": "pearl-l7-l-30",
+      "room_number": "L-30",
+      "room_type": "Small Lab",
+      "area_sf": 485,
+      "label": [2530.34, 948.18],
+      "points": [
+        [2326, 885],
+        [2682, 885],
+        [2739, 909],
+        [2693, 1017],
+        [2632, 989.52],
+        [2326, 989.52]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-27",
+      "room_number": "L-27",
+      "room_type": "Large Lab",
+      "area_sf": 796,
+      "label": [2460.38, 1136.94],
+      "points": [
+        [2326, 989.52],
+        [2632, 989.52],
+        [2693, 1017],
+        [2620, 1184.64],
+        [2326, 1184.64]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-28",
+      "room_number": "L-28",
+      "room_type": "Medium Lab",
+      "area_sf": 815,
+      "label": [2365.34, 1248.54],
+      "points": [
+        [2220, 1188],
+        [2620, 1188],
+        [2538, 1380],
+        [2220, 1380]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-33",
+      "room_number": "L-33",
+      "room_type": "Med Lab",
+      "area_sf": 670,
+      "label": [2342.42, 639.66],
+      "points": [
+        [2306, 470],
+        [2500, 470],
+        [2500, 770],
+        [2306, 770]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-c-5",
+      "room_number": "C-5",
+      "room_type": "Phone",
+      "area_sf": 57,
+      "label": [1093.04, 745.26],
+      "points": [
+        [1065.9, 692.52],
+        [1120.98, 692.52],
+        [1120.98, 785.04],
+        [1065.9, 785.04]
+      ],
+      "rentable": false,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-c-6",
+      "room_number": "C-6",
+      "room_type": "Phone",
+      "area_sf": 52,
+      "label": [1203.92, 896.34],
+      "points": [
+        [1184, 842],
+        [1228, 842],
+        [1228, 934],
+        [1184, 934]
+      ],
+      "rentable": false,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    },
+    {
+      "key": "pearl-l7-l-22",
+      "room_number": "L-22",
+      "room_type": "Medium Lab",
+      "area_sf": null,
+      "label": [1076.3, 652.38],
+      "points": [
+        [996.9, 474.72],
+        [1171.92, 474.72],
+        [1171.92, 692.52],
+        [996.9, 692.52]
+      ],
+      "rentable": true,
+      "review_note": "Source wall trace; verify doorway closures and partition lines before approval."
+    }
+  ]
+}

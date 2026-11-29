@@ -1,0 +1,42 @@
+{
+  "sourceCommit": "164f1d2e499f9423db96ac24f232440f93b6ce45",
+  "unit": {
+    "passed": 434,
+    "files": 52
+  },
+  "renderGateUnitTestsPassed": 5,
+  "typescript": "passed",
+  "productionBuild": "passed",
+  "distinctBrowserChecksPassed": 83,
+  "finalRecoveryAndBrandingRun": {
+    "passed": 18,
+    "newRecoveryCases": 8
+  },
+  "layouts": [
+    [
+      390,
+      844
+    ],
+    [
+      844,
+      330
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ]
+  ],
+  "baselineFailures": 3,
+  "baselineSkippedCases": 4,
+  "qualification": "83 distinct passing checks across the broad regression run and final recovery/branding run. Three unchanged baseline failures are recorded separately; four environment-gated baseline cases skipped. Browser layouts are not physical-device certification.",
+  "releaseCommit": "240819c3ac8e82e3d805a991a905c9fa1f8d54af",
+  "applicationCodeUnchangedAfterTests": true
+}

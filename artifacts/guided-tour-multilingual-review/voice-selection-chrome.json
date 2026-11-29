@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scope": "Actual installed Chrome voices selected by the application's selectTourVoice function; headless, no audible verification",
+  "results": [
+    { "language": "en-US", "utteranceLocale": "en-US", "voice": "Samantha", "voiceLocale": "en-US" },
+    { "language": "es-US", "utteranceLocale": "es-ES", "voice": "Mónica", "voiceLocale": "es-ES" },
+    { "language": "fr-FR", "utteranceLocale": "fr-FR", "voice": "Thomas", "voiceLocale": "fr-FR" },
+    { "language": "ar", "utteranceLocale": "ar-SA", "voice": "Majed", "voiceLocale": "ar-001" },
+    { "language": "zh-CN", "utteranceLocale": "zh-CN", "voice": "Tingting", "voiceLocale": "zh-CN" },
+    { "language": "ja-JP", "utteranceLocale": "ja-JP", "voice": "Kyoko", "voiceLocale": "ja-JP" },
+    { "language": "pt-BR", "utteranceLocale": "pt-BR", "voice": "Luciana", "voiceLocale": "pt-BR" }
+  ]
+}

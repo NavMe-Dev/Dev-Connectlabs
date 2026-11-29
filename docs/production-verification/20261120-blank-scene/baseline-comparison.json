@@ -1,0 +1,28 @@
+{
+  "baselineCommit": "5303340f66841f9517a4ddecc748c0ad672f6034",
+  "sameFailureOnRepair": true,
+  "qualification": "Identical unchanged tests failed at the same assertions in the preserved baseline and repair candidate. No assertion was relaxed and no baseline layout change was made.",
+  "tests": [
+    {
+      "title": "public footer conceals native corners from 4K down to mobile without resizing the iframe",
+      "file": "../../../private/tmp/connectlabs-blank-baseline/tests/experience.spec.ts",
+      "line": 2452,
+      "status": "failed",
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m"
+    },
+    {
+      "title": "2D auto-fit follows discovery and keeps toolbar clear at 320x640",
+      "file": "../../../private/tmp/connectlabs-blank-baseline/tests/experience.spec.ts",
+      "line": 2661,
+      "status": "failed",
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mtrue\u001b[39m\nReceived: \u001b[31mfalse\u001b[39m\n\nCall Log:\n- Timeout 10000ms exceeded while waiting on the predicate"
+    },
+    {
+      "title": "2D auto-fit follows discovery and keeps toolbar clear at 844x390",
+      "file": "../../../private/tmp/connectlabs-blank-baseline/tests/experience.spec.ts",
+      "line": 2661,
+      "status": "failed",
+      "error": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThanOrEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: >= \u001b[32m191\u001b[39m\nReceived:    \u001b[31m8\u001b[39m"
+    }
+  ]
+}

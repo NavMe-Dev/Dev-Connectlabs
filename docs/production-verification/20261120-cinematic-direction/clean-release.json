@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-20T09:57:38.430Z",
+  "sourceCommit": "f451c8ffa3b313fcb9cf532b6cb548bd9c377e5f",
+  "isolatedWorktree": true,
+  "unrelatedUserEditsExcluded": true,
+  "trackedWorktreeClean": false,
+  "unit": {
+    "files": 51,
+    "passed": 421
+  },
+  "typescript": "passed",
+  "productionBuild": "passed",
+  "notes": ["Preexisting Vite large-chunk warnings remain."]
+}

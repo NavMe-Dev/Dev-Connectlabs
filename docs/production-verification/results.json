@@ -1,0 +1,363 @@
+{
+  "date": "2026-11-11T21:17:23.845Z",
+  "browser": "124.0.6367.119",
+  "expectedBuilding": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+  "expectedPublishedModel": "dAEG5d4UhFo",
+  "publicationMetadataSubstituted": false,
+  "sdkStubbed": false,
+  "backendMutations": [],
+  "checks": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "scenes": [
+        {
+          "scene": "globe",
+          "observedMilliseconds": 1
+        },
+        {
+          "scene": "charlotte",
+          "observedMilliseconds": 3229
+        },
+        {
+          "scene": "city",
+          "observedMilliseconds": 5906
+        },
+        {
+          "scene": "building",
+          "observedMilliseconds": 8864
+        },
+        {
+          "scene": "floorplan",
+          "observedMilliseconds": 10576
+        },
+        {
+          "scene": "matterport",
+          "observedMilliseconds": 13330
+        },
+        {
+          "scene": "complete",
+          "observedMilliseconds": 15034
+        }
+      ],
+      "errors": [],
+      "assertions": [
+        "fresh profile shows cinematic from real publication",
+        "Ask Craig and Accessibility open/close",
+        "Replay, Pause/Resume, Skip and Escape work"
+      ],
+      "liveNavigation": {
+        "room": {
+          "room": "L-19",
+          "verified": true,
+          "observed": {
+            "phase": "appphase.playing",
+            "pose": {
+              "position": {
+                "x": -63.01415252685547,
+                "y": 1.0432634353637695,
+                "z": -8.314091682434082
+              },
+              "rotation": {
+                "x": 3.617305641231019,
+                "y": 78.0747224791601
+              },
+              "sweep": "3cpk30tr9w52mgr7yeg0brn6c",
+              "mode": "mode.inside"
+            },
+            "sweep": {
+              "id": "3cpk30tr9w52mgr7yeg0brn6c",
+              "sid": "3cpk30tr9w52mgr7yeg0brn6c",
+              "uuid": "c6e5f742d94b4059ae2dc1b1894eb8ca"
+            },
+            "tags": 26
+          }
+        },
+        "equipment": {
+          "label": "Bambu 3D Printer\nCreates three-dimensional objects from digital designs.\nSupports rapid prototyping and product development.\nRoom: L-1",
+          "expectedSweep": {
+            "id": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.881253242492676,
+              "y": 1.0835787057876587,
+              "z": 4.595497131347656
+            }
+          },
+          "verified": true,
+          "observed": {
+            "phase": "appphase.playing",
+            "pose": {
+              "position": {
+                "x": -9.881253242492676,
+                "y": 1.0835787057876587,
+                "z": 4.595497131347656
+              },
+              "rotation": {
+                "x": 3.6636200341710152,
+                "y": 75.93805599303971
+              },
+              "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+              "mode": "mode.inside"
+            },
+            "sweep": {
+              "id": "m5arrkr6ut51isyw8k0pxz6cd",
+              "sid": "m5arrkr6ut51isyw8k0pxz6cd",
+              "uuid": "bee11e392e70436ab172b36593e951e8"
+            },
+            "tags": 77
+          }
+        }
+      },
+      "publication": {
+        "httpStatus": 200,
+        "buildings": [
+          {
+            "id": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "name": "905 Pearl Park"
+          }
+        ],
+        "scans": [
+          {
+            "id": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+            "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "modelId": "dAEG5d4UhFo"
+          }
+        ],
+        "floorIds": [
+          {
+            "id": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+            "number": 7
+          }
+        ],
+        "rooms": 52,
+        "markers": 52,
+        "viewpoints": 52,
+        "viewpointModels": ["dAEG5d4UhFo"],
+        "responseHash": "46d825c581e0cdc8650da7c13219a28c57f5247b9a931d0d3ab650a8fbe30ae9"
+      },
+      "equipment": {
+        "count": 19,
+        "models": ["dAEG5d4UhFo"]
+      },
+      "iframeModel": "dAEG5d4UhFo",
+      "pearlMapApproach": true,
+      "uploadedExteriorUsed": false,
+      "floorplanHandoff": {
+        "asset": "/blueprints/pearl-l7.webp",
+        "fitsAbovePanel": true
+      },
+      "viewerRetainedAtCompletion": true,
+      "sdk": "SDK connected",
+      "liveSdkObserved": true,
+      "liveSdkAtArrival": {
+        "phase": "appphase.playing",
+        "pose": {
+          "position": {
+            "x": -50.70753125076883,
+            "y": 32.99263408008768,
+            "z": -51.03129543168789
+          },
+          "rotation": {
+            "x": -29.999999999999986,
+            "y": -155.27431850783609
+          },
+          "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+          "mode": "mode.dollhouse"
+        },
+        "sweep": {
+          "id": "",
+          "sid": "",
+          "uuid": ""
+        },
+        "tags": 77
+      },
+      "dollhouseVerified": true,
+      "providerHumanVerification": false,
+      "providerModelUnavailable": false,
+      "equipmentListCount": 19,
+      "replaySkipAndOverlaysRetainViewer": true,
+      "noHorizontalOverflow": true,
+      "headerControlsFit": true,
+      "repeatVisitBypassesIntro": true,
+      "repeatIframeModel": "dAEG5d4UhFo",
+      "reducedMotionBypassesAnimation": true,
+      "complete": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scenes": [
+        {
+          "scene": "globe",
+          "observedMilliseconds": 1
+        },
+        {
+          "scene": "charlotte",
+          "observedMilliseconds": 2884
+        },
+        {
+          "scene": "city",
+          "observedMilliseconds": 5797
+        },
+        {
+          "scene": "building",
+          "observedMilliseconds": 8827
+        },
+        {
+          "scene": "floorplan",
+          "observedMilliseconds": 10253
+        },
+        {
+          "scene": "matterport",
+          "observedMilliseconds": 13054
+        },
+        {
+          "scene": "complete",
+          "observedMilliseconds": 14956
+        }
+      ],
+      "errors": [],
+      "assertions": [
+        "fresh profile shows cinematic from real publication",
+        "Ask Craig and Accessibility open/close",
+        "Replay, Pause/Resume, Skip and Escape work"
+      ],
+      "liveNavigation": {
+        "room": {
+          "room": "L-19",
+          "verified": true,
+          "observed": {
+            "phase": "appphase.playing",
+            "pose": {
+              "position": {
+                "x": -63.01415252685547,
+                "y": 1.0432634353637695,
+                "z": -8.314091682434082
+              },
+              "rotation": {
+                "x": 3.617305641231019,
+                "y": 78.0747224791601
+              },
+              "sweep": "3cpk30tr9w52mgr7yeg0brn6c",
+              "mode": "mode.inside"
+            },
+            "sweep": {
+              "id": "3cpk30tr9w52mgr7yeg0brn6c",
+              "sid": "3cpk30tr9w52mgr7yeg0brn6c",
+              "uuid": "c6e5f742d94b4059ae2dc1b1894eb8ca"
+            },
+            "tags": 26
+          }
+        },
+        "equipment": {
+          "label": "Bambu 3D Printer\nCreates three-dimensional objects from digital designs.\nSupports rapid prototyping and product development.\nRoom: L-1",
+          "expectedSweep": {
+            "id": "m5arrkr6ut51isyw8k0pxz6cd",
+            "position": {
+              "x": -9.881253242492676,
+              "y": 1.0835787057876587,
+              "z": 4.595497131347656
+            }
+          },
+          "verified": true,
+          "observed": {
+            "phase": "appphase.playing",
+            "pose": {
+              "position": {
+                "x": -9.881253242492676,
+                "y": 1.0835787057876587,
+                "z": 4.595497131347656
+              },
+              "rotation": {
+                "x": 3.617305641231019,
+                "y": 78.0747224791601
+              },
+              "sweep": "m5arrkr6ut51isyw8k0pxz6cd",
+              "mode": "mode.inside"
+            },
+            "sweep": {
+              "id": "m5arrkr6ut51isyw8k0pxz6cd",
+              "sid": "m5arrkr6ut51isyw8k0pxz6cd",
+              "uuid": "bee11e392e70436ab172b36593e951e8"
+            },
+            "tags": 77
+          }
+        }
+      },
+      "publication": {
+        "httpStatus": 200,
+        "buildings": [
+          {
+            "id": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "name": "905 Pearl Park"
+          }
+        ],
+        "scans": [
+          {
+            "id": "84051b73-3995-469c-bdb7-d35f1cf4917a",
+            "buildingId": "4db5f210-a003-4408-abfd-dfbf3beb94ad",
+            "modelId": "dAEG5d4UhFo"
+          }
+        ],
+        "floorIds": [
+          {
+            "id": "f75693c7-ec03-4450-8e16-2a6f3db3a76f",
+            "number": 7
+          }
+        ],
+        "rooms": 52,
+        "markers": 52,
+        "viewpoints": 52,
+        "viewpointModels": ["dAEG5d4UhFo"],
+        "responseHash": "46d825c581e0cdc8650da7c13219a28c57f5247b9a931d0d3ab650a8fbe30ae9"
+      },
+      "equipment": {
+        "count": 19,
+        "models": ["dAEG5d4UhFo"]
+      },
+      "iframeModel": "dAEG5d4UhFo",
+      "pearlMapApproach": true,
+      "uploadedExteriorUsed": false,
+      "floorplanHandoff": {
+        "asset": "/blueprints/pearl-l7.webp",
+        "fitsAbovePanel": true
+      },
+      "viewerRetainedAtCompletion": true,
+      "sdk": "SDK connected",
+      "liveSdkObserved": true,
+      "liveSdkAtArrival": {
+        "phase": "appphase.playing",
+        "pose": {
+          "position": {
+            "x": -82.15059752370834,
+            "y": 83.69383345401522,
+            "z": -119.31278957612344
+          },
+          "rotation": {
+            "x": -29.999999999999986,
+            "y": -155.27431850783609
+          },
+          "sweep": "5c7umhx893rutgm9f6x8u5x3d",
+          "mode": "mode.dollhouse"
+        },
+        "sweep": {
+          "id": "",
+          "sid": "",
+          "uuid": ""
+        },
+        "tags": 77
+      },
+      "dollhouseVerified": true,
+      "providerHumanVerification": false,
+      "providerModelUnavailable": false,
+      "equipmentListCount": 19,
+      "replaySkipAndOverlaysRetainViewer": true,
+      "noHorizontalOverflow": true,
+      "headerControlsFit": true,
+      "repeatVisitBypassesIntro": true,
+      "repeatIframeModel": "dAEG5d4UhFo",
+      "reducedMotionBypassesAnimation": true,
+      "complete": true
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+.managed-workspace {
+  min-height: 100dvh;
+  background: var(--surface-page);
+  color: var(--text-primary);
+}
+.managed-workspace-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: var(--surface-card);
+  padding: 20px max(24px, calc((100vw - 1200px) / 2));
+  border-bottom: 1px solid var(--border-subtle);
+}
+.managed-workspace-header .connectlabs-logo {
+  width: 170px;
+  height: auto;
+}
+.managed-workspace-account {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 16px;
+  min-width: 0;
+}
+.managed-workspace-account > span {
+  font-size: 12px;
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+.managed-workspace-body {
+  max-width: 1248px;
+  padding: 28px 24px 48px;
+  margin: 0 auto;
+}
+.managed-workspace-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+.managed-workspace-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-card);
+  border-radius: 8px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 600;
+}
+.managed-workspace-nav a[aria-current="page"] {
+  color: var(--brand-orange-ink);
+  border-color: var(--brand-orange);
+  background: var(--brand-orange-tint);
+}
+.managed-workspace-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.managed-workspace-heading h1 {
+  font-size: 32px;
+  margin: 10px 0 8px;
+}
+.managed-workspace-heading p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+.managed-workspace-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  font-size: 11px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  color: var(--brand-orange-ink);
+  background: var(--brand-orange-tint);
+}
+.managed-workspace .button.secondary,
+.managed-workspace input,
+.managed-workspace select,
+.managed-workspace textarea {
+  color: var(--text-primary);
+  background: var(--surface-card);
+  border-color: var(--border-subtle);
+}
+.managed-workspace :is(button, input, select, a, textarea):focus-visible {
+  outline: 2px solid var(--brand-orange);
+  outline-offset: 3px;
+}
+.managed-workspace .button,
+.managed-workspace select,
+.managed-workspace input {
+  min-height: 44px;
+}
+.managed-workspace-filters {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+.managed-workspace-filters > label {
+  display: grid;
+  gap: 7px;
+  flex: 1;
+  min-width: 220px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.managed-workspace-filters select,
+.managed-workspace-filters input {
+  width: 100%;
+  min-width: 0;
+}
+.managed-workspace-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: var(--surface-card);
+  padding-inline-start: 12px;
+}
+.managed-workspace-search input {
+  border: 0;
+  background: transparent;
+}
+.managed-workspace-filters p {
+  margin: 0 0 12px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.managed-workspace-records {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+.managed-workspace-record,
+.managed-workspace-state {
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  background: var(--surface-card);
+}
+.managed-workspace-record-title {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.managed-workspace-record h2 {
+  margin: 6px 0 0;
+  font-size: 18px;
+  overflow-wrap: anywhere;
+}
+.managed-workspace-record small {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+.managed-workspace-record dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 20px;
+  margin: 0;
+}
+.managed-workspace-record dt {
+  color: var(--text-secondary);
+  font-size: 11px;
+  margin-bottom: 5px;
+}
+.managed-workspace-record dd {
+  margin: 0;
+  font-size: 13px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.managed-workspace-record dl > div:has(dd) {
+  min-width: 0;
+}
+.managed-workspace-state {
+  text-align: center;
+  padding: 44px 24px;
+}
+.managed-workspace-state h2 {
+  margin: 12px 0;
+}
+.managed-workspace-state p {
+  color: var(--text-secondary);
+}
+.managed-workspace-notice {
+  padding: 12px 16px;
+  border: 1px solid var(--border-subtle);
+  background: var(--surface-card);
+  border-radius: 8px;
+}
+.managed-workspace-dialog .entity-form {
+  max-height: 75dvh;
+  overflow: auto;
+}
+.managed-workspace-dialog .managed-workspace-check {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.managed-workspace-dialog .managed-workspace-check input {
+  width: 20px;
+  height: 20px;
+  min-height: 20px;
+}
+.managed-workspace-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+@media (max-width: 700px) {
+  .managed-workspace-header {
+    padding: 16px;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .managed-workspace-header .connectlabs-logo {
+    width: 130px;
+  }
+  .managed-workspace-account {
+    gap: 10px;
+  }
+  .managed-workspace-account > span {
+    width: 100%;
+    text-align: end;
+    font-size: 10px;
+  }
+  .managed-workspace-body {
+    padding: 22px 16px 40px;
+  }
+  .managed-workspace-records {
+    grid-template-columns: 1fr;
+  }
+  .managed-workspace-heading h1 {
+    font-size: 28px;
+  }
+  .managed-workspace-record {
+    padding: 18px;
+  }
+  .managed-workspace-filters > label {
+    min-width: 100%;
+  }
+  .managed-workspace-nav {
+    gap: 6px;
+    margin-bottom: 24px;
+  }
+  .managed-workspace-nav a {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 380px) {
+  .managed-workspace-header {
+    flex-wrap: wrap;
+  }
+  .managed-workspace-account {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .managed-workspace-account > span {
+    width: auto;
+    text-align: start;
+  }
+  .managed-workspace-record dl {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,27 @@
+/* Playback clears the overlays, preserving their production geometry for exit. */
+:is(.experience, .admin-experience)[data-tour-focused="true"]
+  :is(
+    .experience-header,
+    .connect-header,
+    .experience-view-controls,
+    .experience-spaces,
+    .spaces-navigator,
+    .admin-room-details-launcher,
+    .viewer-control-dock,
+    .viewer-navigation-controls,
+    .mobile-viewer-tools-panel,
+    .viewer-contact-dock,
+    .viewer-platform-brand,
+    .connect-bottom-floating,
+    .viewer-toolbar,
+    .viewer-footer-surface,
+    .room-label-layer,
+    .equipment-marker-layer,
+    .equipment-info-card,
+    .marker-popup,
+    .popup-connector,
+    .occupancy-filter-empty
+  ) {
+  visibility: hidden !important;
+  pointer-events: none !important;
+}

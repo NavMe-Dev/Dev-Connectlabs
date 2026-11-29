@@ -1,0 +1,254 @@
+.master-data-page {
+  min-height: 100dvh;
+  padding: 20px;
+  background: var(--surface-page);
+  color: var(--text-primary);
+}
+.master-data-page .experience-header {
+  position: static;
+  width: 100%;
+  margin-bottom: 24px;
+}
+.master-data-page .connectlabs-logo {
+  width: 160px;
+}
+.master-page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 28px auto;
+  max-width: 1400px;
+}
+.master-page-heading h1 {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 30px;
+  margin: 6px 0;
+}
+.master-page-heading p {
+  color: var(--text-secondary);
+}
+.master-layout {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1400px;
+  margin: auto;
+}
+.master-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 18px;
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  align-self: start;
+}
+.master-sidebar h2 {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--text-secondary);
+  margin: 20px 0 6px;
+}
+.master-sidebar button {
+  text-align: start;
+  color: var(--text-primary);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  min-height: 40px;
+  padding: 8px 10px;
+}
+.master-sidebar button:hover {
+  background: var(--surface-subtle);
+}
+.master-sidebar button[aria-pressed="true"] {
+  background: var(--brand-orange-tint);
+  border-color: var(--brand-orange);
+  font-weight: 700;
+}
+.master-sidebar a {
+  margin-top: 20px;
+  color: var(--brand-orange-ink);
+}
+.master-sidebar select {
+  width: 100%;
+  margin-top: 8px;
+}
+.master-main {
+  min-width: 0;
+  padding: 24px;
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: 16px;
+  align-self: start;
+}
+.master-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.master-toolbar h2 {
+  margin: 0 0 4px;
+}
+.master-note {
+  padding: 12px;
+  background: var(--surface-subtle);
+  border-radius: 9px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.master-search {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 20px 0;
+  padding: 0 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+}
+.master-search input {
+  border: 0;
+  background: transparent;
+  margin: 0;
+  box-shadow: none;
+  color: var(--text-primary);
+  width: 100%;
+}
+.master-table-scroll {
+  overflow: auto;
+}
+.master-main table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.master-main th,
+.master-main td {
+  padding: 14px 10px;
+  text-align: start;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 13px;
+}
+.master-main td small {
+  display: block;
+  margin-top: 5px;
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+.master-main .actions {
+  flex-wrap: wrap;
+}
+.master-sql {
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-subtle);
+}
+.master-sql summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-weight: 650;
+}
+.master-sql p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+.master-record-dialog {
+  width: min(680px, calc(100vw - 24px));
+  color: var(--text-primary);
+  background: var(--surface-card);
+}
+.master-record-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.master-record-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.master-record-form .master-checkbox {
+  flex-direction: row;
+  align-items: center;
+}
+.master-checkbox input {
+  width: 20px;
+  height: 20px;
+}
+.master-record-form :is(input, select, textarea),
+.master-record-dialog input {
+  width: 100%;
+  min-height: 44px;
+  background: var(--surface-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+}
+.master-record-form .master-checkbox input {
+  width: 20px;
+  min-height: 20px;
+}
+.master-record-form pre {
+  max-height: 240px;
+  overflow: auto;
+  font-size: 12px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.master-record-form code {
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+.master-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 18px;
+}
+.master-record-form details summary {
+  cursor: pointer;
+  padding: 10px 0;
+}
+@media (max-width: 767px) {
+  .master-data-page {
+    padding: 10px;
+  }
+  .master-layout {
+    grid-template-columns: 1fr;
+  }
+  .master-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+  .master-sidebar label,
+  .master-sidebar h2,
+  .master-sidebar a {
+    grid-column: 1/-1;
+  }
+  .master-main {
+    padding: 16px;
+  }
+  .master-page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .master-data-page .experience-header {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .master-main td .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

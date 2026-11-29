@@ -1,0 +1,14 @@
+{
+  "commit": {
+    "createdAt": "2026-11-20T06:57:35Z",
+    "id": "df27fa1a42638818eb3435bda4b86735865269bb",
+    "message": "Use native Matterport camera transitions for guided tours"
+  },
+  "createdAt": "2026-11-20T06:58:16.454427Z",
+  "finishedAt": "2026-11-20T06:58:37.121621Z",
+  "id": "dep-dbvuv215efls738bor6g",
+  "startedAt": "2026-11-20T06:58:16.452604Z",
+  "status": "live",
+  "trigger": "new_commit",
+  "updatedAt": "2026-11-20T06:58:37.121852Z"
+}

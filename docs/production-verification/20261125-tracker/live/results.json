@@ -1,0 +1,44 @@
+{
+  "origin": "https://connectlabs.navme.space",
+  "productionProxy": false,
+  "results": [
+    {
+      "width": 1440,
+      "checks": [
+        "CL-001/032/045 kitchen alias and typed text",
+        "CL-042 visible share feedback",
+        "CL-002/029/031 correct saved L-21 arrival and details",
+        "CL-048 saved Mayku location L-1 visible",
+        "CL-018/030/053 2D colors and zoom retain viewer",
+        "CL-007/013 dedicated kiosk entry hides Admin"
+      ],
+      "errors": [],
+      "writes": [],
+      "timings": {
+        "homeMs": 1852,
+        "sdkMs": 12796,
+        "l21ArrivalMs": 7436
+      },
+      "pass": true
+    },
+    {
+      "width": 390,
+      "checks": [
+        "CL-001/032/045 kitchen alias and typed text",
+        "CL-042 visible share feedback",
+        "CL-002/029/031 correct saved L-21 arrival and details",
+        "CL-048 saved Mayku location L-1 visible",
+        "CL-018/030/053 2D colors and zoom retain viewer",
+        "CL-007/013 dedicated kiosk entry hides Admin"
+      ],
+      "errors": [],
+      "writes": [],
+      "timings": {
+        "homeMs": 999,
+        "sdkMs": 9409,
+        "l21ArrivalMs": 7431
+      },
+      "pass": true
+    }
+  ]
+}

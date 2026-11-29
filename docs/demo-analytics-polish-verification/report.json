@@ -1,0 +1,108 @@
+{
+  "base": "https://connectlabs.navme.space",
+  "status": "live",
+  "renderDeploy": "dep-dc27ijfb9u1s738j9ve0",
+  "renderStatus": "live",
+  "productionFixtureBrowserChecks": {
+    "passed": 4,
+    "cases": [
+      "Demo retains live dashboard state",
+      "Readable charts above the fold and correct occupancy denominator",
+      "Exact selected and previous period bucket totals",
+      "Analytics-only viewer retains preview access"
+    ],
+    "scope": "Actual production assets with isolated API fixtures."
+  },
+  "scope": "Presentation changes inside the existing Demo analytics modal only.",
+  "applicationFilesAllowed": [
+    "src/components/DemoAnalytics.tsx",
+    "src/components/DemoAnalytics.css"
+  ],
+  "productionDatabaseChanges": false,
+  "permissionChanges": false,
+  "dependencyChanges": false,
+  "unchangedApplicationFiles": {
+    "src/components/ClientAnalytics.tsx": "78ac97665966e2adf71bb387aa9752609103b8f3",
+    "src/components/Dialog.tsx": "833a20a486c74b65cdea8f0251e686e36bfdceab",
+    "src/lib/demo-analytics.ts": "f836ca1ab90b0129d30aac6d2c385378786b4e36",
+    "src/lib/workspace-access.ts": "cffce0e9f9e2928a95a532e82863c1fc01a7d625",
+    "src/AdminApp.tsx": "dd16d6ad4e16ff9562b846c28da6fbd08b71c59a"
+  },
+  "checks": {
+    "build": "passed",
+    "demoBrowser": 14,
+    "liveAnalyticsBrowser": 21,
+    "sourceScope": "passed",
+    "formatting": "passed",
+    "accessibility": "No serious or critical violations in light and dark themes",
+    "responsive": "1440px desktop, 1024x600 tablet and 390px mobile; computed200% text scaling and internal metric-value containment verified"
+  },
+  "verificationScope": "Browser tests use isolated API fixtures. Release asset checks are recorded after deployment.",
+  "screenshots": {
+    "desktop": "connectlabs-demo-analytics-1440.png",
+    "desktopLowerCharts": "connectlabs-demo-analytics-1440-bottom.png",
+    "mobile": "connectlabs-demo-analytics-390.png",
+    "mobile200Percent": "connectlabs-demo-analytics-390-200pct.png"
+  },
+  "unchangedApplicationFilesVerified": true,
+  "routes": [
+    {
+      "route": "/admin",
+      "status": 200
+    },
+    {
+      "route": "/analytics",
+      "status": 200
+    },
+    {
+      "route": "/user-management",
+      "status": 200
+    },
+    {
+      "route": "/sections?section=enquiries",
+      "status": 200
+    },
+    {
+      "route": "/experience",
+      "status": 200
+    }
+  ],
+  "assets": [
+    {
+      "name": "index-ePqSWFxR.js",
+      "sha256": "4a56ae0fcad6d3f6891c838ba00fd67289d6b26b11308798fd1c8354ebc33bc9",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "AdminApp-BzQiA4Hx.js",
+      "sha256": "f97667314caf3a552899019e7a95f1d60c623f722f534f7286e1821f7e778835",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-CbCTrpE3.js",
+      "sha256": "082e1716e6626425c1e1fcbf222a5761c68d32fc56fa7f3a5c60711ec333fc63",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "ClientAnalytics-Be9e4CFc.css",
+      "sha256": "07d2d99656e751b4a66e9d9637fa3fec7f3a0369fb6d24129568f1fbe21eaec9",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "DemoAnalytics-BXdQ5JAS.css",
+      "sha256": "4044ea00b83c923b28aa7f770d15a2bed5143453ad046e576e59df8b8158549e",
+      "matchesTestedBuild": true
+    },
+    {
+      "name": "DemoAnalytics-ChMWI6I4.js",
+      "sha256": "94c9faa7a0f93fa7b8942d5330212896599fde34b16d499b548dbaf2bc0c647a",
+      "matchesTestedBuild": true
+    }
+  ],
+  "anonymousBrowser": {
+    "signInRequired": true,
+    "pageErrors": []
+  },
+  "releaseCommit": "6931f1765bc0a9d75c046b58f0ac2e9538ea83ef",
+  "verifiedAt": "2026-11-23T17:36:05.043Z"
+}

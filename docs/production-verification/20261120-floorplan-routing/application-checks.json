@@ -1,0 +1,53 @@
+{
+  "scope": "Application behavior with SDK fixtures; browser emulation is not physical-device certification.",
+  "unitFilesPassed": 50,
+  "unitTestsPassed": 398,
+  "build": "passed in isolated release checkout",
+  "browserCasesPassed": 26,
+  "browserGroups": {
+    "floorplanNavigation": 9,
+    "affectedAnonymousExperience": 3,
+    "nativeAndPublishedViewportAndMobileRail": 9,
+    "desktopAndTouchIconControls": 5
+  },
+  "profiles": [
+    {
+      "name": "phonePortrait",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "name": "phoneLandscape",
+      "width": 844,
+      "height": 330
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024
+    },
+    {
+      "name": "laptop",
+      "width": 1440,
+      "height": 900
+    },
+    {
+      "name": "kiosk",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "coverage": [
+    "Public FloorPlan opens published2D rather than native reconstruction",
+    "Inside startup; nativeFloorplan event reroutes and resets retained native viewer before3D return",
+    "Available PDF works during SDK pending/failure",
+    "Missing PDF disables control and restores Inside for native event",
+    "Filter retained, selection cleared consistently with2Dtab",
+    "Actual phone/laptop app fullscreen survives2D route and has reachable Exit",
+    "Native admin viewing and published plan gestures retained"
+  ],
+  "targetedReruns": [
+    "Native mode guard extended to verify2D\u21923D return after fixing retained native state",
+    "Legacy experience geometry assertion now uses actual safe-area-aware padding instead of stale10px/18px constants"
+  ]
+}

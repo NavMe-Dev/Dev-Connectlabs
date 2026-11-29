@@ -1,0 +1,13 @@
+{
+  "realMatterport": true,
+  "anonymousContext": true,
+  "completionScreen": true,
+  "sentencesSpoken": 4,
+  "speechStartEvents": 4,
+  "speechEndEvents": 4,
+  "voices": [
+    "Samantha"
+  ],
+  "mediaOrGenerationRequests": [],
+  "browserErrors": []
+}

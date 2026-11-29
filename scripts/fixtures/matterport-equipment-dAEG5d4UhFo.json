@@ -1,0 +1,849 @@
+{
+  "modelId": "dAEG5d4UhFo",
+  "sourceFileName": "tags-dAEG5d4UhFo-Wed, 11 Nov 2026 06_11_44 GMT.csv",
+  "sourceSha256": "3a5655dc7d4e62bc95b02cdbb237eea331c7b64b3f2ad4c9882977eaae316c7e",
+  "nativeTagCount": 25,
+  "ignoredTagIds": ["zFH3vXAeTOA", "ZSvsgmHnoMg", "5p7EDSgQrx0", "fRFNpUWdTtK"],
+  "tags": [
+    {
+      "id": "qJA5FmV2MOX",
+      "label": "Mayku Replicator",
+      "description": "Uses forming technology to create physical prototypes and molded objects.\nSupports product development and rapid design experimentation.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -6.335898700294391,
+        "y": 1.1962072055508988,
+        "z": 1.8384581155833717
+      },
+      "stemVector": {
+        "x": -0.29754632348185367,
+        "y": -0.038815663477725464,
+        "z": -0.05350293034232999
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "qJA5FmV2MOX",
+        "label": "Mayku Replicator",
+        "description": "Uses forming technology to create physical prototypes and molded objects.\nSupports product development and rapid design experimentation.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-6.335898700294391,\"y\":1.1962072055508988,\"z\":1.8384581155833717}",
+        "stemVector": "{\"x\":-0.29754632348185367,\"y\":-0.038815663477725464,\"z\":-0.05350293034232999}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "2OzywGw0chx",
+      "label": "Epilog Edge Laser Cutter",
+      "description": "Uses laser technology to cut and engrave different materials.\nEnables precise fabrication of customized designs and components.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -6.754124888065278,
+        "y": 0.9037743965458734,
+        "z": 3.6351240943249765
+      },
+      "stemVector": {
+        "x": -0.30395227475981557,
+        "y": -0.019326424784020434,
+        "z": -0.011938922790658545
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "2OzywGw0chx",
+        "label": "Epilog Edge Laser Cutter",
+        "description": "Uses laser technology to cut and engrave different materials.\nEnables precise fabrication of customized designs and components.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-6.754124888065278,\"y\":0.9037743965458734,\"z\":3.6351240943249765}",
+        "stemVector": "{\"x\":-0.30395227475981557,\"y\":-0.019326424784020434,\"z\":-0.011938922790658545}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "6fH8iqyenKc",
+      "label": "Bambu 3D Printer",
+      "description": "Creates three-dimensional objects from digital designs.\nSupports rapid prototyping and product development.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -8.984364335182676,
+        "y": 1.262167283838811,
+        "z": 3.7117152352035205
+      },
+      "stemVector": {
+        "x": 0.03330177161530544,
+        "y": 0.08452058355642741,
+        "z": -0.29094724069247185
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "6fH8iqyenKc",
+        "label": "Bambu 3D Printer",
+        "description": "Creates three-dimensional objects from digital designs.\nSupports rapid prototyping and product development.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-8.984364335182676,\"y\":1.262167283838811,\"z\":3.7117152352035205}",
+        "stemVector": "{\"x\":0.03330177161530544,\"y\":0.08452058355642741,\"z\":-0.29094724069247185}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "adrEiI466gW",
+      "label": "Kobalt Air Compressor",
+      "description": "Generates and supplies compressed air for various applications.\nPowers pneumatic tools and compatible laboratory equipment.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -9.401427863654462,
+        "y": 0.8701822151786152,
+        "z": 1.4939857542359278
+      },
+      "stemVector": {
+        "x": 0.005650323887472644,
+        "y": -0.024986260133103885,
+        "z": 0.3037215740584255
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "adrEiI466gW",
+        "label": "Kobalt Air Compressor",
+        "description": "Generates and supplies compressed air for various applications.\nPowers pneumatic tools and compatible laboratory equipment.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-9.401427863654462,\"y\":0.8701822151786152,\"z\":1.4939857542359278}",
+        "stemVector": "{\"x\":0.005650323887472644,\"y\":-0.024986260133103885,\"z\":0.3037215740584255}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "ll10BlGjtoI",
+      "label": "Tormach CNC Milling Machine",
+      "description": "Uses computer-controlled machining to cut and shape materials.\nSupports precision manufacturing and prototype development.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -10.608980169376725,
+        "y": 1.540467071762775,
+        "z": 6.609588949991606
+      },
+      "stemVector": {
+        "x": 0.3025298947352618,
+        "y": 0.028249317225088395,
+        "z": -0.024097152773468723
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "ll10BlGjtoI",
+        "label": "Tormach CNC Milling Machine",
+        "description": "Uses computer-controlled machining to cut and shape materials.\nSupports precision manufacturing and prototype development.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-10.608980169376725,\"y\":1.540467071762775,\"z\":6.609588949991606}",
+        "stemVector": "{\"x\":0.3025298947352618,\"y\":0.028249317225088395,\"z\":-0.024097152773468723}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "mqxBCdbyGvK",
+      "label": "TSX -80 C ULT Freezer",
+      "description": "Provides ultra-low-temperature storage at -80°C.\nPreserves biological samples and sensitive research materials.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -31.902800802114047,
+        "y": 1.414769652751275,
+        "z": -5.0651590734777105
+      },
+      "stemVector": {
+        "x": 0.03467725549687733,
+        "y": 0.013456997336736852,
+        "z": -0.3025217861210717
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "mqxBCdbyGvK",
+        "label": "TSX -80 C ULT Freezer",
+        "description": "Provides ultra-low-temperature storage at -80°C.\nPreserves biological samples and sensitive research materials.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-31.902800802114047,\"y\":1.414769652751275,\"z\":-5.0651590734777105}",
+        "stemVector": "{\"x\":0.03467725549687733,\"y\":0.013456997336736852,\"z\":-0.3025217861210717}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "BijaiAoNZX9",
+      "label": "TSX -30 C Freezer",
+      "description": "Provides controlled, low-temperature storage for laboratory samples.\nHelps preserve temperature-sensitive materials at -30°C.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -32.92119837143165,
+        "y": 1.3977153103165234,
+        "z": -5.056406864362202
+      },
+      "stemVector": {
+        "x": -0.028874159340114523,
+        "y": -0.006531963128328234,
+        "z": -0.30335894627337423
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "BijaiAoNZX9",
+        "label": "TSX -30 C Freezer",
+        "description": "Provides controlled, low-temperature storage for laboratory samples.\nHelps preserve temperature-sensitive materials at -30°C.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-32.92119837143165,\"y\":1.3977153103165234,\"z\":-5.056406864362202}",
+        "stemVector": "{\"x\":-0.028874159340114523,\"y\":-0.006531963128328234,\"z\":-0.30335894627337423}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "wOl4StvvIMs",
+      "label": "TSX Lab Refrigerator",
+      "description": "Maintains consistent cooling for laboratory materials and samples.\nSupports the safe storage of temperature-sensitive substances.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -33.85282314902447,
+        "y": 1.6678770013407356,
+        "z": -4.996080543084589
+      },
+      "stemVector": {
+        "x": 0.006766315380172017,
+        "y": 0.012037220717330537,
+        "z": -0.3044870378153699
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "wOl4StvvIMs",
+        "label": "TSX Lab Refrigerator",
+        "description": "Maintains consistent cooling for laboratory materials and samples.\nSupports the safe storage of temperature-sensitive substances.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-33.85282314902447,\"y\":1.6678770013407356,\"z\":-4.996080543084589}",
+        "stemVector": "{\"x\":0.006766315380172017,\"y\":0.012037220717330537,\"z\":-0.3044870378153699}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "IeEaovnCO7e",
+      "label": "FormLabs Cure",
+      "description": "Uses controlled light and heat to cure 3D-printed resin parts.\nImproves the strength and durability of printed components.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -33.98412148381533,
+        "y": 1.0324103512719263,
+        "z": -7.0407366172425245
+      },
+      "stemVector": {
+        "x": 0.06698270827040781,
+        "y": 0.012296603340318716,
+        "z": 0.29709450389236824
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "IeEaovnCO7e",
+        "label": "FormLabs Cure",
+        "description": "Uses controlled light and heat to cure 3D-printed resin parts.\nImproves the strength and durability of printed components.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-33.98412148381533,\"y\":1.0324103512719263,\"z\":-7.0407366172425245}",
+        "stemVector": "{\"x\":0.06698270827040781,\"y\":0.012296603340318716,\"z\":0.29709450389236824}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "1rishngQceO",
+      "label": "FormLabs Washer",
+      "description": "Cleans 3D-printed resin parts by removing excess uncured resin.\nPrepares printed components for the curing process.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -34.67935354458453,
+        "y": 1.048753260801366,
+        "z": -7.066327796699618
+      },
+      "stemVector": {
+        "x": 0.14679740457978907,
+        "y": 0.1824977263587958,
+        "z": 0.19505931350875796
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "1rishngQceO",
+        "label": "FormLabs Washer",
+        "description": "Cleans 3D-printed resin parts by removing excess uncured resin.\nPrepares printed components for the curing process.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-34.67935354458453,\"y\":1.048753260801366,\"z\":-7.066327796699618}",
+        "stemVector": "{\"x\":0.14679740457978907,\"y\":0.1824977263587958,\"z\":0.19505931350875796}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "a7ddF9nuNab",
+      "label": "FormLabs 48 Medical Package",
+      "description": "A medical-grade 3D printing system for producing precise models and components.\nSupports medical prototyping and research applications.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -36.05403690441466,
+        "y": 1.2701076190222178,
+        "z": -6.917038812184384
+      },
+      "stemVector": {
+        "x": -0.028776705404975247,
+        "y": -0.005017318900703255,
+        "z": 0.30339703630899906
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "a7ddF9nuNab",
+        "label": "FormLabs 48 Medical Package",
+        "description": "A medical-grade 3D printing system for producing precise models and components.\nSupports medical prototyping and research applications.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-36.05403690441466,\"y\":1.2701076190222178,\"z\":-6.917038812184384}",
+        "stemVector": "{\"x\":-0.028776705404975247,\"y\":-0.005017318900703255,\"z\":0.30339703630899906}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "BPKhgvhVUVH",
+      "label": "Labconco Glasswasher",
+      "description": "Automatically cleans laboratory glassware and reusable containers.\nEnsures thorough cleaning for repeated laboratory use.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -36.63584463478177,
+        "y": 0.7363194736123115,
+        "z": -3.470298212383806
+      },
+      "stemVector": {
+        "x": 0.30052544824277794,
+        "y": -0.03788831961878859,
+        "z": 0.03394059662030248
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "BPKhgvhVUVH",
+        "label": "Labconco Glasswasher",
+        "description": "Automatically cleans laboratory glassware and reusable containers.\nEnsures thorough cleaning for repeated laboratory use.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-36.63584463478177,\"y\":0.7363194736123115,\"z\":-3.470298212383806}",
+        "stemVector": "{\"x\":0.30052544824277794,\"y\":-0.03788831961878859,\"z\":0.03394059662030248}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "r8M5nNQU9i0",
+      "label": "Tuttnauer Autoclave 5075HSG",
+      "description": "Sterilizes laboratory equipment using high-pressure saturated steam.\nHelps eliminate microorganisms and prevent contamination.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -35.25004800110694,
+        "y": 1.2271561361490644,
+        "z": -3.211062903363626
+      },
+      "stemVector": {
+        "x": -0.30371904555072654,
+        "y": 0.024951652605642156,
+        "z": 0.005932141772002999
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "r8M5nNQU9i0",
+        "label": "Tuttnauer Autoclave 5075HSG",
+        "description": "Sterilizes laboratory equipment using high-pressure saturated steam.\nHelps eliminate microorganisms and prevent contamination.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-35.25004800110694,\"y\":1.2271561361490644,\"z\":-3.211062903363626}",
+        "stemVector": "{\"x\":-0.30371904555072654,\"y\":0.024951652605642156,\"z\":0.005932141772002999}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "5AEVRuBfyth",
+      "label": "Scotsman Ice Maker",
+      "description": "Produces ice for laboratory cooling requirements.\nHelps maintain low temperatures for samples and experiments.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -34.14074270070813,
+        "y": 0.856101283793975,
+        "z": -2.1686435082168214
+      },
+      "stemVector": {
+        "x": -0.30398344795148946,
+        "y": 0.02158222315332111,
+        "z": -0.005595079917616363
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "5AEVRuBfyth",
+        "label": "Scotsman Ice Maker",
+        "description": "Produces ice for laboratory cooling requirements.\nHelps maintain low temperatures for samples and experiments.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-34.14074270070813,\"y\":0.856101283793975,\"z\":-2.1686435082168214}",
+        "stemVector": "{\"x\":-0.30398344795148946,\"y\":0.02158222315332111,\"z\":-0.005595079917616363}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "qliCJVIp3gI",
+      "label": "Milli-Q IQ 7015 Water System",
+      "description": "Produces high-purity water for laboratory applications.\nSupports experiments that require controlled water quality.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -37.07886837415592,
+        "y": 1.8153422464062152,
+        "z": -2.2905870537196473
+      },
+      "stemVector": {
+        "x": 0.3039746629645528,
+        "y": -0.004826401850546709,
+        "z": -0.02188935871065597
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "qliCJVIp3gI",
+        "label": "Milli-Q IQ 7015 Water System",
+        "description": "Produces high-purity water for laboratory applications.\nSupports experiments that require controlled water quality.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-37.07886837415592,\"y\":1.8153422464062152,\"z\":-2.2905870537196473}",
+        "stemVector": "{\"x\":0.3039746629645528,\"y\":-0.004826401850546709,\"z\":-0.02188935871065597}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "MXUoERby6F5",
+      "label": "Basic Vortex Mixer",
+      "description": "Mixes liquids and laboratory samples through rapid vibration.\nEnsures uniform mixing of solutions in test tubes and containers.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -52.87136178995087,
+        "y": 0.9111978304512036,
+        "z": -3.8831148154773736
+      },
+      "stemVector": {
+        "x": -0.3011039938375122,
+        "y": 0.0013206131031972851,
+        "z": -0.047304067268378436
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "MXUoERby6F5",
+        "label": "Basic Vortex Mixer",
+        "description": "Mixes liquids and laboratory samples through rapid vibration.\nEnsures uniform mixing of solutions in test tubes and containers.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-52.87136178995087,\"y\":0.9111978304512036,\"z\":-3.8831148154773736}",
+        "stemVector": "{\"x\":-0.3011039938375122,\"y\":0.0013206131031972851,\"z\":-0.047304067268378436}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "1xKKvW4nJ4g",
+      "label": "Isotemp 5L Water Bath",
+      "description": "Maintains a consistent water temperature for laboratory applications.\nUsed for heating and incubating samples under controlled conditions.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -53.365737880754054,
+        "y": 1.0939953175175563,
+        "z": -3.4746557729090073
+      },
+      "stemVector": {
+        "x": -0.30054667828859405,
+        "y": 0.012536721114173031,
+        "z": -0.04916867597767829
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "1xKKvW4nJ4g",
+        "label": "Isotemp 5L Water Bath",
+        "description": "Maintains a consistent water temperature for laboratory applications.\nUsed for heating and incubating samples under controlled conditions.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-53.365737880754054,\"y\":1.0939953175175563,\"z\":-3.4746557729090073}",
+        "stemVector": "{\"x\":-0.30054667828859405,\"y\":0.012536721114173031,\"z\":-0.04916867597767829}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "StssMA5tDO7",
+      "label": "Sorvall ST8FR Centrifuge",
+      "description": "Separates biological samples based on density using centrifugal force.\nUsed for processing cells, liquids, and laboratory samples.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -54.28956471581021,
+        "y": 0.7732339827256599,
+        "z": -3.160700690930096
+      },
+      "stemVector": {
+        "x": 0.02200714109552559,
+        "y": 0.2737397141724633,
+        "z": -0.1322319497306907
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "StssMA5tDO7",
+        "label": "Sorvall ST8FR Centrifuge",
+        "description": "Separates biological samples based on density using centrifugal force.\nUsed for processing cells, liquids, and laboratory samples.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-54.28956471581021,\"y\":0.7732339827256599,\"z\":-3.160700690930096}",
+        "stemVector": "{\"x\":0.02200714109552559,\"y\":0.2737397141724633,\"z\":-0.1322319497306907}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "2cQLWJtfsAu",
+      "label": "Tri Inverted Microscope",
+      "description": "Enables detailed observation of cells and biological samples.\nUsed for examining specimens in laboratory dishes and culture vessels.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -52.753005463831954,
+        "y": 1.0126346276657863,
+        "z": -4.623258949976824
+      },
+      "stemVector": {
+        "x": -0.30050513427321973,
+        "y": 0.0022708132472042024,
+        "z": -0.050936642867690375
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "2cQLWJtfsAu",
+        "label": "Tri Inverted Microscope",
+        "description": "Enables detailed observation of cells and biological samples.\nUsed for examining specimens in laboratory dishes and culture vessels.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-52.753005463831954,\"y\":1.0126346276657863,\"z\":-4.623258949976824}",
+        "stemVector": "{\"x\":-0.30050513427321973,\"y\":0.0022708132472042024,\"z\":-0.050936642867690375}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "hW4dmOSnxxO",
+      "label": "CO2 Incubator",
+      "description": "Maintains controlled temperature, humidity, and CO2 levels.\nSupports the growth and maintenance of cell cultures.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -53.65874093872649,
+        "y": 0.7126621956520982,
+        "z": -5.996253431482658
+      },
+      "stemVector": {
+        "x": -0.3020145167710354,
+        "y": -0.022241988931079468,
+        "z": -0.034576863535431185
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "hW4dmOSnxxO",
+        "label": "CO2 Incubator",
+        "description": "Maintains controlled temperature, humidity, and CO2 levels.\nSupports the growth and maintenance of cell cultures.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-53.65874093872649,\"y\":0.7126621956520982,\"z\":-5.996253431482658}",
+        "stemVector": "{\"x\":-0.3020145167710354,\"y\":-0.022241988931079468,\"z\":-0.034576863535431185}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    },
+    {
+      "id": "uJlHnDs6Qap",
+      "label": "Biological Safety Cabinet",
+      "description": "Provides a sterile and protected workspace for handling biological samples.\nProtects users, samples, and the surrounding environment from contamination.",
+      "iconId": "",
+      "anchorPosition": {
+        "x": -53.24878049607982,
+        "y": 1.4493978283959,
+        "z": -7.251661906456794
+      },
+      "stemVector": {
+        "x": -0.27553387350306824,
+        "y": -0.11466730783352576,
+        "z": -0.06193163142213146
+      },
+      "stemVisible": true,
+      "color": {
+        "r": 0.011764705882352941,
+        "g": 0.40784313725490196,
+        "b": 0.49019607843137253
+      },
+      "keywords": [],
+      "mediaUrl": "",
+      "attachments": [],
+      "enabled": true,
+      "rawExportRow": {
+        "id": "uJlHnDs6Qap",
+        "label": "Biological Safety Cabinet",
+        "description": "Provides a sterile and protected workspace for handling biological samples.\nProtects users, samples, and the surrounding environment from contamination.",
+        "iconId": "",
+        "anchorPosition": "{\"x\":-53.24878049607982,\"y\":1.4493978283959,\"z\":-7.251661906456794}",
+        "stemVector": "{\"x\":-0.27553387350306824,\"y\":-0.11466730783352576,\"z\":-0.06193163142213146}",
+        "stemVisible": "true",
+        "color": "{\"r\":0.011764705882352941,\"g\":0.40784313725490196,\"b\":0.49019607843137253}",
+        "keywords": "",
+        "mediaUrl": "",
+        "attachments": "",
+        "enabled": "true"
+      }
+    }
+  ]
+}
