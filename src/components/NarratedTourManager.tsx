@@ -2797,7 +2797,7 @@ export function NarratedTourManager({
                         </summary>
                         <p className="muted">
                           These fields are optional while reviewing the
-                          browser-voice draft.
+                          text-only draft.
                         </p>
                         <label>
                           Short visitor description
@@ -2833,10 +2833,10 @@ export function NarratedTourManager({
                         </p>
                         <p className="muted">
                           {browserSpeech
-                            ? "The saved description is spoken by the visitor’s browser."
+                            ? "The saved description appears as text during the tour. Prerecorded narration can be linked after approval."
                             : edit.audio?.[language]
                               ? `Draft recorded audio: ${edit.audio[language]?.durationMs} ms · approval pending.`
-                              : "Narration is generated and saved automatically. Listen and approve it in the Narration tab."}
+                              : "Link an approved prerecorded narration file before publishing this recording mode."}
                         </p>
                       </details>
                     </div>

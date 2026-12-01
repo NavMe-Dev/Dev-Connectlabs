@@ -66,6 +66,32 @@ const data = {
 };
 
 describe("draft narrated tour safety", () => {
+  it("uses the approved visitor description as text-only playback content", () => {
+    const base: GuidedTourDraft = {
+      order: ["wet-laboratories"],
+      updatedAt: "",
+      removedStopIds: [],
+      deletedStops: {},
+      stops: {
+        "wet-laboratories": {
+          scripts: { "en-US": "Old spoken script" },
+          descriptions: { "en-US": "The approved short description." },
+        },
+      },
+    };
+    const textStop = buildDraftNarratedTour(data, scan, "complete", {
+      ...base,
+      playbackMode: "browser-speech",
+    }).tour.stops.find((stop) => stop.id === "draft:wet-laboratories")!;
+    expect(textStop.tracks["en-US"]?.narration).toBe(
+      "The approved short description.",
+    );
+    const recordedStop = buildDraftNarratedTour(data, scan, "complete", {
+      ...base,
+      playbackMode: "recorded",
+    }).tour.stops.find((stop) => stop.id === "draft:wet-laboratories")!;
+    expect(recordedStop.tracks["en-US"]?.narration).toBe("Old spoken script");
+  });
   it("projects a reviewed multi-point entry without changing old mappings, order or Deleted bin", () => {
     const viewpoint = {
       buildingId: "building",
