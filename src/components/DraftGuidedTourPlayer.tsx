@@ -20,7 +20,6 @@ import { useAccessibility } from "../lib/accessibility";
 import type { Data } from "../lib/data";
 import {
   buildDraftNarratedTour,
-  DRAFT_TOUR_STOPS,
 } from "../lib/draft-tour-content";
 import { draftTourCopy } from "../lib/draft-tour-ui";
 import {
@@ -44,19 +43,12 @@ import {
   type NarratedTourMode,
   type NarratedTourStop,
 } from "../lib/narrated-tour";
-import { createSpeechTourNarrator } from "../lib/speech-tour-narrator";
-import { createPreviewTourNarrator } from "../lib/preview-tour-narrator";
-import {
-  synthesizePreviewSpeech,
-  usePreviewSpeechAvailability,
-} from "../lib/preview-tour-speech";
-import { readTourVoicePreference } from "../lib/tour-voice-preferences";
-import { resolveTourNarrationChoice } from "../lib/tour-voice-catalog";
+import { createTextTourNarrator } from "../lib/text-tour-narrator";
 import { recordDraftTourEvent } from "../lib/guided-tour-insights";
 import type { Row } from "../lib/types";
 import type { ExperienceDeviceProfile } from "../lib/experience-device";
 import { useCompactTourPosition } from "../lib/use-compact-tour-position";
-import { TourVoiceSettings, stopTourVoiceSamples } from "./TourVoiceSettings";
+import { stopTourVoiceSamples } from "./TourVoiceSettings";
 import "./TourPreviewPlayer.css";
 import "./DraftGuidedTourPlayer.css";
 
@@ -117,7 +109,6 @@ export function DraftGuidedTourPlayer({
 }) {
   const { i18n: activeLanguage } = useTranslation();
   const { reducedMotion } = useAccessibility();
-  const localSpeechAvailable = usePreviewSpeechAvailability();
   const [mode, setMode] = useState<NarratedTourMode>(initialMode);
   const [expanded, setExpanded] = useState(true);
   const [chaptersOpen, setChaptersOpen] = useState(false);
@@ -283,14 +274,7 @@ export function DraftGuidedTourPlayer({
           draft?.playbackMode === "browser-speech"
             ? "en-US"
             : tourLocale(i18n.language),
-        narrator:
-          draft?.playbackMode === "browser-speech"
-            ? createSpeechTourNarrator(
-                window.speechSynthesis,
-                window.SpeechSynthesisUtterance,
-                () => "female",
-              )
-            : createPreviewTourNarrator(),
+        narrator: createTextTourNarrator(),
         navigate: (stop, isCurrent) =>
           latest.current.navigate(
             stop,
@@ -399,11 +383,6 @@ export function DraftGuidedTourPlayer({
     device.layout,
     started && !expanded,
   );
-  const available =
-    localSpeechAvailable ||
-    (typeof window !== "undefined" &&
-      Boolean(window.speechSynthesis) &&
-      Boolean(window.SpeechSynthesisUtterance));
 
   function close() {
     preparationRequest.current?.abort();
@@ -413,64 +392,11 @@ export function DraftGuidedTourPlayer({
   async function primaryAction() {
     stopTourVoiceSamples();
     if (preparing) return;
-    if (
-      (!started || completed) &&
-      !hasVerifiedNarratedLocation(tour.stops[0])
-    ) {
-      void controller.start();
-      return;
-    }
-    const selection = resolveTourNarrationChoice(
-      window.speechSynthesis?.getVoices() ?? [],
-      snapshot.language,
-      readTourVoicePreference(snapshot.language),
-      localSpeechAvailable,
-    );
-    if (selection.source === "studio" && (!started || completed)) {
-      const request = new AbortController();
-      preparationRequest.current = request;
-      const language = snapshot.language;
-      const playableStops = tour.stops
-        .slice(0, 1)
-        .filter(
-          (stop) =>
-            hasVerifiedNarratedLocation(stop) &&
-            stop.tracks[language]?.narration.trim(),
-        );
-      setPreparing({ done: 0, total: playableStops.length });
-      setPreparationError("");
-      try {
-        for (const [index, stop] of playableStops.entries()) {
-          await synthesizePreviewSpeech(
-            stop.tracks[language]?.narration || "",
-            language,
-            selection.profile,
-            request.signal,
-          );
-          if (request.signal.aborted) return;
-          setPreparing({ done: index + 1, total: playableStops.length });
-        }
-      } catch (error) {
-        if (!request.signal.aborted)
-          setPreparationError(
-            error instanceof Error ? error.message : ui.unavailable,
-          );
-        return;
-      } finally {
-        if (preparationRequest.current === request) {
-          preparationRequest.current = null;
-          setPreparing(null);
-        }
-      }
-      if (!request.signal.aborted) void controller.start();
-      return;
-    }
     if (playing) controller.pause();
     else if (snapshot.phase === "paused" || snapshot.phase === "awaiting-play")
       void controller.resume();
     else if (snapshot.phase === "error") void controller.retry();
     else if (snapshot.phase === "silent") void controller.replay();
-    else if (!available) void controller.startWithoutVoice();
     else void controller.start();
   }
   return (
@@ -584,23 +510,6 @@ export function DraftGuidedTourPlayer({
                   ))}
                 </select>
               </label>
-              <TourVoiceSettings
-                language={snapshot.language}
-                voiceChangesAfterStop={Boolean(
-                  (current || tour.stops[0])?.cameraSequence?.actions.some(
-                    (action) => action.cueTimings !== undefined,
-                  ),
-                )}
-                sampleText={
-                  track?.narration ||
-                  tour.stops[0]?.tracks[snapshot.language]?.narration ||
-                  DRAFT_TOUR_STOPS[0].scripts[snapshot.language]
-                }
-                allowSample={
-                  (!started || completed) && !preparing && !languageUpdating
-                }
-                disabled={Boolean(preparing) || languageUpdating}
-              />
             </>
           )}
           <label className="narrated-tour-check">
@@ -669,7 +578,6 @@ export function DraftGuidedTourPlayer({
           {ui.preparing} {preparing.done}/{preparing.total}
         </p>
       )}
-      {!available && <p role="status">{ui.unavailable}</p>}
       {!ready && !pending && <p role="status">{ui.connecting}</p>}
       {started && (
         <div
@@ -808,9 +716,7 @@ export function DraftGuidedTourPlayer({
                       ? ui.replay
                       : started
                         ? ui.retry
-                        : available
-                          ? ui.start
-                          : ui.silentStart}
+                    : ui.start}
           </span>
         </button>
         {started && (

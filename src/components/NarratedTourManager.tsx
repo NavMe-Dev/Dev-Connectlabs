@@ -40,7 +40,6 @@ import { GuidedTourMigration, downloadTourText } from "./GuidedTourMigration";
 import { GuidedTourHome } from "./GuidedTourHome";
 import { GuidedTourPublishing } from "./GuidedTourPublishing";
 import { NarrationApprovalPanel } from "./NarrationApprovalPanel";
-import { GuidedTourAutomatedNarration } from "./GuidedTourAutomatedNarration";
 import { useGuidedTourStore } from "../lib/use-guided-tour-store";
 import { getGuidedTourStore } from "../lib/guided-tour-store";
 import { client } from "../lib/client";
@@ -159,8 +158,6 @@ export function NarratedTourManager({
     modelId: String(scan.model_id),
     tourId,
   });
-  const activeNarrationTour = useRef(sync.snapshot?.tour_id);
-  activeNarrationTour.current = sync.snapshot?.tour_id;
   const emptyDraft = (): GuidedTourDraft => ({
     itinerary: "custom",
     playbackMode: "browser-speech",
@@ -426,14 +423,6 @@ export function NarratedTourManager({
       englishNarration,
       selectedPreview?.tracks["en-US"],
     ).length,
-  );
-  const englishFemaleRecordingValid = Boolean(
-    englishFemaleAsset &&
-    guidedTourAssetBlockers(englishFemaleAsset, englishNarration).every(
-      (blocker) =>
-        blocker ===
-        "An authorized administrator must review and approve this revision.",
-    ),
   );
   const queuedNarration = useRef(new Set<string>());
   const narrationRequests = useRef(new Map<string, string>());
@@ -1402,7 +1391,7 @@ export function NarratedTourManager({
                     })
                   }
                 >
-                  <option value="browser-speech">English browser speech</option>
+                  <option value="browser-speech">Text-only tour</option>
                   <option value="recorded">Approved recordings</option>
                 </select>
               </label>
@@ -2325,62 +2314,6 @@ export function NarratedTourManager({
                       className="narrated-manager-tab-panel"
                       hidden={activeTab !== "Narration"}
                     >
-                      {!browserSpeech && sync.snapshot?.tour_id && (
-                        <GuidedTourAutomatedNarration
-                          key={`${sync.snapshot.tour_id}:${activeId}`}
-                          tourId={sync.snapshot.tour_id}
-                          stopId={activeId}
-                          title={
-                            selectedPreview?.tracks["en-US"]?.title ||
-                            selected.title
-                          }
-                          script={
-                            edit.scripts?.["en-US"] ??
-                            selected.scripts["en-US"] ??
-                            ""
-                          }
-                          saved={!dirty && sync.status === "saved"}
-                          saveStatus={
-                            sync.status === "error" ||
-                            sync.status === "conflict"
-                              ? "Description not saved. Resolve the sync issue above; your edit is retained."
-                              : !dirty && sync.status === "saved"
-                                ? "Description saved"
-                                : "Saving description…"
-                          }
-                          hasRecording={englishFemaleRecordingValid}
-                          automaticGeneration={false}
-                          active={activeTab === "Narration"}
-                          onFinishEditing={() => {
-                            void store.save().catch(() => undefined);
-                          }}
-                          onScriptChange={(script) =>
-                            updateStop({
-                              scripts: { ...edit.scripts, "en-US": script },
-                              audio: { ...edit.audio, "en-US": undefined },
-                              ...(edit.cameraSequence
-                                ? {
-                                    cameraSequence: invalidateCameraCueTimings(
-                                      edit.cameraSequence,
-                                      "en-US",
-                                    ),
-                                  }
-                                : {}),
-                            })
-                          }
-                          onComplete={async (completedTourId) => {
-                            if (activeNarrationTour.current !== completedTourId)
-                              return;
-                            const assets =
-                              await listGuidedTourMedia(completedTourId);
-                            if (activeNarrationTour.current !== completedTourId)
-                              return;
-                            await store.refresh();
-                            if (activeNarrationTour.current === completedTourId)
-                              setMediaAssets(assets);
-                          }}
-                        />
-                      )}
                       {!browserSpeech && sync.snapshot?.tour_id && (
                         <NarrationApprovalPanel
                           key={sync.snapshot.tour_id}

@@ -2289,6 +2289,8 @@
   "Discover the spaces and stories of Connect Labs.": "Connect Labs の空間とストーリーをご紹介します。",
   "This tour is not yet available in the selected language. Choose another language to hear narration.": "このツアーは選択した言語にまだ対応していません。音声案内を聞くには別の言語を選んでください。",
   "Narration is unavailable. You can still explore the tour stops.": "音声案内を利用できません。ツアーの各地点は引き続きご覧いただけます。",
+  "This tour is not yet available in the selected language.": "このツアーは選択した言語ではまだ利用できません。",
+  "This stop could not be completed. You can still explore the tour stops.": "このスポットを完了できませんでした。引き続きツアーのスポットを探索できます。",
   "Continue without voice": "音声なしで続ける",
   "Start Guided Tour": "ガイドツアーを開始",
   "Previous tour stop": "前の地点",

@@ -2289,6 +2289,8 @@
   "Discover the spaces and stories of Connect Labs.": "了解 Connect Labs 的空间与故事。",
   "This tour is not yet available in the selected language. Choose another language to hear narration.": "该导览尚未提供所选语言版本。请选择其他语言收听讲解。",
   "Narration is unavailable. You can still explore the tour stops.": "语音讲解暂不可用。您仍可浏览导览站点。",
+  "This tour is not yet available in the selected language.": "此导览尚不支持所选语言。",
+  "This stop could not be completed. You can still explore the tour stops.": "无法完成此站点。您仍可以浏览导览中的其他站点。",
   "Continue without voice": "无语音继续",
   "Start Guided Tour": "开始导览",
   "Previous tour stop": "上一站",

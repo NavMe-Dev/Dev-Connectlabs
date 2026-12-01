@@ -12,8 +12,6 @@ import {
   RotateCcw,
   SkipBack,
   SkipForward,
-  Volume2,
-  VolumeX,
   X,
 } from "lucide-react";
 import { useAccessibility } from "../lib/accessibility";
@@ -22,8 +20,7 @@ import {
   createGuidedTourController,
   type CameraSequencePlayback,
 } from "../lib/guided-tour-controller";
-import { createSpeechTourNarrator } from "../lib/speech-tour-narrator";
-import { createRecordedTourNarrator } from "../lib/recorded-tour-narrator";
+import { createTextTourNarrator } from "../lib/text-tour-narrator";
 import {
   tourLocale,
   type NarratedTourStop,
@@ -31,7 +28,6 @@ import {
 } from "../lib/narrated-tour";
 import {
   publishedGuidedTourAvailable,
-  publishedGuidedTourAudioUrl,
   selectPublishedGuidedTour,
   initialPublishedNarration,
   type PublishedGuidedTourManifest,
@@ -75,7 +71,7 @@ export type PublishedGuidedTourPlayerProps = {
   autoStart?: boolean;
 };
 
-/** One recorded narrator and the existing viewer callbacks; no second SDK. */
+/** Text playback uses the existing viewer callbacks; no second SDK. */
 export function PublishedGuidedTourPlayer(
   props: PublishedGuidedTourPlayerProps,
 ) {
@@ -123,23 +119,11 @@ export function PublishedGuidedTourPlayer(
           },
         });
     });
-    const narrator =
-      manifest.playbackMode === "browser-speech"
-        ? createSpeechTourNarrator(
-            window.speechSynthesis,
-            window.SpeechSynthesisUtterance,
-            () => activeVoice.current,
-          )
-        : createRecordedTourNarrator(async (assetId) =>
-            publishedGuidedTourAudioUrl(manifest.versionId, assetId),
-          );
+    const narrator = createTextTourNarrator();
     return createGuidedTourController({
       tour,
       language: first.language,
-      narrator:
-        manifest.playbackMode === "browser-speech"
-          ? narrator
-          : { ...narrator, getVoiceProfile: () => activeVoice.current },
+      narrator,
       navigate: (stop, current) =>
         latest.current.navigate(stop, current, latest.current.reducedMotion),
       cameraCue: async () => true,
@@ -363,26 +347,6 @@ export function PublishedGuidedTourPlayer(
                   ))}
                 </select>
               </label>
-              <label>
-                {t("Voice")}
-                <select
-                  value={voice}
-                  onChange={(event) => {
-                    const next = event.target.value as TourVoiceProfile;
-                    activeVoice.current = next;
-                    setVoice(next);
-                    if (started && !completed) void controller.replay();
-                  }}
-                >
-                  {manifest.variants
-                    .filter((variant) => variant.language === snapshot.language)
-                    .map((variant) => (
-                      <option value={variant.voice} key={variant.voice}>
-                        {t(variant.voice === "female" ? "Female" : "Male")}
-                      </option>
-                    ))}
-                </select>
-              </label>
             </div>
           )}
           <p className="published-guided-tour-progress">
@@ -412,7 +376,7 @@ export function PublishedGuidedTourPlayer(
               ? t("Keep exploring the spaces and community at your own pace.")
               : translationPending
                 ? t(
-                    "This tour is not yet available in the selected language. Choose another language to hear narration.",
+                    "This tour is not yet available in the selected language.",
                   )
                 : (!started &&
                     activeLanguage.language === "en" &&
@@ -427,14 +391,9 @@ export function PublishedGuidedTourPlayer(
                 {activeLanguage.language === "en"
                   ? snapshot.error
                   : t(
-                      "Narration is unavailable. You can still explore the tour stops.",
+                      "This stop could not be completed. You can still explore the tour stops.",
                     )}
               </p>
-              {manifest.playbackMode === "browser-speech" && (
-                <button onClick={() => controller.continueWithoutVoice()}>
-                  {t("Continue without voice")}
-                </button>
-              )}
             </>
           )}
           <div className="published-guided-tour-actions">
@@ -493,30 +452,6 @@ export function PublishedGuidedTourPlayer(
               </>
             )}
           </div>
-          <div className="published-guided-tour-audio-controls">
-            <button
-              type="button"
-              className="button secondary published-guided-tour-mute"
-              aria-pressed={snapshot.muted}
-              onClick={() => controller.setMuted(!snapshot.muted)}
-            >
-              {snapshot.muted ? <VolumeX size={16} /> : <Volume2 size={16} />}
-              {t(snapshot.muted ? "Unmute" : "Mute")}
-            </button>
-            <label className="published-guided-tour-inline">
-              {t("Volume")}
-              <input
-                type="range"
-                min="0"
-                max="1"
-                step="0.05"
-                value={snapshot.volume}
-                onChange={(event) =>
-                  controller.setVolume(Number(event.target.value))
-                }
-              />
-            </label>
-          </div>
           <details>
             <summary>{t("Tour stops")}</summary>
             <ol>
@@ -535,16 +470,6 @@ export function PublishedGuidedTourPlayer(
               ))}
             </ol>
           </details>
-          {manifest.playbackMode !== "browser-speech" && (
-            <a
-              className="published-guided-tour-credits"
-              href="/legal/guided-tour-narration-notices.txt"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {t("Narration credits")}
-            </a>
-          )}
         </>
       )}
       {(completed || revoked) && (
