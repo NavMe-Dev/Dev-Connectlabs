@@ -592,8 +592,11 @@ export function buildDraftNarratedTour(
           ).map((point) => point.viewpoint),
         ].filter((view): view is NonNullable<typeof view> => Boolean(view)),
       );
+    const textOnly = draft?.playbackMode !== "recorded";
     const englishScript = (
-      edit?.scripts?.["en-US"] ?? item.scripts["en-US"]
+      (textOnly && edit?.descriptions?.["en-US"]) ||
+      edit?.scripts?.["en-US"] ||
+      item.scripts["en-US"]
     )?.trim();
     const room = data.spaces.find(
       (row) =>
@@ -693,7 +696,11 @@ export function buildDraftNarratedTour(
     const tracks = Object.fromEntries(
       Object.entries(item.scripts).flatMap(([language, narration]) => {
         const code = language as TourLanguage;
-        const script = (edit?.scripts?.[code] ?? narration)?.trim();
+        const script = (
+          (textOnly && edit?.descriptions?.[code]) ||
+          edit?.scripts?.[code] ||
+          narration
+        )?.trim();
         // Missing translations remain pending instead of speaking English
         // under another language's label.
         if (!script) return [];

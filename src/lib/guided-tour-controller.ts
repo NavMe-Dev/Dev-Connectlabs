@@ -48,7 +48,7 @@ export type NarrationDriver = {
   /** Measured for audio files; estimated for device speech. */
   getDurationMs?: () => number | null;
   getVoiceProfile?: () => CameraNarrationTimeline["profile"] | null;
-  getTimingSource?: () => "browser-speech" | "recorded";
+  getTimingSource?: () => "browser-speech" | "recorded" | "text";
   pause: () => void;
   resume: () => Promise<void>;
   stop: () => void;
@@ -153,7 +153,13 @@ export function createGuidedTourController({
   async function narrate(token: number, stayPaused = false) {
     const stop = current();
     const track = stop?.tracks[snapshot.language];
-    if (!stop || !track || (!track.narration.trim() && !track.storagePath)) {
+    if (
+      !stop ||
+      !track ||
+      (!track.narration.trim() &&
+        !track.storagePath &&
+        !(narrator.getTimingSource?.() === "text" && track.description.trim()))
+    ) {
       narrator.stop();
       publish({
         phase: "content-pending",

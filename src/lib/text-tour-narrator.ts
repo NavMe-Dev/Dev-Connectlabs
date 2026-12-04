@@ -38,12 +38,19 @@ export function createTextTourNarrator(): NarrationDriver {
   return {
     async prepare(track, _language, callbacks) {
       stop();
-      const words = (track.description || track.narration || "").trim().split(/\s+/u).filter(Boolean).length;
-      duration = Math.max(4000, Math.min(30000, track.durationMs || words * 350));
+      const words = (track.description || track.narration || "")
+        .trim()
+        .split(/\s+/u)
+        .filter(Boolean).length;
+      duration = Math.max(
+        4000,
+        Math.min(30000, track.durationMs || words * 350),
+      );
       remaining = duration;
       callbacks.onCaption("");
     },
     play,
+    getTimingSource: () => "text",
     getDurationMs: () => duration,
     pause,
     resume: play,

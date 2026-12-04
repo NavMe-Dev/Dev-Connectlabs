@@ -33,6 +33,14 @@ Keep approved files mapped by tour stop UUID, language code (`en-US`, `es`, `fr`
 
 ## Remaining work
 
+### Follow-up verification on 1 December
+
+- Text-only stops now use the saved short visitor description as their playback content. The controller also accepts a description-only stop, and the editor no longer claims that the browser speaks or generates narration.
+- Build passed; 859 unit tests passed with fixture Supabase configuration; the local PGlite migration and RLS suite passed.
+- The guided-tour browser suite passed 16 of 18 fixture cases. Two admin cases reached the sign-in page because the legacy fixture has no authenticated DEV session; both failed again in isolation. They do not demonstrate a camera or tour regression, and the authenticated admin workflow remains unverified.
+- Read-only DEV database counts: 4 tours, 3 current published pointers, 4 draft pointers, 256 saved versions, 7 published versions, and **zero verified model-catalog entries**. The current publication validator requires a fresh trusted Matterport model verification. Do not insert invented sweeps or claim a publish pass from this state.
+- This checkout has not been deployed to DEV. Actual SDK movement, signed-in publication, public endpoint reads, and responsive screenshots remain pending.
+
 1. Verify and finish admin text-only create/edit/preview/publish lifecycle against DEV with an authenticated test account.
 2. Update legacy browser tests to assert text-only timing and controls; run full responsive and accessibility checks.
 3. Review publication server validation for any remaining recording requirement and test published multilingual text-only tours in DEV.
